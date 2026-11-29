@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "seong-2026"
+date = "2026-11-25"
+added_on = 2026-11-29
+authors = ["Seong D", "Sadeghi MA", "Berson E", "Mataraso S", "Oh HS", "Chung P", "Han L", "Espinosa C", "Ghanem M", "Xia K", "D'Souza S", "Huang CY", "and 11 others"]
+title = "Biological augmentation of electronic health records through estimation of patient proteomes"
+venue = "Science Translational Medicine 18(877): eaeh7963"
+link = "https://doi.org/10.1126/scitranslmed.aeh7963"
+finding = """
+A computer model trained on people who had both health records and measured blood proteins was used to estimate a blood-protein profile from health records alone. Adding the estimated profiles improved the prediction of a first onset of 14 diseases within five years in 449,223 people, and again in an outside group of 1,038,419 people. The estimated profiles reproduced organ-specific changes with age, but they are estimates from records, not measured proteins.
+"""
+leaves = ["an-age-for-each-organ-is-read-from-blood-proteins"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database; the journal's own page asks for a sign-in.
+"""

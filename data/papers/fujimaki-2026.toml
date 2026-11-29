@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "fujimaki-2026"
+date = "2026-11-27"
+added_on = 2026-11-29
+authors = ["Fujimaki S", "Horii N", "Okino R", "Ortuste Quiroga HP", "Nakamura K", "Miura Y", "Sawada K", "Iritani S", "Mikumo Y", "Goda Y", "Fujimura S", "Yasunaga K", "and 11 others"]
+title = "Endothelium-released Dll4 drives sarcopenia and systemic aging"
+venue = "bioRxiv (preprint, 2026-11-27)"
+link = "https://doi.org/10.64898/2026.11.25.769149"
+finding = """
+A signalling protein released by the cells lining blood vessels, Dll4, rises with age and builds up in muscle, where it drives the muscle loss of old age and of chronic kidney disease. Blocking it for a long stretch in mice, even when started in old age, preserved muscle and blood vessels, eased other signs of ageing and lengthened life. The abstract gives no figure for how much longer the mice lived.
+"""
+leaves = ["blocking-one-messenger-protein-makes-old-animals-live-longer"]
+branches = ["inflammation-and-signalling"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database. A preprint, not yet peer reviewed.
+"""

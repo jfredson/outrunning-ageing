@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "yan-2026"
+date = "2026-11-26"
+added_on = 2026-11-29
+authors = ["Yan P", "Zhu J", "Wu R", "Wang B", "Kim T", "Kim H", "Lin N", "Li M", "Zheng C", "Zhou Y", "Flores LC", "Allen C", "and 7 others"]
+title = "Age-related impairment of oncogenic surveillance promotes liver tumor initiation"
+venue = "Nature Aging"
+link = "https://doi.org/10.1038/s43587-026-01275-z"
+finding = """
+In mice whose liver cells were made to carry a cancer-driving gene, old mice cleared the resulting worn-out cells more slowly than young ones, and only the old mice developed liver tumours. Removing one kind of scavenging immune cell, or giving the pair of drugs dasatinib and quercetin, which kill worn-out cells, on and off, partly restored the clearance, calmed inflammation and lowered how many old mice got tumours. It is a study of liver cancer in mice, not of lifespan.
+"""
+leaves = ["clearing-aged-cells-makes-old-animals-live-longer"]
+branches = ["worn-out-cells"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database; the journal's own page was not opened.
+"""

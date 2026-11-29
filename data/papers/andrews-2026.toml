@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "andrews-2026"
+date = "2026-11-24"
+added_on = 2026-11-29
+authors = ["Andrews SJ", "Sharma RU", "Mitchell BA", "Tong T", "Bonham LW", "Renton AE", "Zhang X", "Sirota M", "Tosun D", "Yaffe K", "Alzheimer's Disease Neuroimaging Initiative"]
+title = "Integrative Effects of Telomere Length, Epigenetic Age, and Mitochondrial DNA Abundance in Alzheimer Disease"
+venue = "Neurology: Genetics 12(6): e200455"
+link = "https://doi.org/10.1212/nxg.0000000000200455"
+finding = """
+In 640 people of about 75 from a long-running American Alzheimer's study, the length of the protective caps on chromosomes and an age read from the marks on DNA, each taken on its own, went with none of memory, spinal-fluid markers or brain scans, after allowing for the mix of blood cells. A higher count of mitochondrial DNA in blood went with less of the Alzheimer's protein tau in spinal fluid, and changed how the other two measures related to thinking. The study looked at Alzheimer's markers, not at death or heart disease.
+"""
+leaves = ["a-blood-count-of-mitochondrial-dna-predicts-death-and-disease"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database; the journal's own page refused.
+"""
