@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "pastor-2026"
+date = "2026-12-02"
+added_on = 2026-12-06
+authors = ["Raul Francisco Pastor", "Elena Pastor", "Zulma Manfredi Carabetti", "Isabel Pastor", "Christian Saporito Magriña", "Roxana B. Medina", "Paola Gauffin Cano", "Mariano Obregozo", "Roberto Héctor Iermoli"]
+title = "Efficacy of Limosilactobacillus fermentum CRL1446 on Body Composition, Glucose Homeostasis, and Biological Aging in Adults with Overweight and Obesity: A Randomized, Double-Blind, Placebo-Controlled, Crossover Trial"
+venue = "Preprints.org (preprint, not peer reviewed)"
+link = "https://doi.org/10.20944/preprints202612.0246.v1"
+finding = """
+In 30 adults with overweight or obesity in Argentina, 30 days of one bacterial strain or a placebo, taken in turn, lowered an age reading called PhenoAge by about 4.5 years on the bacterium against about 2.4 on placebo. It is a preprint; the trial's registry entry was posted after the trial began, lists 80 people, and names no age reading among its measures.
+"""
+leaves = ["a-persons-biological-age-reading-falls-after-treatment", "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial", "young-gut-microbes-rejuvenate-an-old-animal"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database and the Crossref record; the preprint page refused.
+"""

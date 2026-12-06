@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "lomonosov-2026"
+date = "2026-11-30"
+added_on = 2026-12-06
+authors = ["Lomonosov Moscow State University Medical Research and Educational Center"]
+title = "Effects of Dihydroquercetin Therapy on Clinical Status and Senescent Cell Burden in Patients With Chronic Heart Failure: A Randomized Clinical Trial (QUEST-CHF)"
+venue = "ClinicalTrials.gov, NCT07965230 (first posted 2026-11-30)"
+link = "https://clinicaltrials.gov/study/NCT07965230"
+finding = """
+A trial first posted on 2026-11-30 will give an estimated 60 older people with heart failure one of two doses of dihydroquercetin, a plant compound the entry calls a treatment that clears aged cells, for 16 weeks, judged on a marker of aged cells. It compares two doses and has no placebo group; main results are expected in December 2027.
+"""
+leaves = ["drug-clears-aged-cells-from-a-person", "aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial"]
+branches = ["worn-out-cells"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the registry's data interface.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "university-of-washington-2026"
+date = "2026-12-02"
+added_on = 2026-12-06
+authors = ["University of Washington"]
+title = "Autologous Mitochondrial Transplant for Cerebral Ischemia"
+venue = "ClinicalTrials.gov, NCT04998357 (update posted 2026-12-02)"
+link = "https://clinicaltrials.gov/study/NCT04998357"
+finding = """
+The registry entry for the University of Washington's trial of giving people's own mitochondria during the removal of a clot after a stroke was updated on 2026-12-02. It is still recruiting, for an estimated 20 people, and its estimated end moved two years later, to 2028-10-29, with main results now expected 2028-04-29.
+"""
+leaves = ["mitochondria-are-transplanted-into-a-person"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the registry's data interface.
+"""

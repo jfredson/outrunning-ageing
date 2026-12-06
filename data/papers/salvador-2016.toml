@@ -1,0 +1,20 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "salvador-2016"
+date = "2016"
+added_on = 2026-12-06
+authors = ["Laura Salvador", "Gunasekaran Singaravelu", "Calvin B. Harley", "Peter Flom", "Anitha Suram", "Joseph M. Raffaele"]
+title = "A Natural Product Telomerase Activator Lengthens Telomeres in Humans: A Randomized, Double Blind, and Placebo Controlled Study"
+venue = "Rejuvenation Research 19(6): 478–484 (2016)"
+link = "https://doi.org/10.1089/rej.2015.1793"
+finding = """
+In a randomised, double-blind, placebo-controlled trial of the supplement TA-65 in 117 fairly healthy people aged 53 to 87, those on the lower dose gained about 530 base pairs of telomere length in blood cells over a year, while the placebo group lost about 290. The higher dose did not differ significantly from placebo.
+"""
+leaves = ["a-drug-lengthens-chromosome-ends-in-a-person"]
+branches = ["damaged-dna"]
+moved_range = false
+settled_stage = false
+verify = ["The date it was first available: the Europe PMC paper database gives 2016-03-30 online, the Crossref record gives the December 2016 issue."]
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Crossref record and the Europe PMC paper database; the publisher's page was not opened.
+"""

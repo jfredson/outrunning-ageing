@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "fuentealba-2025"
+date = "2025-05-27"
+added_on = 2026-12-06
+authors = ["Matias Fuentealba", "Dobri Kiprov", "Kevin Schneider", "Wei-Chieh Mu", "Prasanna Ashok Kumaar", "Herbert Kasler", "Jordan B. Burton", "Mark Watson", "Heather Halaweh", "Christina D. King", "Zehra Stara Yüksel", "Chelo Roska-Pamaong", "and 3 others"]
+title = "Multi-Omics Analysis Reveals Biomarkers That Contribute to Biological Age Rejuvenation in Response to Single-Blinded Randomized Placebo-Controlled Therapeutic Plasma Exchange"
+venue = "Aging Cell 24(8): e70103 (2025)"
+link = "https://doi.org/10.1111/acel.70103"
+finding = """
+In a small trial of plasma exchange against a sham procedure in healthy older adults, the summary reports younger readings than placebo on 15 DNA-based age clocks. The full text says that at the third time point no group differed significantly from sham, and the authors call the study small and exploratory.
+"""
+leaves = ["replacing-a-persons-plasma-slows-an-age-related-disease"]
+branches = ["inflammation-and-signalling"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the full text at PubMed Central.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "fonseca-2026"
+date = "2026-12-01"
+added_on = 2026-12-06
+authors = ["Lorena Oliveira Fonseca", "Guilherme Kuceki", "Sze Wai Rosa Li", "Daniela L. Mendoza-Millán", "Evardo Barros de Deus Nunes Junior", "Georgina G. Garza-Dueñas", "Carlos Gustavo Wambier"]
+title = "mTOR Inhibitors for Healthspan Extension: A Meta-Analysis of Randomized Trials"
+venue = "Journal of Drugs in Dermatology 25(12): 1105–1110 (2026)"
+link = "https://doi.org/10.36849/jdd.10010"
+finding = """
+Pooling five randomised trials of 2,294 adults aged 40 and over given rapamycin, everolimus or RTB101, the authors found better vaccine responses, fewer chest infections and no more side effects than placebo (risk ratio 0.99). They say claims about healthy lifespan need longer trials.
+"""
+leaves = ["rapamycin-improves-an-age-related-measure-in-older-people"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database; the journal gives the issue date only.
+"""

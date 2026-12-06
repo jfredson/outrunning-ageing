@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "dyce-2026"
+date = "2026-11-30"
+added_on = 2026-12-06
+authors = ["Josh P. Dyce", "Ana I. Hernandez Cordero", "Michael S. Kobor", "Julie MacIsaac", "Amrit Singh", "Janice M. Leung", "Bradley S. Quon"]
+title = "Elexacaftor/tezacaftor/ivacaftor treatment is associated with epigenetic age deceleration in cystic fibrosis"
+venue = "Respiratory Medicine 266: 109327 (2027)"
+link = "https://doi.org/10.1016/j.rmed.2026.109327"
+finding = """
+In eight people with cystic fibrosis who began the drug combination elexacaftor, tezacaftor and ivacaftor, an age reading from blood called GrimAge2 went from 1.92 years older than their age before treatment to 1.70 years younger after a year (p = 0.008). There was no untreated group.
+"""
+leaves = ["a-persons-biological-age-reading-falls-after-treatment", "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database; first published online 2026-11-30.
+"""

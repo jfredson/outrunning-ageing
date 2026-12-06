@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "berglind-2026"
+date = "2026-11-29"
+added_on = 2026-12-06
+authors = ["Magnus Berglind", "Haithem Alkhefagie", "Simon Reves", "Jonas Bach Garbrecht", "Brenna Osborne", "Michael Petr", "Aleksandr Dekan", "Michael Ben Ezra", "Indra Heckenbach", "Garik Mkrtchyan", "Kristoffer Tøttrup Norheim", "Morten Scheibye-Knudsen"]
+title = "Comparative effects of exercise, nicotinamide riboside and time-restricted eating on aging-related biology in older adults: a randomized, controlled trial"
+venue = "medRxiv (preprint, not peer reviewed)"
+link = "https://doi.org/10.64898/2026.11.26.26369070"
+finding = """
+In a randomised trial at the University of Copenhagen, 80 healthy adults aged 65 and over had 12 weeks of aerobic exercise, nicotinamide riboside, eating within a set daily window, or nothing, and 60 were analysed. Nicotinamide riboside raised NAD in the blood sharply, but no arm changed the main measure, the inflammation marker interleukin-6, and falls in some DNA-based age readings were only nominal and differed by clock.
+"""
+leaves = ["an-nad-raising-supplement-improves-a-function-in-a-controlled-trial", "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the preprint's own page and abstract. The trial is registered as NCT05593939.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "multi-consortium-2026"
+date = "2026-11-29"
+added_on = 2026-12-06
+authors = ["The MULTI Consortium", "Ying Chen", "Zhiyuan Song", "Qiangqiang Wu", "Grace McIlvain", "Xia Zhou", "Zhou Yu", "Seyedmehdi Payabvash", "Agustin Ibanez", "Andrew Zalesky", "Christos Davatzikos", "Paul Aisen", "and 6 others"]
+title = "Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality"
+venue = "medRxiv (preprint, not peer reviewed)"
+link = "https://doi.org/10.64898/2026.11.25.26369010"
+finding = """
+The authors build organ clocks from scans, blood proteins and blood chemicals trained on how close a person is to death or disease, rather than on calendar age, and say these predict the onset of disease better than clocks trained on age. The summary gives no group sizes.
+"""
+leaves = ["an-age-for-each-organ-is-read-from-blood-proteins"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the preprint's own page and the abstract in the Europe PMC paper database.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "kawamura-2026"
+date = "2026-11-30"
+added_on = 2026-12-06
+authors = ["Takuji Kawamura", "Shigeru Miyagawa", "Satoshi Matsushita", "Takeo Fujino", "Yuki Ichihara", "Minoru Tabata", "Akira Shiose", "Hiroshi Niinami", "Yoshiki Sawa"]
+title = "Allogeneic induced pluripotent stem cell-derived cardiomyocyte patch transplantation for ischaemic cardiomyopathy: a first-in-human, open-label, single-arm, multicentre clinical trial"
+venue = "eBioMedicine 134: 106585 (2026)"
+link = "https://doi.org/10.1016/j.ebiom.2026.106585"
+finding = """
+Eight people with heart failure after heart attacks each had three sheets of heart muscle grown from donor stem cells placed on the heart, with three months of anti-rejection drugs. There were no deaths, tumours or serious problems traced to the graft over 12 months, but only 2 of 8 met the main measure, a rise of at least 5 points in the share of blood the heart pumps out at 26 weeks. The authors say the small, uncontrolled study cannot show the treatment works.
+"""
+leaves = ["heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database and the Crossref record. It is the trial Japan's conditional approval rests on.
+"""
