@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "levf-2026"
+date = "2026-12-01"
+added_on = 2026-12-06
+authors = ["The LEV Foundation team"]
+title = "2026 End-of-Year Fundraiser"
+venue = "Longevity Escape Velocity Foundation, its own news page"
+link = "https://levf.org/2026/12/01/2026-end-of-year-fundraiser/"
+finding = """
+Aubrey de Grey's foundation says its first study combining several treatments in mice, which ended in February 2025, was a qualified win whose gain in lifespan fell well short of its goal, and that the fuller account of its results has not yet been published, with samples in cold storage waiting for money. It says the first of the small pilot studies for its second mouse study has yet to begin. It announces a grant of up to 1,358,000 dollars from the Survival and Flourishing Corp, 1,168,000 of it unconditional and 189,000 conditional on matching gifts.
+"""
+leaves = ["a-drug-adds-healthy-years-to-a-life"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06, read on the foundation's own page. It bears on Aubrey de Grey's forecasts, which depend on robust rejuvenation in mice.
+"""

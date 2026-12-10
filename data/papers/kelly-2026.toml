@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "kelly-2026"
+date = "2026-12-04"
+added_on = 2026-12-06
+authors = ["Peter J. Kelly", "Christopher Price", "Robin Lemmens", "Christian Weimar", "Francisco Purroy", "Gavin J. Blake", "Elisa Cuadrado-Godia", "Mar Castellanos", "Anna Czlonkowska", "Jesse Dawson", "Urs Fischer", "Ana Catarina Fonseca", "and 13 others"]
+title = "Relationship of Colchicine Treatment, C-Reactive Protein, and Recurrence After Stroke"
+venue = "Neurology 108(1): e218827 (2027)"
+link = "https://doi.org/10.1212/wnl.0000000000218827"
+finding = """
+A planned further analysis of a trial of colchicine after a stroke or mini-stroke in 2,886 people found further strokes, heart attacks and heart deaths in 11.8 per cent on usual care, 9.87 per cent on colchicine with inflammation still high and 6.72 per cent on colchicine with inflammation brought low (adjusted hazard ratio 0.69, 0.49 to 0.97). The authors call it observational within the trial.
+"""
+leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
+branches = ["inflammation-and-signalling"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database; first published online 2026-12-04.
+"""

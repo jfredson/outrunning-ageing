@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "hazique-2026"
+date = "2026-12-03"
+added_on = 2026-12-06
+authors = ["Mohammad Hazique", "Momna Noor"]
+title = "Transthyretin-directed therapy and mortality in transthyretin amyloid cardiomyopathy: A meta-analysis of five phase 3 randomized placebo-controlled trials"
+venue = "International Journal of Cardiology 469: 135121 (2027)"
+link = "https://doi.org/10.1016/j.ijcard.2026.135121"
+finding = """
+Pooling five large placebo-controlled trials of drugs that steady or silence the misfolding heart protein, 3,497 patients and 717 deaths, the drugs cut deaths from any cause by about a quarter (hazard ratio 0.72, 0.62 to 0.84), with no rise in serious harms and no clear difference between the two kinds of drug. The authors note that the largest single trial missed its own main goal.
+"""
+leaves = ["drug-stops-a-misfolded-protein-piling-up-in-the-heart"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database; first published online 2026-12-03.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "triple-helix-2026"
+date = "2026-11-24"
+added_on = 2026-12-06
+authors = ["Triple Helix Science"]
+title = "Triple Helix Science reports first Yamanaka-factor gene therapy delivered into the human brain"
+venue = "Company release on EIN Presswire"
+link = "https://www.einpresswire.com/article/958534081/triple-helix-science-reports-first-yamanaka-factor-gene-therapy-delivered-into-the-human-brain"
+finding = """
+The company says five people with decline after a stroke or with dementia were given an eleven-gene therapy through the lining of the nose between February and April 2026; three of the genes are cell-resetting genes, under a drug-controlled switch. It reports no complications and says no conclusion on whether it works can be drawn yet. It names no trial, registry entry, regulator, clinic or country.
+"""
+leaves = ["a-person-receives-cell-resetting-genes-in-a-trial", "partially-resetting-cells-reverses-ageing-in-an-animal"]
+branches = ["cell-settings"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the release's own page; the ageing-research blog Fight Aging! reported it on 2026-12-03. The company makes the KHL Foundation's gene therapies.
+"""

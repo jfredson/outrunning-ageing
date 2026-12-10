@@ -1,0 +1,18 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "xprize-2026"
+date = "2026-12-01"
+added_on = 2026-12-06
+authors = ["XPRIZE Foundation"]
+title = "XPRIZE Healthspan Finals Rules and Regulations, Version 2.0"
+venue = "XPRIZE Foundation, rules document on the prize's own page"
+link = "https://www.xprize.org/prizes/healthspan"
+finding = """
+The second version of the rules for the prize's final stage keeps the ages (50 to 90), the award levels (10, 15 and 20 years of restored function, for 61, 71 and 81 million dollars) and the timetable (trials ending by December 2029, data due January 2030). It makes a timed chair-rise test required for muscle, caps a team's trial at 200 people, and counts a person as improved in thinking only if two of three areas improve.
+"""
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the prize's own page and the rules document it links, which is dated 2026-12-01.
+"""

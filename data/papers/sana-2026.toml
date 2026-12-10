@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "sana-2026"
+date = "2026-12-01"
+added_on = 2026-12-06
+authors = ["Sana Biotechnology"]
+title = "Corporate Presentation, December 2026"
+venue = "Exhibit 99.1 to a current report filed with the United States Securities and Exchange Commission"
+link = "https://www.sec.gov/Archives/edgar/data/1770121/000119312526482976/sana-ex99_1.htm"
+finding = """
+Sana says it has asked the United States regulator for leave to start a first trial of insulin-making cells grown from stem cells and edited to escape the immune system, given into muscle without anti-rejection drugs, with the goal of starting this year. It is a plan, not a result, and may repeat what the company's quarterly report of 2026-11-05 said.
+"""
+leaves = ["cells-grown-from-stem-cells-restore-a-lost-organ-function"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the filed copy.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "united-therapeutics-2026-extend"
+date = "2026-11-20"
+added_on = 2026-12-06
+authors = ["United Therapeutics Corporation"]
+title = "United Therapeutics Corporation Announces First Transplant in EXTEND Clinical Trial of UThymoKidney in Patients with End-Stage Renal Disease"
+venue = "Company release on its own investor page"
+link = "https://ir.unither.com/press-releases/2026/11-20-2026-120027408"
+finding = """
+The company says the first transplant in its EXTEND trial, of a pig kidney carrying the pig's thymus tissue from a pig with one gene edit, was performed at NYU Langone Health. EXTEND is a combined early-to-late-stage trial in people with kidney failure.
+"""
+leaves = ["organ-from-a-gene-edited-pig-keeps-a-person-alive"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the release's own page. The trial is registered as NCT07224763. The American College of Surgeons reported it in its news brief of 2026-12-01.
+"""

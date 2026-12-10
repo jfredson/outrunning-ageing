@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "witham-2025"
+date = "2025-03-24"
+added_on = 2026-11-29
+authors = ["Witham MD", "McDonald C", "Wilson N", "Rennie KJ", "Bardgett M", "Bradley P", "Clegg AP", "Connolly S", "Hancock H", "Hiu S", "Nicholson K", "Robertson L", "and 7 others"]
+title = "Metformin and physical performance in older people with probable sarcopenia and physical prefrailty or frailty in England (MET-PREVENT): a double-blind, randomised, placebo-controlled trial"
+venue = "The Lancet Healthy Longevity 6(3): 100695"
+link = "https://doi.org/10.1016/j.lanhl.2025.100695"
+finding = """
+72 people aged 65 and over (average age 80) with weak muscles and slow walking, in Gateshead and Newcastle, took metformin or a placebo three times a day for four months. Walking speed at four months was the same in both groups (0.57 against 0.58 metres a second). Metformin was poorly tolerated: 12 of 35 people taking it were admitted to hospital, against 3 of 36 on the placebo.
+"""
+leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database; the journal's own page was not opened. Dated before the week read, and logged because the entry for metformin does not name it.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
+
+id = "snow-2026"
+date = "2026-03-13"
+added_on = 2026-12-06
+authors = ["Martyn Snow", "Lee Middleton", "Samir Mehta", "Andrew Roberts", "James Richardson", "Jan Herman Kuiper", "ACTIVE consortium"]
+title = "Ten year follow-up of a randomized trial of autologous chondrocyte implantation versus alternative forms of surgical cartilage management in the knee"
+venue = "Osteoarthritis and Cartilage 34(8): 1243–1251 (2026)"
+link = "https://doi.org/10.1016/j.joca.2026.03.112"
+finding = """
+In 390 people aged 18 to 55 whose earlier knee cartilage surgery had failed, ten years after being randomly assigned, those given their own grown cartilage cells had better knee scores than those given other operations.
+"""
+leaves = ["a-persons-own-cells-are-grown-to-rebuild-a-worn-joint-surface"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-06 from the abstract in the Europe PMC paper database and the Crossref record; first published online 2026-03-13.
+"""

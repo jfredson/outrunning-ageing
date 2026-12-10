@@ -1,0 +1,19 @@
+# Publications log. Added 2026-11-29 under the weekly reading of 2026-11-29.
+
+id = "yang-2026"
+date = "2026-11-26"
+added_on = 2026-11-29
+authors = ["Yang T", "Jiang Y", "Krooss SA", "Drick N", "Ge J", "Zhang H", "Chen F", "Yu W", "Yang L", "Ma X", "Han Q", "Held J", "and 11 others"]
+title = "Precise In Vivo Base-Editing Therapy for Alpha-1 Antitrypsin Deficiency"
+venue = "medRxiv (preprint, 2026-11-26)"
+link = "https://doi.org/10.64898/2026.11.25.26368393"
+finding = """
+Four adults with an inherited shortage of a protective liver protein (alpha-1 antitrypsin deficiency) were each given one dose into a vein of a gene editor, YOLT-202, that corrects the faulty letter of DNA inside the liver. The healthy protein rose above the protective level in all four by week three and stayed raised for up to 11 months. Two had reactions to the infusion and two had raised liver enzymes; no serious side effects were reported. An early, open study with no comparison group.
+"""
+leaves = ["a-gene-is-edited-inside-a-persons-body"]
+branches = ["damaged-dna"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-11-29 from the abstract in the Europe PMC paper database. A preprint, not yet peer reviewed.
+"""
