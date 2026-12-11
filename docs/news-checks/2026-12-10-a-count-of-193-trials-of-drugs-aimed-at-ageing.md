@@ -18,6 +18,10 @@ of 2026-12-06: which date the paper was first available, 2016-03-30 online or th
 not touch this post, but under rule 4.11 no post goes live while any record carries an open check, so that item
 has to be cleared first.
 
+Cleared 2026-12-11: Europe PMC gives an electronic publication date of 2016-03-30 and Crossref the December 2016
+print issue, so the record now dates the paper 2016-03-30 with both in its notes. `compute.py validate`: "0 claim(s)
+marked to verify".
+
 ## Facts, each against its source (opened 2026-12-10)
 
 **The review.** Angioni and others, The Lancet Healthy Longevity, https://doi.org/10.1016/j.lanhl.2026.100943.
