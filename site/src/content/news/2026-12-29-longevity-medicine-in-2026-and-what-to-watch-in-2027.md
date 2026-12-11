@@ -1,0 +1,85 @@
+---
+title: "Longevity medicine in 2026: stem-cell heart sheets reach patients in Japan, a pig kidney lasts a year, and what Outrunning Ageing is watching in 2027"
+date: 2026-12-29
+kind: year-in-review
+summary: In March 2026 Japan approved two treatments made from reprogrammed stem cells, and by September one of them, sheets of heart muscle, was being given to patients as ordinary care. Here is what else mattered in longevity medicine in 2026, from pig kidneys to heart drugs that lowered a number in the blood without saving lives, what moved on this site after it launched in October, and the dated results and decisions to watch for in 2027.
+records: [cells-grown-from-stem-cells-restore-a-lost-organ-function, heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart, organ-from-a-gene-edited-pig-keeps-a-person-alive, replacing-a-persons-plasma-slows-an-age-related-disease, a-person-receives-cell-resetting-genes-in-a-trial, a-treatment-slows-a-biological-age-clock-in-a-controlled-trial, aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial, an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks, antibody-clears-amyloid-from-the-brain-and-slows-decline, metformin-delays-age-related-disease-in-people-without-diabetes, a-regulator-recognises-ageing-as-a-condition-a-drug-can-treat, a-drug-is-approved-to-make-dogs-live-longer, a-cells-settings-are-rewritten-at-one-gene-in-a-person, a-gene-is-edited-inside-a-persons-body]
+sources:
+  - label: Sumitomo Pharma, its announcement of Japan's approval of its Parkinson's cells, March 6th, 2026
+    url: https://www.sumitomo-pharma.com/news/20260306.html
+  - label: Cuorips, its announcement of Japan's approval of its heart-muscle sheets, March 6th, 2026
+    url: https://cuorips.co.jp/news-en/20260306
+  - label: Cuorips, its notice of the first operation under public health insurance, October 1st, 2026
+    url: https://www.cuorips.co.jp/news-en/200261001
+  - label: Sumitomo Pharma, its results presentation of October 30th, 2026, with the first patient treated after approval
+    url: https://www.sumitomo-pharma.com/news/assets/pdf/eir20261030.pdf
+  - label: Mass General Brigham, on the first pig kidney to carry a patient through to a human kidney, January 2026
+    url: https://news.massgeneralbrigham.org/en/pig-kidney-xenotransplant-bridge-to-human-transplant
+  - label: eGenesis and Mass General Brigham, on the first patient to pass a year without dialysis on a pig kidney, November 23rd, 2026
+    url: https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant
+  - label: Ace Alzheimer Center Barcelona, its announcement of April 27th, 2026
+    url: https://www.acebarcelona.org/en/plasma-exchange-alzheimers-asfa-2026
+  - label: Life Biosciences, its first early results from the ER-100 trial, October 8th, 2026
+    url: https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/
+  - label: Li and others, the COSMOS clock paper, Nature Medicine, March 9th, 2026
+    url: https://doi.org/10.1038/s41591-026-04239-3
+  - label: Koning and others, the trial of dasatinib and quercetin in liver disease, Nature Metabolism, October 1st, 2026
+    url: https://doi.org/10.1038/s42255-026-01643-4
+  - label: Ridker and others, the full ZEUS report, New England Journal of Medicine, November 7th, 2026
+    url: https://doi.org/10.1056/NEJMoa2612126
+  - label: American Heart Association, the Lp(a)HORIZON trial of pelacarsen, November 7th, 2026
+    url: https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral
+  - label: European Society of Cardiology, the STAREE statin trial in people aged 70 and over, August 29th, 2026
+    url: https://www.escardio.org/news/press/press-releases/cholesterol-lowering-medication-reduces-major-cardiovascular-events-by-30-per-cent-in-older-people-without-known-cardiovascular-disease/
+  - label: Angioni and others, a count of the drug trials aimed at the causes of ageing, The Lancet Healthy Longevity, November 23rd, 2026
+    url: https://doi.org/10.1016/j.lanhl.2026.100943
+  - label: Reagan-Udall Foundation for the FDA, summary of its public meeting on treatments for ageing, July 2026
+    url: https://reaganudall.org/sites/default/files/2026-07/073126_Affecting%20the%20Aging%20Trajectory%20Public%20Meeting%20Summary.pdf
+  - label: The numbers as they stand
+    url: https://outrunningageing.com/data/headline.json
+---
+
+On March 6th, 2026, Japan approved two treatments made from reprogrammed stem cells: dopamine-making nerve cells for [Parkinson's disease](https://www.sumitomo-pharma.com/news/20260306.html), and sheets of heart muscle for [hearts failing after a heart attack](https://cuorips.co.jp/news-en/20260306). Each maker says no treatment like its own had been approved anywhere before. If medicine is ever to outrun ageing, it will need to replace parts of the body that wear out. By September the heart sheets were being paid for by public insurance and given to patients as ordinary care, so I now count them as in use with patients.
+
+## Replacement parts, approved in Japan
+
+Both treatments start from [induced pluripotent stem cells](https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell), adult cells turned back into cells able to become almost any tissue. Both approvals are conditional and time-limited: the makers must go on showing that the treatments work to keep them on the market. Japan's public health insurance began covering the heart sheets on September 1st, 2026, and the first operation under that cover was done in Osaka on September 29th ([Cuorips's notice](https://www.cuorips.co.jp/news-en/200261001)). The Parkinson's cells have so far been given after approval only inside the study the approval requires ([Sumitomo Pharma's results presentation](https://www.sumitomo-pharma.com/news/assets/pdf/eir20261030.pdf)).
+
+This site follows [45 treatments and tools](/branches/), and moves each one through five stages: an idea only, shown in animals, tried in people, in use with patients, and in wide use. On November 27th I moved [heart muscle grown from stem cells and grafted onto a failing heart](/leaves/heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart/) to in use with patients, because under its approval doctors can give it outside a trial ([the post of November 27th](/news/2026-11-27-heart-muscle-sheets-in-use-in-japan/)). The case against reading much into it is strong: the approval rests on 8 patients with no comparison group, and Japan gave the same kind of approval to an earlier heart-sheet product in 2015, then refused it full approval in 2024 ([the same post](/news/2026-11-27-heart-muscle-sheets-in-use-in-japan/)).
+
+## A pig kidney lasts a year
+
+On November 23rd, [eGenesis](https://egenesisbio.com/) and [Mass General Brigham](https://www.massgeneralbrigham.org/) said that a woman given one of the company's pig kidneys had gone a full year without dialysis, the longest such a kidney has worked in a living person ([the post on the year without dialysis](/news/2026-11-27-pig-kidney-one-year-without-dialysis/)). Earlier in the year another patient lived 271 days on a pig kidney before [moving to a human one](https://news.massgeneralbrigham.org/en/pig-kidney-xenotransplant-bridge-to-human-transplant). My entry for [an organ from a gene-edited pig keeping a person alive](/leaves/organ-from-a-gene-edited-pig-keeps-a-person-alive/) stays at tried in people until a regulator approves such an organ for use outside a trial.
+
+## The year's other results
+
+Plasma exchange, which replaces the liquid part of a person's blood, also moved to in use with patients, after the [Ace Alzheimer Center Barcelona](https://www.acebarcelona.org/en/plasma-exchange-alzheimers-asfa-2026) said 71 people with Alzheimer's disease had completed its programme "under routine clinical practice conditions" ([the post on plasma exchange](/news/2026-10-18-plasma-exchange-in-clinical-use/) gives the case against). Those two moves matter together. I sort the treatments into eight groups by the kind of damage they deal with, and count a group as dealt with in the year its second treatment reaches patients. Plasma exchange was the second for [inflammation and the signals cells send each other](/branches/inflammation-and-signalling/), and the heart sheets were the second for [replacing lost cells and parts](/branches/replacing-parts/), so both groups now count as dealt with in 2026 ([the numbers as they stand](https://outrunningageing.com/data/headline.json)).
+
+The genes that can wind a cell's age back, until now tried only in animals, [went into a person](https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/) on June 9th, in [Life Biosciences](https://www.lifebiosciences.com/)' safety trial of ER-100 for diseases of the optic nerve. The company reported [preliminary signs of better side vision in two of the first three people](https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/), which with no comparison group cannot show that it works ([the treatment's page](/leaves/a-person-receives-cell-resetting-genes-in-a-trial/)).
+
+In the [COSMOS trial](https://clinicaltrials.gov/study/NCT02422745), a daily multivitamin slowed two of five clocks of biological age in 958 older adults over two years, by about a tenth and a fifth of a year for each year ([the paper](https://doi.org/10.1038/s41591-026-04239-3)). The authors call the effects small, so I read it as meeting this site's test for a treatment slowing a clock, not as proof that a vitamin slows ageing ([the clock entry's page](/leaves/a-treatment-slows-a-biological-age-clock-in-a-controlled-trial/)). And a drug pair meant to clear worn-out cells, [dasatinib](https://en.wikipedia.org/wiki/Dasatinib) with quercetin, reduced liver scarring in 47 per cent of 31 adults against 7 per cent on placebo, though counted with the four who dropped out as failures the result is no longer clear of chance ([the paper](https://doi.org/10.1038/s42255-026-01643-4); [the treatment's page](/leaves/aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial/)).
+
+## Heart drugs: a better number in the blood is not a longer life
+
+The [ZEUS trial](https://doi.org/10.1056/NEJMoa2612126) of ziltivekimab, a drug that calms inflammation, found no fewer heart attacks, strokes or heart deaths in 6,376 people, and [I moved my estimate](/news/2026-11-09-zeus-moves-heart-estimate-later/) for when such drugs are in wide use from 2032 to 2035. Pelacarsen cut an inherited fat particle in the blood by 78 per cent in 8,323 people, yet heart events were no fewer than on placebo ([the American Heart Association's report](https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral)). In the STAREE trial a daily statin cut major heart events by 30 per cent in 9,971 healthy people aged 70 and over, but did not clearly lengthen the time they lived free of dementia or lasting disability, which is the measure that counts here ([the European Society of Cardiology's report](https://www.escardio.org/news/press/press-releases/cholesterol-lowering-medication-reduces-major-cardiovascular-events-by-30-per-cent-in-older-people-without-known-cardiovascular-disease/)). [Metformin](https://en.wikipedia.org/wiki/Metformin), the diabetes pill most often named as an ageing drug, showed no benefit on frailty in a two-year trial of 145 older adults ([the preprint, not yet checked by other scientists](https://www.medrxiv.org/content/10.64898/2026.07.27.26359055v1)), and TAME, the large trial meant to test it against ageing, was still "Raising Funds to Launch" in July ([its sponsor's page as archived](https://web.archive.org/web/20260704152538/https://www.afar.org/tame-trial)).
+
+## Alzheimer's, and a count of the trials
+
+The antibodies that clear amyloid from the brain in Alzheimer's disease are already approved, and this year's news was about reaching patients: in July the United States approved [an injection under the skin to start lecanemab treatment](https://www.alz.org/news/2026/alzheimers-association-welcomes-fda-approval-leqembi-subcutaneous-starter-dose), so the whole course can be given mostly at home. My entry for [the antibodies](/leaves/antibody-clears-amyloid-from-the-brain-and-slows-decline/) counts them as in wide use only when a substantial share of eligible patients take them.
+
+The [Reagan-Udall Foundation](https://reaganudall.org/), which Congress set up to support the Food and Drug Administration, recorded after a public meeting in May that no approved route exists for a drug whose stated use is ageing ([the meeting summary](https://reaganudall.org/sites/default/files/2026-07/073126_Affecting%20the%20Aging%20Trajectory%20Public%20Meeting%20Summary.pdf)). In November a review in [The Lancet Healthy Longevity](https://en.wikipedia.org/wiki/The_Lancet_Healthy_Longevity) found that of 193 drug trials aimed at the causes of ageing, 79 per cent enrolled people who already had a disease, which the authors put largely down to the rule that drugs are approved for diseases ([the review](https://doi.org/10.1016/j.lanhl.2026.100943); [my post on it](/news/2026-12-10-a-count-of-193-trials-of-drugs-aimed-at-ageing/)).
+
+## What the site found
+
+[Outrunning Ageing](https://outrunningageing.com/) went live on October 16th, 2026. Its main estimate is a year: when the treatments it follows should be in use and reaching ordinary people, which I treat as the year medicine could start adding more than a year of healthy life for every year that passes. That year has been 2058 every time I have worked it out, and the chance that it comes before 2050 has risen from 2.7 to 4.3 per cent ([the numbers as they stand](https://outrunningageing.com/data/headline.json)). Seven of the 45 treatments are now in use with patients. Of the six most likely years I changed for a treatment's next stage, five moved later ([what changed, day by day](/about/#what-changed)).
+
+I also learned how much of 2058 rests on my own judgment. If every treatment arrived at the earliest year I think possible, the year would be 2035; if every one came at the latest, 2095 ([how the year is worked out](/about/#method)). The year cannot come before every group is dealt with, and the two groups I expect to be dealt with last, [damaged DNA](/branches/damaged-dna/) and [the cell's settings](/branches/cell-settings/) (the chemical marks that switch genes on and off), have 2044 as their middle result. Of the 193 trials in the Lancet count, none was filed under damaged DNA and two under the cell's settings ([the review](https://doi.org/10.1016/j.lanhl.2026.100943)).
+
+## Coming up in 2027
+
+- **January 29th: the last trial of ziltivekimab is due to finish collecting its main results.** Novo Nordisk's ARTEMIS trial, in 8,350 people who have just had a heart attack ([the trial register](https://clinicaltrials.gov/study/NCT06118281)), reports in the first half of the year. A clear benefit could move [my estimate for drugs that calm inflammation to prevent heart attacks](/leaves/an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks/) back earlier.
+- **January: a trial against ageing itself is due to start.** A [UT Health San Antonio](https://www.uthscsa.edu/) trial of two approved drugs in 1,200 people aged 60 to 75 names "Aging" as its condition ([the trial register](https://clinicaltrials.gov/study/NCT07923630)).
+- **First quarter: the first formal trial of a pig kidney.** eGenesis [expects to start its 33-patient trial](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant).
+- **First half: a gene switched off by changing the chemical marks on it.** [Scribe Therapeutics](https://www.scribetx.com/) [expects first results](https://www.sec.gov/Archives/edgar/data/1853921/000119312526458486/sctx-ex99_1.htm) from STX-1150, which bears on the cell's settings group, one of the two slowest ([the entry's test](/leaves/a-cells-settings-are-rewritten-at-one-gene-in-a-person/)).
+- **May, by the register's estimate: the main results of the ER-100 eye trial** ([the trial register](https://clinicaltrials.gov/study/NCT07290244)).
+- **During the year: the first lifespan drug for dogs may be filed.** [Loyal](https://loyal.com/) has said it expects to [apply for conditional approval of its senior-dog drug in 2027](https://finance.yahoo.com/news/loyal-receives-fda-acceptance-safety-140000887.html), and its timetable has slipped before ([the claims log](/claims/)). My estimate for an approval is 2028 ([the dog drug's page](/leaves/a-drug-is-approved-to-make-dogs-live-longer/)).
