@@ -1,7 +1,7 @@
 # Publications log. Added 2026-12-06 under the weekly reading of 2026-12-06.
 
 id = "salvador-2016"
-date = "2016"
+date = "2016-03-30"
 added_on = 2026-12-06
 authors = ["Laura Salvador", "Gunasekaran Singaravelu", "Calvin B. Harley", "Peter Flom", "Anitha Suram", "Joseph M. Raffaele"]
 title = "A Natural Product Telomerase Activator Lengthens Telomeres in Humans: A Randomized, Double Blind, and Placebo Controlled Study"
@@ -14,7 +14,7 @@ leaves = ["a-drug-lengthens-chromosome-ends-in-a-person"]
 branches = ["damaged-dna"]
 moved_range = false
 settled_stage = false
-verify = ["The date it was first available: the Europe PMC paper database gives 2016-03-30 online, the Crossref record gives the December 2016 issue."]
 notes = """
 Logged by the weekly reading of 2026-12-06 from the abstract in the Crossref record and the Europe PMC paper database; the publisher's page was not opened.
+Date settled 2026-12-11: first available online ahead of print on 2016-03-30 (Europe PMC, electronic publication date, PubMed id 26950204), in the December 2016 print issue (Crossref, which also shows the DOI registered on 2016-03-07, consistent with an early online version). The record uses the earlier date, when readers could first read it.
 """
