@@ -18,7 +18,7 @@ to order, which is why it sits on the branch for replacing what ageing wears out
 test = """
 A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the
 purpose and lives for at least thirty days with that organ doing its job, in a report by the
-transplant centre or a peer-reviewed paper. For the clinic rung: a regulator approves such an
+transplant center or a peer-reviewed paper. For the clinic rung: a regulator approves such an
 organ for use outside a trial. For wide use: pig organs are a routine option on the transplant
 list in at least one country."""
 settler = "The transplant center's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record"
@@ -107,3 +107,10 @@ old = "(nothing; text added at the end of the reasoning)"
 new = "[Note 2026-11-27: the first patient past a full year without dialysis, the 33-person trial due to start in early 2027 and the first heart trial (all in the notes) were weighed and the years held. The likely year already assumes the trials reach full size by 2028, which a trial starting in 2027 fits.]"
 why = "An older question from the weekly readings, checked against its sources on 2026-11-27: the news of November 2026 was weighed against the years. I weighed it and held the years. No stage or year changed."
 publication = "egenesis-2026-one-year"
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the\npurpose and lives for at least thirty days with that organ doing its job, in a report by the\ntransplant centre or a peer-reviewed paper. For the clinic rung: a regulator approves such an\norgan for use outside a trial. For wide use: pig organs are a routine option on the transplant\nlist in at least one country."
+new = "A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the\npurpose and lives for at least thirty days with that organ doing its job, in a report by the\ntransplant center or a peer-reviewed paper. For the clinic rung: a regulator approves such an\norgan for use outside a trial. For wide use: pig organs are a routine option on the transplant\nlist in at least one country."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

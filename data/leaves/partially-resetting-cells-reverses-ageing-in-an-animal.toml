@@ -22,7 +22,7 @@ measures sight and not a marker of biological age; a separate entry holds the do
 test = """
 A living animal given a brief, controlled dose of reprogramming genes afterwards has a measured
 marker of biological age (a clock read from the chemical marks on its DNA, a restored tissue
-function) moved towards youth, compared with untreated controls, in a peer-reviewed report. The
+function) moved toward youth, compared with untreated controls, in a peer-reviewed report. The
 first-human rung needs the same in a person. For the clinic rung: a regulator approves a
 cell-resetting treatment for any condition, so a doctor can give it outside a trial."""
 settler = "Peer-reviewed reports; the trial registry and report for the first person treated; the regulator's approval record for the clinic rung"
@@ -96,3 +96,10 @@ old = "(nothing; text added at the end of the notes)"
 new = "Added 2026-11-27: a foundation says these genes reached a person earlier, outside any trial. The KHL Foundation's release of 2026-09-30 says that a woman was given an experimental therapy of 11 genes, three of them these cell-resetting genes, on 2026-03-11, through a programme led by the doctor Patrick Sewell and Triple Helix Science, and that a small number of people have had it. The release names no trial, clinic, country or regulator and reports no measured result, and the foundation says it is still checking the order of events before calling this a first. It does not meet the test, which asks for a measured marker of age moved in a peer-reviewed report, so the stage is unchanged."
 why = "The weekly reading of 2026-11-27 found the foundation's release; the note records what it says and why it does not meet the test."
 publication = "khl-foundation-2026"
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A living animal given a brief, controlled dose of reprogramming genes afterwards has a measured\nmarker of biological age (a clock read from the chemical marks on its DNA, a restored tissue\nfunction) moved towards youth, compared with untreated controls, in a peer-reviewed report. The\nfirst-human rung needs the same in a person. For the clinic rung: a regulator approves a\ncell-resetting treatment for any condition, so a doctor can give it outside a trial."
+new = "A living animal given a brief, controlled dose of reprogramming genes afterwards has a measured\nmarker of biological age (a clock read from the chemical marks on its DNA, a restored tissue\nfunction) moved toward youth, compared with untreated controls, in a peer-reviewed report. The\nfirst-human rung needs the same in a person. For the clinic rung: a regulator approves a\ncell-resetting treatment for any condition, so a doctor can give it outside a trial."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

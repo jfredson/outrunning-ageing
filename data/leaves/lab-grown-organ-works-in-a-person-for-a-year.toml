@@ -17,7 +17,7 @@ replace a surface or a tube, not an organ's job."""
 test = """
 An organ built outside the body from living cells, with or without a printed scaffold, is placed
 in a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here
-means a bladder, kidney, liver, heart, lung, pancreas, windpipe, oesophagus or length of
+means a bladder, kidney, liver, heart, lung, pancreas, windpipe, esophagus or length of
 intestine; skin, cartilage, cornea and blood vessels are counted as tissues and left out. For the
 clinic rung: a regulator approves an engineered organ for use outside a trial."""
 settler = "Peer-reviewed reports with follow-up of a year or more; a regulator's approval record if an engineered organ is approved"
@@ -58,3 +58,10 @@ field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
 why = "An outside review of the year ranges ran on 2026-10-17 (by an AI model from another company, Google's Gemini 3.1 Pro in its preview version, given the treatments in four groups) and left this range as it is, with a line saying why. Every point the review of 2026-10-17 raised has been answered, so this estimate moves from a first estimate, not yet reviewed, to a reviewed one, as the rules for the record and for outside reviews say; no year changed."
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "An organ built outside the body from living cells, with or without a printed scaffold, is placed\nin a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here\nmeans a bladder, kidney, liver, heart, lung, pancreas, windpipe, oesophagus or length of\nintestine; skin, cartilage, cornea and blood vessels are counted as tissues and left out. For the\nclinic rung: a regulator approves an engineered organ for use outside a trial."
+new = "An organ built outside the body from living cells, with or without a printed scaffold, is placed\nin a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here\nmeans a bladder, kidney, liver, heart, lung, pancreas, windpipe, esophagus or length of\nintestine; skin, cartilage, cornea and blood vessels are counted as tissues and left out. For the\nclinic rung: a regulator approves an engineered organ for use outside a trial."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

@@ -15,7 +15,7 @@ called uPAR, and the engineered cells cleared aged cells from the livers of mice
 scarring and improved the organ. A 2024 follow-up from the same group reported that one dose in
 young mice protected them into old age. Nothing of the kind has been tried in a person."""
 test = """
-A person is given their own, or a donor's, immune cells engineered to recognise and kill aged
+A person is given their own, or a donor's, immune cells engineered to recognize and kill aged
 cells, and afterwards has measurably fewer such cells in a tissue sample or a validated blood
 marker, in a peer-reviewed report. The animal rung is the same in a living animal. For the clinic
 rung: a regulator approves such a cell therapy for an age-related condition."""
@@ -62,3 +62,10 @@ field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
 why = "An outside review of the year ranges ran on 2026-10-17 (by an AI model from another company, Google's Gemini 3.1 Pro in its preview version, given the treatments in four groups) and left this range as it is, with a line saying why. Every point the review of 2026-10-17 raised has been answered, so this estimate moves from a first estimate, not yet reviewed, to a reviewed one, as the rules for the record and for outside reviews say; no year changed."
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A person is given their own, or a donor's, immune cells engineered to recognise and kill aged\ncells, and afterwards has measurably fewer such cells in a tissue sample or a validated blood\nmarker, in a peer-reviewed report. The animal rung is the same in a living animal. For the clinic\nrung: a regulator approves such a cell therapy for an age-related condition."
+new = "A person is given their own, or a donor's, immune cells engineered to recognize and kill aged\ncells, and afterwards has measurably fewer such cells in a tissue sample or a validated blood\nmarker, in a peer-reviewed report. The animal rung is the same in a living animal. For the clinic\nrung: a regulator approves such a cell therapy for an age-related condition."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

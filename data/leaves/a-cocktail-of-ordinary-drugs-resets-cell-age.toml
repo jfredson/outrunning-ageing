@@ -15,7 +15,7 @@ that a chemical mix could fully reset human cells. In 2025 peer-reviewed reports
 test = """
 A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a
 measured marker of biological age (a clock read from the chemical marks on its DNA, a restored
-tissue function) moved towards youth compared with untreated controls, in a peer-reviewed report;
+tissue function) moved toward youth compared with untreated controls, in a peer-reviewed report;
 that is the animal rung. The first-human rung needs the same in a person; the clinic rung a
 regulator's approval of such a mix for any condition."""
 settler = "Peer-reviewed reports; the trial registry and report for the first person treated; the regulator's approval record for the clinic rung"
@@ -84,3 +84,10 @@ field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
 why = "An outside review of the ranges of years ran on 2026-10-17 (by Google's Gemini 3.1 Pro, an AI model, in its preview version, sent the records in four parts) and left this range as it is, with a line saying why. Every point the outside review of 2026-10-17 raised has been answered, so the estimate moves from a first estimate, not yet reviewed, to reviewed, as the rules for the records and for the review say; no year changed."
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a\nmeasured marker of biological age (a clock read from the chemical marks on its DNA, a restored\ntissue function) moved towards youth compared with untreated controls, in a peer-reviewed report;\nthat is the animal rung. The first-human rung needs the same in a person; the clinic rung a\nregulator's approval of such a mix for any condition."
+new = "A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a\nmeasured marker of biological age (a clock read from the chemical marks on its DNA, a restored\ntissue function) moved toward youth compared with untreated controls, in a peer-reviewed report;\nthat is the animal rung. The first-human rung needs the same in a person; the clinic rung a\nregulator's approval of such a mix for any condition."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."
