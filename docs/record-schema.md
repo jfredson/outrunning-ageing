@@ -1,6 +1,6 @@
 # Record schema and data format
 
-Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and **PROPOSED, not yet ruled**: Claude proposed the layout below with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", per the ground rule John set on 2026-09-08. Until John rules, this document is what `scripts/compute.py validate` enforces, and every choice in it is open to him. Three choices depart from the kickoff document and say why (decisions 2, 4 and 11). A change to the layout is a new proposal, made the same way.
+Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and proposed by Claude, with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", per the ground rule John set on 2026-09-08. **John accepted all of it on 2026-10-16**, and later additions are dated where they fall. This document is what `scripts/compute.py validate` enforces. Three choices depart from the kickoff document and say why (decisions 2, 4 and 11). A change to the layout is a new proposal, made the same way.
 
 The shape is The Quiet Galaxy's (`quiet-galaxy/docs/record-schema.md`, ruled by John 2026-10-16): one TOML file per record, ids that are also public addresses and are never renamed, world dates as text and project dates as TOML dates, top-level fields before tables, unknown fields refused, a retired-ids list, and a verify list on every record. The stage ladder is The Upgrade Tree's (`upgrade-tree/docs/upgrade-schema.md`), keys and all, so the two records can point at each other.
 
@@ -153,7 +153,7 @@ Eight `[[branch]]` tables, in order. The eight keys are fixed in the script; a f
 | `[[revision]]` | no | One per change to any field after the file's first commit, newest last. Fields: `date` (TOML date), `field`, `old`, `new`, `why` (all yes), `publication` (no; an id that must exist). A stage change and an estimate change always get one. |
 | `verify`, `notes`, `example` | no | As above. |
 
-### How a leaf's state feeds the headline (proposed)
+### How a leaf's state feeds the headline (ruled 2026-10-16)
 
 The computation needs one thing from every tracked leaf: the year it reaches `in-clinical-use`. The state supplies it two ways:
 
@@ -499,7 +499,7 @@ Raised by the session that built the story page's "what changed" section on 2026
 
 ## Known simplifications
 
-- **The headline's parameters are in `docs/method.md`**, proposed with confidence and alternatives and not yet ruled: the triangle draw, the lag from the clinic to ordinary people, the fixed dates 2050 and 2100, the number of runs, the seed, and the readiness rule for `run`.
+- **The headline's parameters are in `docs/method.md`**, proposed with confidence and alternatives and accepted by John on 2026-10-16: the triangle draw, the lag from the clinic to ordinary people, the fixed dates 2050 and 2100, the number of runs, the seed, and the readiness rule for `run`.
 - **The estimate is set by hand with a written reason**, not computed from the publications. That is deliberate: the reason is the arguable part.
 - **A reading covers what it covers.** The validator does not insist that every tracked leaf, claim or self-experiment was read, for the reason given under the scan record.
 - **The sibling check is a weekly-reading procedure**, not a validator rule, for the reason in decision 7; the validator checks only that the sibling's stage, when written, is a rung on the ladder.
