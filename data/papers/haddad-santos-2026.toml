@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "haddad-santos-2026"
+date = "2026-12-07"
+added_on = 2026-12-13
+authors = ["Diogo Haddad Santos", "Carolina B. Moura", "Wyllians V. Borelli", "Pedro Schmidt dos R. M. Figueiredo", "Matheus Kormanski", "Ana Carolina Gomes", "Sephora Almeida", "João Henrique Reis Duque Estrada", "Anderson Matheus Pereira da Silva", "Natália Juliana Nardelli Gonçalves", "Livia Avallone", "Henrique Cal", "and 10 more"]
+title = "Real-World Use Of Anti-Amyloid Therapies in Latin America: A Multicenter Cohort from Brazil"
+venue = "medRxiv (preprint, not peer reviewed)"
+link = "https://doi.org/10.64898/2026.12.04.26369689"
+finding = """
+At private memory clinics in three Brazilian states, 155 people were given at least one infusion of donanemab (121) or lecanemab (34) between 2023-07 and 2026-10. Brain swelling or bleeding showed on scans in 16 of the 133 with enough follow-up (12.0 per cent), less often than in the trials that led to approval, with 2 severe cases. The study gives no share of eligible people treated.
+"""
+leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract in the Europe PMC paper database and the Crossref record.
+"""

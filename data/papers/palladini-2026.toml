@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "palladini-2026"
+date = "2026-12-12"
+added_on = 2026-12-13
+authors = ["Giovanni Palladini", "Thibaud Damy", "Sharmila Dorbala", "Nowell Fine", "Pablo Garcia-Pavia", "Julian D. Gillmore", "Mazen Hanna", "Dariusz Korczyk", "Jun Koyama", "Mathew S. Maurer", "Frederick L. Ruberg", "Fabian aus dem Siepen", "and 1 more"]
+title = "Diagnosis and treatment of ATTR wild type amyloidosis: ISA guidelines"
+venue = "Amyloid, 1–27 (2026)"
+link = "https://doi.org/10.1080/13506129.2026.2774868"
+finding = """
+The International Society of Amyloidosis's guidelines for the age-related form of this heart disease say that the two drugs that steady the protein (tafamidis and acoramidis) and one that stops the liver making it (vutrisiran) lower deaths and heart admissions, that a fourth (eplontersen) missed its main goal, and that there is not yet enough evidence to recommend giving a drug of each kind together. They give no figure for how many eligible people are treated.
+"""
+leaves = ["drug-stops-a-misfolded-protein-piling-up-in-the-heart"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract in the Europe PMC paper database and the Crossref record; the publisher's page refused.
+"""

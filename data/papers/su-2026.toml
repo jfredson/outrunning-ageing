@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "su-2026"
+date = "2026-12-11"
+added_on = 2026-12-13
+authors = ["Jie Su", "Guang-Zheng Shi", "Peng-Fei Xu", "Han Liu", "Zhu Chen", "Sai-Juan Chen"]
+title = "Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging"
+venue = "Nature Aging 6, 2602–2622 (2026)"
+link = "https://doi.org/10.1038/s43587-026-01281-1"
+finding = """
+Mapping the chemistry of old mouse bone marrow, the authors found one region where a fat, oleic acid, runs short and the blood-making stem cells wear out. Giving it back to living old mice restored the old stem cells' function and their ability to rebuild the blood after transplant, and reversed the age-related tilt of the blood towards one family of cells; no test of the immune response, such as a vaccination, was reported.
+"""
+leaves = ["an-old-animals-blood-stem-cells-are-rejuvenated"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract on PubMed and the Crossref record; the journal's full text is for subscribers.
+"""

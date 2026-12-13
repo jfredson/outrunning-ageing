@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "barlabe-2026"
+date = "2026-12-10"
+added_on = 2026-12-13
+authors = ["Paula Barlabé", "Adrià Valero-Cabeza", "Marta Moya-Jódar", "Carolina Barreda", "Gloria Abizanda", "Elena Iglesias", "Manuel María Mazo Vega", "Sonia Heras", "Francisco Alberto García-Vázquez", "Ana Pérez-Ruiz", "Gianluca Amadei", "Graziano Martello", "and 5 more"]
+title = "Modulation of host Myc enhances interspecies chimerism and cardiac complementation via cell competition"
+venue = "bioRxiv (preprint, not peer reviewed)"
+link = "https://doi.org/10.64898/2026.12.07.771819"
+finding = """
+A group at the University of Navarra in Pamplona, with Hiromitsu Nakauchi among the authors, reports that turning down a cell-competition signal in the host mouse embryo raised the share of added human stem cells in early mouse embryos and made rat hearts grown in mice form more often. It works on the host embryo pushing out foreign cells, but only in mice and at an early embryo stage, not in an animal born with a working, mostly human organ.
+"""
+leaves = ["a-human-organ-is-grown-inside-an-animal"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the Crossref record and the abstract read through the preprint server's data interface; the preprint server's own page refused.
+"""

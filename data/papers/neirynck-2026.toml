@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "neirynck-2026"
+date = "2026-12-09"
+added_on = 2026-12-13
+authors = ["R. E. Neirynck", "F. A. Bauters", "M. L. De Buyzere", "J. A. Chirinos", "E. R. Rietzschel", "T. De Meyer"]
+title = "Nocturnal oxygenation and the circulating proteome: metabolic reprogramming and accelerated organ ageing in the general population"
+venue = "eBioMedicine (2026, online ahead of the January 2027 issue)"
+link = "https://doi.org/10.1016/j.ebiom.2026.106600"
+finding = """
+In 951 middle-aged adults in Belgium, the authors read eleven organ ages from more than 6,000 blood proteins and linked lower oxygen levels during sleep to older pancreas, kidney and brain ages. People were measured at one point in time, so the study uses the organ ages rather than testing whether they predict disease.
+"""
+leaves = ["an-age-for-each-organ-is-read-from-blood-proteins"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract in the Europe PMC paper database and the Crossref record.
+"""
