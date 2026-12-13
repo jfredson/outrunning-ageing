@@ -59,7 +59,7 @@ reading does that, from this file, after opening each source itself.
 7. **Report.** A short numbered list and nothing else: the five most important stories, each with its
    date and what it bears on; then the counts; then the limits that cut.
 
-Plain language, UK spelling, absolute dates, and no bare ids: a treatment is named in words with its id
+Plain language, American spelling (but "ageing"), absolute dates, and no bare ids: a treatment is named in words with its id
 beside it.
 
 ## The routine

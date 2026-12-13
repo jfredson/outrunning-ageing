@@ -8,7 +8,7 @@ title = "A Natural Product Telomerase Activator Lengthens Telomeres in Humans: A
 venue = "Rejuvenation Research 19(6): 478–484 (2016)"
 link = "https://doi.org/10.1089/rej.2015.1793"
 finding = """
-In a randomised, double-blind, placebo-controlled trial of the supplement TA-65 in 117 fairly healthy people aged 53 to 87, those on the lower dose gained about 530 base pairs of telomere length in blood cells over a year, while the placebo group lost about 290. The higher dose did not differ significantly from placebo.
+In a randomized, double-blind, placebo-controlled trial of the supplement TA-65 in 117 fairly healthy people aged 53 to 87, those on the lower dose gained about 530 base pairs of telomere length in blood cells over a year, while the placebo group lost about 290. The higher dose did not differ significantly from placebo.
 """
 leaves = ["a-drug-lengthens-chromosome-ends-in-a-person"]
 branches = ["damaged-dna"]

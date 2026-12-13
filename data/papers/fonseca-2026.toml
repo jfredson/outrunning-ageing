@@ -8,7 +8,7 @@ title = "mTOR Inhibitors for Healthspan Extension: A Meta-Analysis of Randomized
 venue = "Journal of Drugs in Dermatology 25(12): 1105–1110 (2026)"
 link = "https://doi.org/10.36849/jdd.10010"
 finding = """
-Pooling five randomised trials of 2,294 adults aged 40 and over given rapamycin, everolimus or RTB101, the authors found better vaccine responses, fewer chest infections and no more side effects than placebo (risk ratio 0.99). They say claims about healthy lifespan need longer trials.
+Pooling five randomized trials of 2,294 adults aged 40 and over given rapamycin, everolimus or RTB101, the authors found better vaccine responses, fewer chest infections and no more side effects than placebo (risk ratio 0.99). They say claims about healthy lifespan need longer trials.
 """
 leaves = ["rapamycin-improves-an-age-related-measure-in-older-people"]
 branches = ["energy-and-fuel"]

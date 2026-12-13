@@ -73,8 +73,11 @@ The Sentient Horizons design standard (section 1a, ruled by John 2026-10-08) app
 words "node", "leaf", "trunk", "scan", "ledger", "schema" and "settler" stay in `docs/` and
 `scripts/`. On a public page a treatment is a treatment, a branch is a branch, the test is
 "what would count", and "hallmark", "senolytic" and "epigenetic" each get their plain meaning
-before the word, if the word is used at all. UK spelling throughout ("ageing"), as the kickoff
-rules and as The Upgrade Tree's record already uses.
+before the word, if the word is used at all. American spelling throughout (switched from UK
+spelling on 2026-12-13 at John's request, as on the sibling sites), with one exception: "ageing"
+stays British everywhere, because it is in the site's name and address. Quotations, titles of
+published works, search queries as run, the old and new values in change histories, a leaf's
+`test`, and proper names written with British spelling keep their spelling.
 
 ## No disclaimers, and no raw record text on public pages
 

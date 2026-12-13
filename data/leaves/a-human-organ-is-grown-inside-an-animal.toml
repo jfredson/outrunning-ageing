@@ -21,7 +21,7 @@ cells, and that organ does its job in the animal, in a peer-reviewed report; tha
 rung. The first-human rung is such an organ transplanted into a person and working for at least
 thirty days. For the clinic rung: a regulator approves organs grown this way for use outside a
 trial."""
-settler = "Peer-reviewed reports; the transplant centre's report and the regulator's record for the later rungs"
+settler = "Peer-reviewed reports; the transplant center's report and the regulator's record for the later rungs"
 stage = "idea-only"
 status = "tracked"
 horizon = "far"

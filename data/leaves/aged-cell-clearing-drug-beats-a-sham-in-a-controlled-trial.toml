@@ -9,17 +9,17 @@ name = "A drug that clears aged cells beats a sham treatment in a controlled tri
 branch = "worn-out-cells"
 description = """
 Clearing aged cells (cells that have stopped dividing but will not die, and inflame their
-neighbours) from a person is one thing; making a person measurably better is another. This entry
+neighbors) from a person is one thing; making a person measurably better is another. This entry
 is the second: a controlled trial in which people given such a drug do better on the trial's main
 measure than people given a sham or placebo. The first such result came in a small trial in the
 eye: in 2022 the company Unity Biotechnology reported that a single injection of its drug UBX1325
-into the eyes of people with diabetic macular oedema (swelling at the back of the eye) improved
+into the eyes of people with diabetic macular edema (swelling at the back of the eye) improved
 their vision over twenty-four weeks compared with a sham injection, and the trial was published in a
 peer-reviewed journal in 2025. The follow-on trial against the standard drug missed its main goal
 in 2025 and the company let its staff go, so the result stands but nothing is approved. A second
 controlled result came on 2026-10-01: in a phase 2 trial in Amsterdam, 31 people with scarred fatty
 liver were given a by-mouth course of two drugs that clear aged cells (dasatinib and quercetin) or a
-placebo, and 47 per cent of those treated, against 7 per cent on placebo, had at least one stage
+placebo, and 47 percent of those treated, against 7 percent on placebo, had at least one stage
 less scarring on biopsy without the disease worsening."""
 test = """
 A controlled trial in people, with a placebo or sham group, in which a drug meant to kill aged
@@ -45,8 +45,8 @@ holding patents on drugs of this class. Two other entries on this branch hold th
 tissue sample) and the knee result; this one holds the clinical benefit.
 Added 2026-10-20, after the liver trial report was read in full: the authors call its result hypothesis-generating, not
 confirmatory, pending a larger trial. Four of the 31 people did not finish, three of them on the drugs, and all four were
-counted as not improved; counted the way least favourable to the drugs, the result is no longer significant (P = 0.068).
-More of the treated group had type 2 diabetes at the start (76.5 per cent against 35.7 per cent), and blood and scan
+counted as not improved; counted the way least favorable to the drugs, the result is no longer significant (P = 0.068).
+More of the treated group had type 2 diabetes at the start (76.5 percent against 35.7 percent), and blood and scan
 measures of liver scarring did not differ between the groups after 21 weeks. The trial stays a second, weaker controlled
 result beside the 2022 eye trial; the stage and the years are unchanged."""
 
@@ -62,7 +62,7 @@ set_on = 2026-10-16
 why = """
 One positive controlled trial exists, small and in one eye condition, and the company that ran it
 has no staff. Reaching the clinic needs a sponsor to carry a drug of this class through a large
-trial and an approval; several academic and company programmes in the knee, the lung and the eye
+trial and an approval; several academic and company programs in the knee, the lung and the eye
 are at early stages. The likely year assumes one of them reads out positive in the early 2030s
 and approval follows in two or three years; the earliest assumes the UBX1325 asset is picked up
 and a confirmatory trial starts within two years; the latest allows for the whole first generation

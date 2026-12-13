@@ -275,7 +275,7 @@ queries = [
   "mitochondria transfer therapy first patients news this week",
 ]
 search_short = "No new report in the window."
-found = "The searches returned the known stroke and children's trials and the small paediatric rare-disease report, plus a preprint case report of mitochondria injected into a patient's eyes with no vision restored. Nothing is dated in the window."
+found = "The searches returned the known stroke and children's trials and the small pediatric rare-disease report, plus a preprint case report of mitochondria injected into a patient's eyes with no vision restored. Nothing is dated in the window."
 
 [[item]]
 leaf = "rapamycin-improves-an-age-related-measure-in-older-people"
@@ -349,7 +349,7 @@ queries = [
   "pig kidney heart xenotransplant patient transplant centre press release November 2026",
   "FDA clearance gene-edited pig organ clinical trial eGenesis United Therapeutics this week",
 ]
-found = "No transplant centre release or paper dated in the window turned up. The searches returned the 2025 clearance of the United Therapeutics and eGenesis kidney trials, the 2024 and January 2025 cases at NYU Langone and Massachusetts General, and the September 2026 Lancet report of a pig kidney working for 271 days, which the records already hold."
+found = "No transplant center release or paper dated in the window turned up. The searches returned the 2025 clearance of the United Therapeutics and eGenesis kidney trials, the 2024 and January 2025 cases at NYU Langone and Massachusetts General, and the September 2026 Lancet report of a pig kidney working for 271 days, which the records already hold."
 
 [[item]]
 leaf = "an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"
@@ -413,7 +413,7 @@ queries = [
   "biological age blood test FDA clearance OR health system routine care news November 2026",
 ]
 search_short = "Quest/Humanity press release itself not found; only trade coverage and Quest landing page appeared in search, not opened."
-found = "No result dated in the window turned up. The searches returned older clock validation papers and a trade-press account of Quest Diagnostics selling a 29-dollar biological age add-on through about 2,000 centres; it is undated in the results and is a consumer wellness sale, which the entry says is not a rung."
+found = "No result dated in the window turned up. The searches returned older clock validation papers and a trade-press account of Quest Diagnostics selling a 29-dollar biological age add-on through about 2,000 centers; it is undated in the results and is a consumer wellness sale, which the entry says is not a rung."
 
 [[item]]
 leaf = "a-regulator-accepts-a-marker-of-ageing-as-proof-a-treatment-worked"
@@ -432,7 +432,7 @@ queries = [
   "FDA ageing as indication TAME trial metformin regulator November 2026",
   "ageing recognised as disease drug approval regulator news this week November 2026",
 ]
-found = "No regulator act dated in the window turned up. The searches returned coverage of US regulator officials discussing ageing at a September 2026 conference and a note that no major regulator recognises ageing as a treatable condition, plus older metformin trial background."
+found = "No regulator act dated in the window turned up. The searches returned coverage of US regulator officials discussing ageing at a September 2026 conference and a note that no major regulator recognizes ageing as a treatable condition, plus older metformin trial background."
 
 [[item]]
 leaf = "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"

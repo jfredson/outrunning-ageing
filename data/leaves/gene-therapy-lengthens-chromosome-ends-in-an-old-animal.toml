@@ -29,7 +29,7 @@ horizon = "far"
 
 notes = """
 The same Madrid group later reported telomerase gene therapy repairing lung scarring and
-anaemia in mice with short telomeres. A separate entry on this branch holds the one human result
+anemia in mice with short telomeres. A separate entry on this branch holds the one human result
 of lengthened telomeres, which came from an ordinary hormone drug and not a gene therapy. The
 reason this entry's horizon is far is the cancer question: a treatment that lengthens telomeres
 in every cell lengthens them in any cancer cell too, and a regulator will want decades of data.

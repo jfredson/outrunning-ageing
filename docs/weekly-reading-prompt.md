@@ -11,7 +11,7 @@ Written 2026-10-17, the day the site went live, in the session that built the we
 > 3. If the push to main is refused, the publish command parks the commit on a branch named claude/reading-YYYY-MM-DD and says so; report the branch name and do not retry or look for another route. If that push is refused too, put the reading record's contents in your final report and stop.
 > 4. Finish with the report format the procedure specifies: a short numbered list, John's action items first. No prose beyond that.
 >
-> Get the date in John's time zone first (`TZ=America/Los_Angeles date +%F`); all dates you write are absolute, year-month-day. Web search is your main tool; use it for every record, at least twice. Plain language throughout, UK spelling, and never a bare id: every treatment, claim, self-experiment and publication is named in words beside its id.
+> Get the date in John's time zone first (`TZ=America/Los_Angeles date +%F`); all dates you write are absolute, year-month-day. Web search is your main tool; use it for every record, at least twice. Plain language throughout, American spelling (but "ageing"), and never a bare id: every treatment, claim, self-experiment and publication is named in words beside its id.
 
 ## How the scheduled task is to be created
 
@@ -52,6 +52,6 @@ John ruled "Split into two runs" on 2026-11-09, after the reading of that day ra
 > 3. If the push to main is refused, the publish command parks the commit on a branch named claude/sweep-YYYY-MM-DD and says so; report the branch name and do not retry or look for another route.
 > 4. Finish with the report the procedure specifies: a short numbered list. No prose beyond that.
 >
-> Get the date in John's time zone first (`TZ=America/Los_Angeles date +%F`); all dates you write are absolute, year-month-day. Plain language throughout, UK spelling, and never a bare id.
+> Get the date in John's time zone first (`TZ=America/Los_Angeles date +%F`); all dates you write are absolute, year-month-day. Plain language throughout, American spelling (but "ageing"), and never a bare id.
 
 **Created 2026-11-09** with the scheduled-task tools: id `trig_01Sa7LaUWiV1Nzsq2BaLvmYc` (the weekly sweep routine), page https://claude.ai/code/routines/trig_01Sa7LaUWiV1Nzsq2BaLvmYc, schedule `CRON_TZ=America/Los_Angeles 0 5 * * 0`. First scheduled firing: Sunday 2026-11-15 at about 05:07 Pacific.

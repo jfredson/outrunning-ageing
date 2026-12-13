@@ -8,7 +8,7 @@ title = "IL-1β-neutralizing antibody canakinumab for lung precancer interceptio
 venue = "Nature Medicine 32, 4526–4538 (2026)"
 link = "https://doi.org/10.1038/s41591-026-04780-1"
 finding = """
-In a trial with no comparison group, canakinumab, the antibody that blocks one inflammation signal and cut heart attacks in an earlier large heart trial, was given to people with lung nodules that might turn into cancer. At the planned interim look none of the first 15 reached a 30 per cent shrinkage, so the futility rule was met; 10 of 15 saw some shrinkage and the drug was well tolerated, and the main goal was changed to no growth.
+In a trial with no comparison group, canakinumab, the antibody that blocks one inflammation signal and cut heart attacks in an earlier large heart trial, was given to people with lung nodules that might turn into cancer. At the planned interim look none of the first 15 reached a 30 percent shrinkage, so the futility rule was met; 10 of 15 saw some shrinkage and the drug was well tolerated, and the main goal was changed to no growth.
 """
 leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
 branches = ["inflammation-and-signalling"]

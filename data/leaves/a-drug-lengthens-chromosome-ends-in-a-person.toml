@@ -28,7 +28,7 @@ status = "tracked"
 horizon = "mid"
 
 notes = """
-Danazol is a prescription drug, and doctors at a few specialist centres give it to people with
+Danazol is a prescription drug, and doctors at a few specialist centers give it to people with
 telomere diseases on the strength of this trial. That is off-label use, which the test excludes
 from the clinic rung on purpose, so that the rung means a regulator looked at the evidence. A
 telomerase gene therapy, the other route to the same result, has its own entry at the animal
@@ -36,12 +36,12 @@ rung.
 Checked 2026-10-17: the long-term follow-up is a research letter in Blood Advances (Lee and colleagues, volume 10, pages 208 to 212,
 online 2025-10-22, https://doi.org/10.1182/bloodadvances.2025017860; open access, https://pmc.ncbi.nlm.nih.gov/articles/PMC12805271/).
 It reports 26 evaluable patients, median follow-up 3.3 years, and says danazol 'stabilized telomere attrition'. Telomere length was
-re-measured by flow-FISH (a different method from the 2016 trial's): in two patients with stored samples from enrolment and two
+re-measured by flow-FISH (a different method from the 2016 trial's): in two patients with stored samples from enrollment and two
 years after treatment it was stable, in eight patients followed after the trial it was stable whether or not danazol was restarted,
 and 'no significant TL elongation was observed in this limited number of samples'; the authors call the analysis limited by cohort
 size. The figures from the 2024 conference abstract (stable in five of nine evaluable patients, shortening in three, lengthening in
 one) are not in the letter and are no longer used here. The stage rests on the 2016 report of lengthening by its own method.
-Added 2026-11-27: a second trial of danazol in lung scarring, which the record did not name until now. The French ANDROTELO trial (Sicre de Fontbrune and colleagues, ERJ Open Research, volume 12, issue 2, online 2025-11-09, https://doi.org/10.1183/23120541.00905-2025) gave danazol for a year to 24 people with lung scarring and 5 with bone-marrow failure, all carrying faults in telomere genes. Only 10 of the 24 with lung scarring finished the year: 9 stopped because of side effects and 3 died, so the authors write that danazol was poorly tolerated and that its effect could not be judged. All 5 with marrow failure finished and had at least a partial response. The report gives no telomere length after treatment, so it does not bear on the stage. It does weigh towards the later years, which already assume that no sponsor carries danazol towards an approval, so the years are unchanged.
+Added 2026-11-27: a second trial of danazol in lung scarring, which the record did not name until now. The French ANDROTELO trial (Sicre de Fontbrune and colleagues, ERJ Open Research, volume 12, issue 2, online 2025-11-09, https://doi.org/10.1183/23120541.00905-2025) gave danazol for a year to 24 people with lung scarring and 5 with bone-marrow failure, all carrying faults in telomere genes. Only 10 of the 24 with lung scarring finished the year: 9 stopped because of side effects and 3 died, so the authors write that danazol was poorly tolerated and that its effect could not be judged. All 5 with marrow failure finished and had at least a partial response. The report gives no telomere length after treatment, so it does not bear on the stage. It does weigh toward the later years, which already assume that no sponsor carries danazol toward an approval, so the years are unchanged.
 Added 2026-11-27: the low-dose danazol trial run by the National Heart, Lung, and Blood Institute (https://clinicaltrials.gov/study/NCT03312400) stopped early because too few people joined, after 18, and posted its results on 2026-10-27. Its main measure was how many people's telomeres shortened at half their earlier rate or less after six months: 5 of 8 on the lower dose and 5 of 10 on the higher. That is slower shortening, not lengthening, and the trial had no untreated group, so it does not bear on the stage. Its registry entry says the early closure limited what the trial could show.
 """
 
@@ -63,7 +63,7 @@ range on 2026-10-17 on an outside review's proposal: the long-term follow-up of 
 patients re-measured, so a sponsor could not file for a lengthening claim on the data in hand; and
 the trial registry (its entry for the TELO-SCOPE trial) shows the one phase 2 trial aimed at
 telomere attrition, in lung scarring, stopped for futility in 2025, the other danazol trials small, completed or of unknown
-status, no phase 3, and no sponsor carrying a generic hormone towards an approval. The earliest now
+status, no phase 3, and no sponsor carrying a generic hormone toward an approval. The earliest now
 assumes a new confirmatory trial of danazol or a relative starts within a few years and reports
 lengthening by the 2016 trial's method; the likely assumes a new molecule has to go through every
 trial phase for a rare disease; the latest allows for no sponsor ever taking it up, in which case the
@@ -88,7 +88,7 @@ date = 2026-10-17
 field = "estimate.rung.in-clinical-use.earliest"
 old = 2030
 new = 2038
-why = "Accepted from an outside review's proposal of 2026-10-17 for this range: the earliest had assumed a filing on existing data within four years, and the record's own long-term follow-up (Lee and colleagues, Blood Advances 10, 208 to 212, 2026, https://doi.org/10.1182/bloodadvances.2025017860) found no significant lengthening in the few patients re-measured, so no filing for a lengthening claim can rest on the data in hand; the trial registry shows no sponsor carrying danazol towards an approval (its entry for the TELO-SCOPE trial)."
+why = "Accepted from an outside review's proposal of 2026-10-17 for this range: the earliest had assumed a filing on existing data within four years, and the record's own long-term follow-up (Lee and colleagues, Blood Advances 10, 208 to 212, 2026, https://doi.org/10.1182/bloodadvances.2025017860) found no significant lengthening in the few patients re-measured, so no filing for a lengthening claim can rest on the data in hand; the trial registry shows no sponsor carrying danazol toward an approval (its entry for the TELO-SCOPE trial)."
 publication = "telo-scope-2021"
 
 [[revision]]

@@ -8,7 +8,7 @@ title = "Comparative effects of exercise, nicotinamide riboside and time-restric
 venue = "medRxiv (preprint, not peer reviewed)"
 link = "https://doi.org/10.64898/2026.11.26.26369070"
 finding = """
-In a randomised trial at the University of Copenhagen, 80 healthy adults aged 65 and over had 12 weeks of aerobic exercise, nicotinamide riboside, eating within a set daily window, or nothing, and 60 were analysed. Nicotinamide riboside raised NAD in the blood sharply, but no arm changed the main measure, the inflammation marker interleukin-6, and falls in some DNA-based age readings were only nominal and differed by clock.
+In a randomized trial at the University of Copenhagen, 80 healthy adults aged 65 and over had 12 weeks of aerobic exercise, nicotinamide riboside, eating within a set daily window, or nothing, and 60 were analyzed. Nicotinamide riboside raised NAD in the blood sharply, but no arm changed the main measure, the inflammation marker interleukin-6, and falls in some DNA-based age readings were only nominal and differed by clock.
 """
 leaves = ["an-nad-raising-supplement-improves-a-function-in-a-controlled-trial", "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"]
 branches = ["energy-and-fuel"]

@@ -13,7 +13,7 @@ a human body reject them at once and add human ones that calm the rest. In Janua
 ill for a human heart lived two months on a pig's; since 2024 several people have lived on pig
 kidneys, and by November 2026 one had passed a full year. The United States regulator cleared three
 formal trials of pig kidneys in 2025, the first of which began that October, and a first trial of a
-pig heart in May 2026. It is a first human, several times over, and the first step towards organs made
+pig heart in May 2026. It is a first human, several times over, and the first step toward organs made
 to order, which is why it sits on the branch for replacing what ageing wears out."""
 test = """
 A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the
@@ -21,7 +21,7 @@ purpose and lives for at least thirty days with that organ doing its job, in a r
 transplant centre or a peer-reviewed paper. For the clinic rung: a regulator approves such an
 organ for use outside a trial. For wide use: pig organs are a routine option on the transplant
 list in at least one country."""
-settler = "The transplant centre's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record"
+settler = "The transplant center's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record"
 stage = "first-human"
 stage_reached_on = "2022-01-07"
 stage_record = "https://www.medschool.umaryland.edu/news/2022/university-of-maryland-school-of-medicine-faculty-scientists-and-clinicians-perform-historic-first-successful-transplant-of-porcine-heart-into-adult-human-with-end-stage-heart-disease.html"

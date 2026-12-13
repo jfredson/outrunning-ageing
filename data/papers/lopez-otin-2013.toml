@@ -12,7 +12,7 @@ finding = """
 A review that proposed nine "hallmarks" of ageing, the kinds of damage and malfunction that build
 up with age in most animals: unstable DNA, shortening chromosome ends, drifting gene settings,
 misfolded proteins, mis-set fuel sensing, failing power plants in the cell, worn-out cells that
-will not die, exhausted stem cells, and garbled signalling between cells. It argued that each
+will not die, exhausted stem cells, and garbled signaling between cells. It argued that each
 should get worse with age, speed ageing when made worse, and slow ageing when treated. The
 starting map for the field, and for this site's branches."""
 branches = ["worn-out-cells", "damaged-dna", "cell-settings", "broken-proteins", "energy-and-fuel", "replacing-parts", "inflammation-and-signalling", "measuring-age"]

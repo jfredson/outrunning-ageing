@@ -23,6 +23,6 @@ notes = """
 Checked against the open-access text on 2026-10-16: 33 authors as listed; nine people; dasatinib
 100 mg and quercetin 1,000 mg daily for three days; fat and skin samples on study days 0 and 14,
 so eleven days after the last dose. A corrigendum of 2020-01-23 (EBioMedicine 52, 102595,
-https://doi.org/10.1016/j.ebiom.2019.12.004) re-analysed the raw data with five added statistical
+https://doi.org/10.1016/j.ebiom.2019.12.004) re-analyzed the raw data with five added statistical
 authors and says some conclusions changed; the detail is in its appendix, not read here, so the
 finding above should be read with that in mind."""

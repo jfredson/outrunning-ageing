@@ -8,7 +8,7 @@ title = "Subgroup Analysis from a Phase 1/2 Randomized Clinical Trial of 2.6% ED
 venue = "American Journal of Ophthalmology 268, 155-164 (2024)"
 link = "https://doi.org/10.1016/j.ajo.2024.07.038"
 finding = """
-A subgroup analysis of a randomised, double-blinded, placebo-controlled early-stage trial of an eye drop, called C-KAD, in people with early age-related cataract. In 41 eyes whose contrast vision was already reduced, it reports better contrast vision than placebo, with lens density analysed in a smaller group. The drop is a different one from the lanosterol drop, and the university's news page says three of the authors are employees of the company that makes it.
+A subgroup analysis of a randomized, double-blinded, placebo-controlled early-stage trial of an eye drop, called C-KAD, in people with early age-related cataract. In 41 eyes whose contrast vision was already reduced, it reports better contrast vision than placebo, with lens density analyzed in a smaller group. The drop is a different one from the lanosterol drop, and the university's news page says three of the authors are employees of the company that makes it.
 """
 leaves = ["eye-drops-dissolve-the-clouded-protein-of-a-cataract"]
 branches = ["broken-proteins"]

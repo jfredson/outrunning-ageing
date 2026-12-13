@@ -8,7 +8,7 @@ title = "Allogeneic induced pluripotent stem cell-derived cardiomyocyte patch tr
 venue = "eBioMedicine 134: 106585 (2026)"
 link = "https://doi.org/10.1016/j.ebiom.2026.106585"
 finding = """
-Eight people with heart failure after heart attacks each had three sheets of heart muscle grown from donor stem cells placed on the heart, with three months of anti-rejection drugs. There were no deaths, tumours or serious problems traced to the graft over 12 months, but only 2 of 8 met the main measure, a rise of at least 5 points in the share of blood the heart pumps out at 26 weeks. The authors say the small, uncontrolled study cannot show the treatment works.
+Eight people with heart failure after heart attacks each had three sheets of heart muscle grown from donor stem cells placed on the heart, with three months of anti-rejection drugs. There were no deaths, tumors or serious problems traced to the graft over 12 months, but only 2 of 8 met the main measure, a rise of at least 5 points in the share of blood the heart pumps out at 26 weeks. The authors say the small, uncontrolled study cannot show the treatment works.
 """
 leaves = ["heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart"]
 branches = ["replacing-parts"]

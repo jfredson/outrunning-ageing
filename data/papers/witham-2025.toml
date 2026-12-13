@@ -8,7 +8,7 @@ title = "Metformin and physical performance in older people with probable sarcop
 venue = "The Lancet Healthy Longevity 6(3): 100695"
 link = "https://doi.org/10.1016/j.lanhl.2025.100695"
 finding = """
-72 people aged 65 and over (average age 80) with weak muscles and slow walking, in Gateshead and Newcastle, took metformin or a placebo three times a day for four months. Walking speed at four months was the same in both groups (0.57 against 0.58 metres a second). Metformin was poorly tolerated: 12 of 35 people taking it were admitted to hospital, against 3 of 36 on the placebo.
+72 people aged 65 and over (average age 80) with weak muscles and slow walking, in Gateshead and Newcastle, took metformin or a placebo three times a day for four months. Walking speed at four months was the same in both groups (0.57 against 0.58 meters a second). Metformin was poorly tolerated: 12 of 35 people taking it were admitted to hospital, against 3 of 36 on the placebo.
 """
 leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
 branches = ["energy-and-fuel"]

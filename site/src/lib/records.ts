@@ -544,7 +544,7 @@ export function plural(n: number, one: string, many: string): string {
   return `${n} ${n === 1 ? one : many}`;
 }
 
-/** "2.7%" from 0.0266; whole numbers above ten per cent, one decimal below. */
+/** "2.7%" from 0.0266; whole numbers above ten percent, one decimal below. */
 export function percent(share: number): string {
   const p = share * 100;
   if (p === 0) return '0%';
@@ -552,12 +552,12 @@ export function percent(share: number): string {
   return `${p.toFixed(1)}%`;
 }
 
-/** "2.7 per cent" for prose. */
+/** "2.7 percent" for prose. */
 export function percentWords(share: number): string {
   const p = share * 100;
   if (p === 0) return 'none';
-  if (p >= 10) return `${Math.round(p)} per cent`;
-  return `${p.toFixed(1)} per cent`;
+  if (p >= 10) return `${Math.round(p)} percent`;
+  return `${p.toFixed(1)} percent`;
 }
 
 /** "200,000" for a run count. */

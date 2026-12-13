@@ -8,7 +8,7 @@ title = "Real-World Use Of Anti-Amyloid Therapies in Latin America: A Multicente
 venue = "medRxiv (preprint, not peer reviewed)"
 link = "https://doi.org/10.64898/2026.12.04.26369689"
 finding = """
-At private memory clinics in three Brazilian states, 155 people were given at least one infusion of donanemab (121) or lecanemab (34) between 2023-07 and 2026-10. Brain swelling or bleeding showed on scans in 16 of the 133 with enough follow-up (12.0 per cent), less often than in the trials that led to approval, with 2 severe cases. The study gives no share of eligible people treated.
+At private memory clinics in three Brazilian states, 155 people were given at least one infusion of donanemab (121) or lecanemab (34) between 2023-07 and 2026-10. Brain swelling or bleeding showed on scans in 16 of the 133 with enough follow-up (12.0 percent), less often than in the trials that led to approval, with 2 severe cases. The study gives no share of eligible people treated.
 """
 leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
 branches = ["broken-proteins"]

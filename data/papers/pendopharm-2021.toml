@@ -8,7 +8,7 @@ title = "Product Monograph: MYINFLA (colchicine extended-release tablets), 0.5 m
 venue = "Health Canada's Drug Product Database, drug identification number 02519380"
 link = "https://pdf.hres.ca/dpd_pm/00062583.PDF"
 finding = """
-Canada's product monograph for MYINFLA, low-dose colchicine, gives its date of initial authorisation as 2021-08-20 and its use as the reduction of heart attacks and strokes caused by clots ("atherothrombotic events") in adults with coronary artery disease, on top of standard treatment. Health Canada's database lists the product as marketed (https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=100865).
+Canada's product monograph for MYINFLA, low-dose colchicine, gives its date of initial authorization as 2021-08-20 and its use as the reduction of heart attacks and strokes caused by clots ("atherothrombotic events") in adults with coronary artery disease, on top of standard treatment. Health Canada's database lists the product as marketed (https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=100865).
 """
 leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
 branches = ["inflammation-and-signalling"]

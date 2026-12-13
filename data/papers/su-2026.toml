@@ -8,7 +8,7 @@ title = "Bone marrow spatiotemporal metabolome identifies disrupted lipid homeos
 venue = "Nature Aging 6, 2602–2622 (2026)"
 link = "https://doi.org/10.1038/s43587-026-01281-1"
 finding = """
-Mapping the chemistry of old mouse bone marrow, the authors found one region where a fat, oleic acid, runs short and the blood-making stem cells wear out. Giving it back to living old mice restored the old stem cells' function and their ability to rebuild the blood after transplant, and reversed the age-related tilt of the blood towards one family of cells; no test of the immune response, such as a vaccination, was reported.
+Mapping the chemistry of old mouse bone marrow, the authors found one region where a fat, oleic acid, runs short and the blood-making stem cells wear out. Giving it back to living old mice restored the old stem cells' function and their ability to rebuild the blood after transplant, and reversed the age-related tilt of the blood toward one family of cells; no test of the immune response, such as a vaccination, was reported.
 """
 leaves = ["an-old-animals-blood-stem-cells-are-rejuvenated"]
 branches = ["replacing-parts"]

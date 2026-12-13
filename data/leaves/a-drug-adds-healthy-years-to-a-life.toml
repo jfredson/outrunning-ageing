@@ -31,7 +31,7 @@ horizon = "mid"
 sibling = "lifespan-a-drug-adds-healthy-years-to-a-life"
 
 notes = """
-The record is the 2009 report from the National Institute on Aging's testing programme, in which
+The record is the 2009 report from the National Institute on Aging's testing program, in which
 rapamycin fed to mice from twenty months of age (old, for a mouse) extended their lives. Human
 trials exist: a year-long rapamycin trial in healthy adults published in April 2025 measured body
 composition and blood markers, not lifespan, and found little; the metformin trial designed to
@@ -43,7 +43,7 @@ no entry for the trial. The Upgrade
 Tree, a sister site, keeps the same treatment at shown in animals; the weekly reading checks that
 the two stages agree. The separate entries on this branch for rapamycin, metformin and the GLP-1
 drugs hold the narrower human results; this one holds the lifespan question itself.
-Added 2026-11-27: three things from November 2026 bear on how soon a trial could show this, and they point different ways. A three-year placebo-controlled trial of two approved drugs, dapagliflozin and semaglutide, in 1,200 healthy people aged 60 to 75 was registered on 2026-11-06, to start in January 2027 with its main result due in December 2030 (https://clinicaltrials.gov/study/NCT07923630). Its main measure is a score of physical performance, not length of life or freedom from disease, so even a positive result might not meet the test. A review in The Lancet Healthy Longevity (Angioni and colleagues, 2026-11-23, https://doi.org/10.1016/j.lanhl.2026.100943) counted 193 registered trials of drugs aimed at the biology of ageing: only 41 were in healthy people or people at risk of decline, and four in five were at an early phase. And a study of the records of 11,474 kidney transplant recipients, followed for a median of 11 years, found that those prescribed rapamycin lived no longer than those who were not (Stewart and Fitzsimmons, GeroScience, 2026-11-05, https://doi.org/10.1007/s11357-026-02643-8). That study is not a randomised trial, and transplant patients take the drug at doses and for reasons unlike those of healthy people.
+Added 2026-11-27: three things from November 2026 bear on how soon a trial could show this, and they point different ways. A three-year placebo-controlled trial of two approved drugs, dapagliflozin and semaglutide, in 1,200 healthy people aged 60 to 75 was registered on 2026-11-06, to start in January 2027 with its main result due in December 2030 (https://clinicaltrials.gov/study/NCT07923630). Its main measure is a score of physical performance, not length of life or freedom from disease, so even a positive result might not meet the test. A review in The Lancet Healthy Longevity (Angioni and colleagues, 2026-11-23, https://doi.org/10.1016/j.lanhl.2026.100943) counted 193 registered trials of drugs aimed at the biology of ageing: only 41 were in healthy people or people at risk of decline, and four in five were at an early phase. And a study of the records of 11,474 kidney transplant recipients, followed for a median of 11 years, found that those prescribed rapamycin lived no longer than those who were not (Stewart and Fitzsimmons, GeroScience, 2026-11-05, https://doi.org/10.1007/s11357-026-02643-8). That study is not a randomized trial, and transplant patients take the drug at doses and for reasons unlike those of healthy people.
 """
 
 [estimate]

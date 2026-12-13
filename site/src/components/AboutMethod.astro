@@ -26,7 +26,7 @@ const bw = bins.length ? (W - padL - padR) / bins.length : 0;
 const y = (s: number) => padT + (H - padT - padB) * (1 - s / maxShare);
 const gridShares = [0.1, 0.2, 0.3, 0.4].filter((g) => g - 0.05 < maxShare);
 // The bin the middle year falls in, worked out here because the template cannot hold a <= comparison.
-// Each bar is labelled with its whole span ("2045–49"), not its first year alone: a single year
+// Each bar is labeled with its whole span ("2045–49"), not its first year alone: a single year
 // under a bar was read as the year the span ends, which put each bar five years early against the
 // text ("4.3% before 2050" sat under a bar marked 2050 at 23%). Fixed 2026-11-14.
 const centuryEnd = h.available ? h.method.century_end : 2100;
@@ -82,7 +82,7 @@ const docs = [
   <section class="section narrow prose">
     <h2>What the computation does</h2>
     <ol>
-      <li><strong>Every treatment and tool supplies a year it reaches the clinic.</strong> One already there supplies the year it happened: what has happened is not drawn. One below the clinic draws a year from its estimate, a range with three numbers, no earlier than, most likely, and no later than, written on its page with the reasoning. The draw makes the likely year the most probable and the two ends possible but rare, with the chance falling off in a straight line towards each end; statisticians call this a triangular distribution.</li>
+      <li><strong>Every treatment and tool supplies a year it reaches the clinic.</strong> One already there supplies the year it happened: what has happened is not drawn. One below the clinic draws a year from its estimate, a range with three numbers, no earlier than, most likely, and no later than, written on its page with the reasoning. The draw makes the likely year the most probable and the two ends possible but rare, with the chance falling off in a straight line toward each end; statisticians call this a triangular distribution.</li>
       <li><strong>Every branch is counted in the year its second treatment reaches the clinic.</strong> The branch's years are sorted and the second is taken. So a branch's slow treatments never set its year, only its two fastest; a branch with two treatments in the clinic already is counted in a known year and cannot hold the year back. Being counted is a low bar: it means two treatments exist, not that the damage has been dealt with.</li>
       <li><strong>The run's answer is the latest of those years across the eight branches, plus a lag</strong> for treatments to spread from the clinic to ordinary people, drawn once per run from a range of {lag.earliest} to {lag.latest} years, most likely {lag.likely}. The year is meant to be when a person who keeps up with the best available care actually gets the gain, not when the paper came out.</li>
       <li><strong>Many thousands of runs</strong>, each with fresh draws, give a spread of years. Three numbers are read off it: the middle year, which is the year at the top; the share of runs before {fixed.before}; and the share after {fixed.century_end}, shown on the site as "not this century". The middle nine tenths of the runs are reported as the spread.</li>
@@ -129,7 +129,7 @@ const docs = [
               );
             })}
           </svg>
-          <p class="chart-source">Source: <a href={`${REPO}/blob/main/data/headline.json`} rel="noopener">the computed result</a> in the public repository, {longDate(h.computed_on)}, also served from this site at <a href={h.served_at}>{h.served_at}</a>. Each bar is labelled with the years it covers, so the bar marked 2045–49 holds the runs landing from 2045 to 2049; any runs past {fixed.century_end} get a last bar of their own.</p>
+          <p class="chart-source">Source: <a href={`${REPO}/blob/main/data/headline.json`} rel="noopener">the computed result</a> in the public repository, {longDate(h.computed_on)}, also served from this site at <a href={h.served_at}>{h.served_at}</a>. Each bar is labeled with the years it covers, so the bar marked 2045–49 holds the runs landing from 2045 to 2049; any runs past {fixed.century_end} get a last bar of their own.</p>
         </div>
 
         {run && (
@@ -172,7 +172,7 @@ const docs = [
     <h2>The settings, each with its reason and its strongest alternative</h2>
     <p>Ten choices, proposed on 16 October 2026 with a confidence level each and adopted the same day. The lag went to the outside review of 17 October 2026 because its three numbers are a first guess with no source behind them; the review produced no published figure either, so the numbers stay until one is found.</p>
     <ol class="params">
-      <li><strong>The draw for a treatment below the clinic is a triangle</strong> over its no-earlier-than, most-likely and no-later-than years. Moderate confidence: three numbers are what a person can argue about in public, and the triangle is the simplest shape that uses all three and nothing else. <span class="alt">Alternative: a bell curve centred on the likely year. Smoother, but it never says "no earlier than", and the earliest year on a treatment with no human result is a real floor.</span></li>
+      <li><strong>The draw for a treatment below the clinic is a triangle</strong> over its no-earlier-than, most-likely and no-later-than years. Moderate confidence: three numbers are what a person can argue about in public, and the triangle is the simplest shape that uses all three and nothing else. <span class="alt">Alternative: a bell curve centered on the likely year. Smoother, but it never says "no earlier than", and the earliest year on a treatment with no human result is a real floor.</span></li>
       <li><strong>The lag from the clinic to ordinary people is a triangle over {lag.earliest}, {lag.likely} and {lag.latest} years</strong>, drawn once per run and shared by every branch. Low confidence on the numbers, moderate on the shape. Put to the outside review of 17 October 2026, which could name no published figure for the time from approval to wide use; one of its four answers proposed 5, 10 and 20 years, declined by me the same day for want of a source. <span class="alt">Alternative: a lag per branch, drawn separately. More honest about the difference between a pill and a transplant, at the cost of eight more guesses; the review proposed four versions of it (for example 8, 15 and 25 years for replacing parts, and 1, 3 and 5 for measuring ageing), none with a source for any year, and I declined it for now on 17 October 2026. Or no lag at all, which would count the year a drug is approved as the year everyone has it.</span></li>
       <li><strong>All required branches must have two treatments in the clinic</strong>, and the latest of those years is taken. Moderate confidence: it says in the model what the published science says in prose, that ageing is many kinds of damage and outrunning it means dealing with each. <span class="alt">Alternative: a weighted sum, in which the branches with the most deaths behind them count for more and a branch could be skipped. It would pull the year in and would need eight weights nobody has published; a weight is a second judgment on top of the ranges, and the ranges are already the arguable part.</span></li>
       <li><strong>The fixed dates are {fixed.before} and {fixed.century_end}.</strong> High confidence: the loudest promises on the claims log land before {fixed.before}, most readers under fifty expect to see it, and {fixed.century_end} is the century's end. Both are project constants, changed only at a yearly review and logged. <span class="alt">Alternative: the reader's own life expectancy, as The Belt Equation frames its question; deferred to a later version.</span></li>
@@ -218,7 +218,7 @@ const docs = [
       ))}
     </ul>
     <p class="dim" style="font-size: 14px;">
-      Cite as: Fredrickson, J. A. (2026). <em>Outrunning Ageing</em> [dataset]. Version of {records.exported_on}. https://outrunningageing.com. The records are free to reuse with credit, and the code is under the MIT licence. {h.available ? `As the site stands the chance before ${fixed.before} is ${percentWords(h.before_2050)}.` : ''}
+      Cite as: Fredrickson, J. A. (2026). <em>Outrunning Ageing</em> [dataset]. Version of {records.exported_on}. https://outrunningageing.com. The records are free to reuse with credit, and the code is under the MIT license. {h.available ? `As the site stands the chance before ${fixed.before} is ${percentWords(h.before_2050)}.` : ''}
     </p>
   </section>
 

@@ -104,7 +104,7 @@ as run, a dated one with `registry: `, `papers: ` or `newswire: ` in front); `fo
 sentences, absolute dates); `sources` (pages you opened that say what the item says, for every verdict
 but quiet); `for_john` (flagged only); `search_short` (only if the search tool failed). Check that the
 file loads with Python's `tomllib` each time you save it. `found` and `for_john` are printed on the
-public site as written, so they use plain words and UK spelling, name a treatment or a paper in words
+public site as written, so they use plain words and American spelling (but "ageing"), name a treatment or a paper in words
 and never by an id or a file name, and say "first human" and not `first-human`.
 
 **{OUT}.notes.md** holds, under these headings:

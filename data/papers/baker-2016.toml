@@ -13,8 +13,8 @@ The same genetic switch as in the 2011 paper, this time in normally ageing mice 
 backgrounds, with the cell-killing drug given twice a week from twelve months of age until death.
 Median lifespan rose by 27 percent in the mixed-background mice and 24 percent in the inbred
 strain, with increases of 17 to 35 percent by sex; kidney, heart and fat deteriorated more slowly,
-cataracts came later, and tumours came later though not less often. The result that turned
-clearing worn-out cells from a curiosity into a drug programme."""
+cataracts came later, and tumors came later though not less often. The result that turned
+clearing worn-out cells from a curiosity into a drug program."""
 leaves = ["clearing-aged-cells-makes-old-animals-live-longer"]
 branches = ["worn-out-cells"]
 moved_range = false

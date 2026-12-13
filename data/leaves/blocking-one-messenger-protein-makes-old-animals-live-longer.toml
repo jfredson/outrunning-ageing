@@ -11,7 +11,7 @@ Cells talk to each other through proteins in the blood, and some of those messag
 age. Interleukin-11 is one such messenger, rising with age and driving scarring and
 inflammation. In 2024 a Singapore and London group reported that mice bred without it, or old
 mice given an antibody that blocks it from 75 weeks of age (about 55 in human years), lived about
-a quarter longer, with less frailty and fewer tumours. It is among the largest lifespan gains
+a quarter longer, with less frailty and fewer tumors. It is among the largest lifespan gains
 from a single drug started late in life in mice. Antibodies against the same protein were in
 early trials in people for lung scarring, not for ageing, when this was written."""
 test = """
@@ -40,7 +40,7 @@ set_on = 2026-10-16
 why = """
 An antibody already in people for scarring could be tried in frailty quickly; the likely year
 for a first human result is 2032, and for an approval in an age-related condition the mid 2040s,
-allowing for the lung-scarring programmes to establish safety first. The earliest assumes the
+allowing for the lung-scarring programs to establish safety first. The earliest assumes the
 scarring trials double as the age-related trial; the latest allows for the mouse result being
 one of the many that do not carry to people."""
 

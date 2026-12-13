@@ -7,7 +7,7 @@ name = "A person's immune cells are engineered to hunt down aged cells"
 branch = "worn-out-cells"
 description = """
 Drugs that kill aged cells (cells that have stopped dividing but will not die, and inflame their
-neighbours) hit many cell types at once. A sharper tool is to teach the immune system to find
+neighbors) hit many cell types at once. A sharper tool is to teach the immune system to find
 them: take a person's own T cells, the immune cells that kill infected cells, and fit them with a
 receptor for a protein that aged cells carry on their surface, the way cancer T-cell therapies
 are built. In 2020 a Memorial Sloan Kettering group did this in mice, using a surface protein

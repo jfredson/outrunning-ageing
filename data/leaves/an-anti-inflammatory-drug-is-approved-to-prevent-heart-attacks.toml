@@ -14,7 +14,7 @@ a heart attack showed that canakinumab, an antibody against one inflammatory sig
 heart attacks and strokes by about a sixth and, unexpectedly, lung cancer deaths; the regulator
 declined to approve it for the heart because the benefit was modest and infections rose. The
 answer came from an old gout pill: low-dose colchicine cut heart attacks and strokes by about a
-third in a 2020 trial of 5,522 people. Canada's regulator authorised it for that purpose on 20
+third in a 2020 trial of 5,522 people. Canada's regulator authorized it for that purpose on 20
 August 2021, and the United States regulator approved it on 16 June 2023."""
 test = """
 A controlled trial in people reports that a drug acting on inflammation alone, with no effect on
@@ -53,9 +53,9 @@ inflammation alone with no effect on cholesterol, and it measured plaque, not he
 strokes or deaths. It was therefore not entered as an earlier stage. A search of Europe PMC on
 2026-10-17 for animal studies of colchicine in atherosclerosis found later studies (not examined here), and one rabbit
 study of 2017 that found no effect on plaque, but no clean earlier record that meets the test.
-Added 2026-10-18, from the weekly reading of 2026-10-18: Germany's Federal Joint Committee resolved on 2026-08-20 that colchicine added to the best standard care, in adults with coronary heart disease and a recent heart attack, has a hint of a minor added benefit, on the evidence of the COLCOT trial; its resolution gives the German marketing authorisation as of 2025-08-02. That is an authorisation and a benefit assessment in a second country, not a measure of how widely the drug is prescribed, which is what the wide-use rung asks for. The stage and the years are unchanged.
-Added 2026-11-09: the full results of the ZEUS trial were published in a peer-reviewed journal on 2026-11-07 (Ridker and colleagues, New England Journal of Medicine), and they agree with the company's announcement: in 6,376 people, heart attack, stroke or heart death happened to 17.6 per cent on the drug and 17.7 per cent on placebo. The weekly reading of 2026-11-09 found the report, and the estimate for wide use moved later the same day; the reasoning under the estimate says by how much and why.
-Added 2026-11-27: the clinic date is now 2021-08-20, when Canada's regulator authorised MYINFLA, low-dose colchicine from Pendopharm, for the reduction of heart attacks and strokes caused by clots in adults with coronary artery disease (the product monograph, https://pdf.hres.ca/dpd_pm/00062583.PDF; Health Canada's database, https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=100865). The United States approval of 2023-06-16, which the record used until now, came nearly two years later (https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215727Orig1s000Approv.pdf). Also from 2026: Novo Nordisk's report of 2026-11-04 says the trial of ziltivekimab in 4,874 people with heart failure was closed early on its monitoring committee's advice, with results from it expected in the first half of 2027, and the trial in 8,350 people after a heart attack is no longer recruiting, with its main results due in early 2027 (https://clinicaltrials.gov/study/NCT05636176, https://clinicaltrials.gov/study/NCT06118281).
+Added 2026-10-18, from the weekly reading of 2026-10-18: Germany's Federal Joint Committee resolved on 2026-08-20 that colchicine added to the best standard care, in adults with coronary heart disease and a recent heart attack, has a hint of a minor added benefit, on the evidence of the COLCOT trial; its resolution gives the German marketing authorization as of 2025-08-02. That is an authorization and a benefit assessment in a second country, not a measure of how widely the drug is prescribed, which is what the wide-use rung asks for. The stage and the years are unchanged.
+Added 2026-11-09: the full results of the ZEUS trial were published in a peer-reviewed journal on 2026-11-07 (Ridker and colleagues, New England Journal of Medicine), and they agree with the company's announcement: in 6,376 people, heart attack, stroke or heart death happened to 17.6 percent on the drug and 17.7 percent on placebo. The weekly reading of 2026-11-09 found the report, and the estimate for wide use moved later the same day; the reasoning under the estimate says by how much and why.
+Added 2026-11-27: the clinic date is now 2021-08-20, when Canada's regulator authorized MYINFLA, low-dose colchicine from Pendopharm, for the reduction of heart attacks and strokes caused by clots in adults with coronary artery disease (the product monograph, https://pdf.hres.ca/dpd_pm/00062583.PDF; Health Canada's database, https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=100865). The United States approval of 2023-06-16, which the record used until now, came nearly two years later (https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215727Orig1s000Approv.pdf). Also from 2026: Novo Nordisk's report of 2026-11-04 says the trial of ziltivekimab in 4,874 people with heart failure was closed early on its monitoring committee's advice, with results from it expected in the first half of 2027, and the trial in 8,350 people after a heart attack is no longer recruiting, with its main results due in early 2027 (https://clinicaltrials.gov/study/NCT05636176, https://clinicaltrials.gov/study/NCT06118281).
 """
 
 [[earlier_stage]]
@@ -117,7 +117,7 @@ date = 2026-10-18
 field = "notes"
 old = "(nothing; text added at the end of the notes)"
 new = "Added 2026-10-18, from the weekly reading of 2026-10-18: Germany's Federal Joint Committee resolved on 2026-08-20 (g-ba-2026) that colchicine added to the best standard care, in adults with coronary heart disease and a recent heart attack, has a hint of a minor added benefit, on the evidence of the COLCOT trial; its resolution gives the German marketing authorisation as of 2025-08-02. That is an authorisation and a benefit assessment in a second country, not a measure of how widely the drug is prescribed, which is what the wide-use rung asks for. The stage and the years are unchanged."
-why = "Found by the weekly reading of 2026-10-18 and applied in the change to the records on 2026-10-18, on the audit of that reading: the resolution's PDF was opened and read (date, authorisation date, indication, the sentence on added benefit). The press statement that the drug has been on the German market since 2026-03-01 is not in the notice and is left out."
+why = "Found by the weekly reading of 2026-10-18 and applied in the change to the records on 2026-10-18, on the audit of that reading: the resolution's PDF was opened and read (date, authorization date, indication, the sentence on added benefit). The press statement that the drug has been on the German market since 2026-03-01 is not in the notice and is left out."
 publication = "g-ba-2026"
 
 [[revision]]
@@ -172,7 +172,7 @@ date = 2026-11-27
 field = "stage_reached_on"
 old = "2023-06-16"
 new = "2021-08-20"
-why = "Canada authorised low-dose colchicine (MYINFLA) on 2021-08-20 to reduce heart attacks and strokes caused by clots in coronary artery disease, nearly two years before the United States approval the record had used; the test asks for a regulator, any regulator, approving such a drug. The headline is unchanged, because this branch is counted from the second treatment in the clinic, in 2026. Ruled on 2026-11-27."
+why = "Canada authorized low-dose colchicine (MYINFLA) on 2021-08-20 to reduce heart attacks and strokes caused by clots in coronary artery disease, nearly two years before the United States approval the record had used; the test asks for a regulator, any regulator, approving such a drug. The headline is unchanged, because this branch is counted from the second treatment in the clinic, in 2026. Ruled on 2026-11-27."
 publication = "pendopharm-2021"
 
 [[revision]]

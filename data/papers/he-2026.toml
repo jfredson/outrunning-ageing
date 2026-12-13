@@ -8,7 +8,7 @@ title = "Disease aging clocks in the plasma proteome stratify risk and track pre
 venue = "Research Square (preprint, 2026-11-13)"
 link = "https://doi.org/10.21203/rs.3.rs-10675323/v1"
 finding = """
-The Stanford group that built the organ clocks built blood-protein clocks for 31 age-related diseases in 44,526 people of the UK Biobank. Among people of the same age the clocks separated ten-year risk up to twentyfold; each extra year on a clock raised the hazard of type 2 diabetes by 24 per cent, chronic kidney disease by 21 per cent and Alzheimer's disease by 17 per cent, and 56 per cent of what the clocks measure was not captured by calendar age or the organ clocks. The Alzheimer's clock held, without refitting, in 501 people at a second centre.
+The Stanford group that built the organ clocks built blood-protein clocks for 31 age-related diseases in 44,526 people of the UK Biobank. Among people of the same age the clocks separated ten-year risk up to twentyfold; each extra year on a clock raised the hazard of type 2 diabetes by 24 percent, chronic kidney disease by 21 percent and Alzheimer's disease by 17 percent, and 56 percent of what the clocks measure was not captured by calendar age or the organ clocks. The Alzheimer's clock held, without refitting, in 501 people at a second center.
 """
 leaves = ["an-age-for-each-organ-is-read-from-blood-proteins", "a-blood-test-predicts-a-persons-death-and-disease-better-than-their-age"]
 branches = ["measuring-age"]

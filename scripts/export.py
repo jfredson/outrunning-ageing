@@ -126,7 +126,7 @@ HALLMARK_WORDS: dict[str, str] = {
     "disabled-macroautophagy": "the cell's recycling of its own worn parts failing",
     "deregulated-nutrient-sensing": "the pathways that sense food running wrong",
     "mitochondrial-dysfunction": "the cell's power plants failing",
-    "cellular-senescence": "cells that stop dividing but will not die, and poison their neighbours",
+    "cellular-senescence": "cells that stop dividing but will not die, and poison their neighbors",
     "stem-cell-exhaustion": "the reserve of cells that replace lost tissue running out",
     "altered-intercellular-communication": "the signals cells send each other going wrong",
     "chronic-inflammation": "low-grade inflammation that never switches off",
@@ -878,7 +878,7 @@ PARTICLES = {"de", "van", "von", "der", "den", "da", "del", "di", "du", "le", "l
 
 def short_name(author: str) -> str:
     """The name a citation line uses. A person: the surname with any particle ("de Grey"). An
-    organisation: its name without a bracketed note, a role, or a company suffix ("Grifols" for
+    organization: its name without a bracketed note, a role, or a company suffix ("Grifols" for
     "Grifols, S.A.", "Ace Alzheimer Center Barcelona" as it is). Fixed 2026-10-18: the last word
     alone had given "S.A." and "Barcelona"."""
     a = author.strip()

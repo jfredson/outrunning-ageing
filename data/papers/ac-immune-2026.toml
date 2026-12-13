@@ -8,7 +8,7 @@ title = "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa P
 venue = "Company release, filed with the United States Securities and Exchange Commission on form 6-K (2026-12-10)"
 link = "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_ex9901.htm"
 finding = """
-AC Immune licensed its family of pills that block an inflammatory switch (NLRP3) to Kiniksa, which plans a mid-stage trial of the lead pill, now called KPL-630, in a heart condition for which no approved medicine targets this inflammation pathway. It is a licence and a plan, with no result in people.
+AC Immune licensed its family of pills that block an inflammatory switch (NLRP3) to Kiniksa, which plans a mid-stage trial of the lead pill, now called KPL-630, in a heart condition for which no approved medicine targets this inflammation pathway. It is a license and a plan, with no result in people.
 """
 leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
 branches = ["inflammation-and-signalling"]

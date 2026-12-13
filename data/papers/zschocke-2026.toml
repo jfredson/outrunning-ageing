@@ -8,7 +8,7 @@ title = "Donanemab bei früher symptomatischer Alzheimer-Krankheit: Zulassung un
 venue = "Fortschritte der Neurologie · Psychiatrie (online 2026-11-06), DOI 10.1055/a-2989-2517"
 link = "https://doi.org/10.1055/a-2989-2517"
 finding = """
-An account of why Germany's bodies that judge a new drug's added benefit, whose finding informs its price, recognised no added benefit for donanemab, the second amyloid-clearing antibody, in either group of patients with early Alzheimer's disease, although the European regulator approved it for both. The German assessment asked for separate comparisons by stage of disease against the usual care.
+An account of why Germany's bodies that judge a new drug's added benefit, whose finding informs its price, recognized no added benefit for donanemab, the second amyloid-clearing antibody, in either group of patients with early Alzheimer's disease, although the European regulator approved it for both. The German assessment asked for separate comparisons by stage of disease against the usual care.
 """
 leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
 branches = ["broken-proteins"]

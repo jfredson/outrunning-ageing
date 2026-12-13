@@ -8,7 +8,7 @@ title = "Epigenetic Modifications Following Topical Estradiol Treatment for Skin
 venue = "ClinicalTrials.gov, NCT07954258 (first posted 2026-11-23)"
 link = "https://clinicaltrials.gov/study/NCT07954258"
 finding = """
-A registered early study, recruiting since 2025-12-15, of about 100 women around and after the menopause, testing whether a nightly low-dose oestrogen face cream lowers the age of their skin read from the chemical marks on its DNA after twelve weeks. Women are assigned to groups by their menopausal status and hormone use, not at random. It is a plan with no result.
+A registered early study, recruiting since 2025-12-15, of about 100 women around and after the menopause, testing whether a nightly low-dose estrogen face cream lowers the age of their skin read from the chemical marks on its DNA after twelve weeks. Women are assigned to groups by their menopausal status and hormone use, not at random. It is a plan with no result.
 """
 leaves = ["a-persons-biological-age-reading-falls-after-treatment", "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"]
 branches = ["cell-settings"]

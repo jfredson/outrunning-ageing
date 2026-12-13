@@ -8,7 +8,7 @@ title = "Fecal Microbiota Transplantation (FMT) to Slow Biological Aging"
 venue = "ClinicalTrials.gov registry entry NCT07912164, first posted 2026-11-03"
 link = "https://clinicaltrials.gov/study/NCT07912164"
 finding = """
-The registry lists a planned randomised, double-blind, placebo-controlled trial of gut-microbe capsules to slow biological ageing, in 68 adults aged 45 to 80. It has not started recruiting; the estimated start is December 2026 and the estimated end December 2027. The main measure is a response on the DunedinPACE ageing-pace clock or on inflammation markers.
+The registry lists a planned randomized, double-blind, placebo-controlled trial of gut-microbe capsules to slow biological ageing, in 68 adults aged 45 to 80. It has not started recruiting; the estimated start is December 2026 and the estimated end December 2027. The main measure is a response on the DunedinPACE ageing-pace clock or on inflammation markers.
 """
 leaves = ["young-gut-microbes-rejuvenate-an-old-animal"]
 branches = ["inflammation-and-signalling"]

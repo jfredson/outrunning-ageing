@@ -36,7 +36,7 @@ skeletal health, with some adverse changes in liver and brain; in the younger gr
 significantly but the longest lifespan was greater (p = 0.039). The 2026 mouse report (Mitchell and colleagues, Aging Cell,
 2026-01-27, https://doi.org/10.1111/acel.70390) found no effect on the transcriptomic age of kidney or liver at lower doses and a drastic loss of body weight,
 needing euthanasia, at higher doses. Whether the 2025 mouse report meets the test's animal rung (a marker of biological age or a
-restored tissue function moved towards youth against untreated controls) is not settled: it measured behaviour, appearance and
+restored tissue function moved toward youth against untreated controls) is not settled: it measured behavior, appearance and
 lifespan, not a clock of cell age, and it also reports tissue changes. It is not counted, the stage stays at idea only, and the
 question is left for me to rule. The earlier sentence that no peer-reviewed report existed was replaced on 2026-10-17 by the
 description above, because these reports do exist.
@@ -51,7 +51,7 @@ so the animal rung is probably close; the likely year for it is 2029. The first 
 step that needs a safety case for a drug that reaches every cell, which is why it sits in the mid
 2030s, and the clinic rung, an approval for some condition, around 2050. The earliest is a fast
 path through a single organ (skin or eye); the latest allows for the whole approach stalling on
-the tumour risk that hangs over every version of cell resetting."""
+the tumor risk that hangs over every version of cell resetting."""
 
 [[estimate.rung]]
 rung = "shown-in-animals"

@@ -4,7 +4,7 @@ Every year you live, medicine gets a little better. Right now it does not get be
 
 Outrunning Ageing (outrunningageing.com; outrunningaging.com, the American spelling, forwards to it) is a public tracker for the question **when, if ever, does the rate of repair overtake the rate of ageing?** It does for that question what The Belt Equation does for a settled solar system and The Quiet Galaxy does for the empty sky: it takes a question people file under science fiction, or under marketing, and breaks it into pieces anyone can argue about, with a number at the top that is computed from the pieces and never chosen by hand. It also keeps a dated record of who promised what and when, and holds those promises against what has actually been shown.
 
-**Where it stands on 2026-10-17.** The site has been live at outrunningageing.com since 2026-10-17, after a holding page on 2026-10-16, in its own skin, "Ledger" (paper and ink with a clinical blue). The headline, computed on 2026-10-17 after John's rulings on the outside review of the ranges, is **2058**, with a 4.1 per cent chance before 2050 and no run after 2100; nine runs in ten land between 2050 and 2069 (before the rulings: 2058, 3.4 per cent, 2050 to 2068). The record holds 8 branches, 44 treatments and tools (6 already in the clinic), 31 claims, 9 self-experiments, 55 publications and 1 weekly reading, and no statement still marked to be checked against a source (the last 76 were sourced or removed on 2026-10-17). The outside review (Google's Gemini 3.1 Pro, four packets) ran on 2026-10-17 and John ruled on its thirteen items the same day: 43 of the 44 estimates are marked reviewed, and the one first pass left is the wide-use range written for plasma exchange on the day it moved to the clinic, which waits on his ruling. The weekly reading runs on Sundays at 06:00 Pacific; the first was run by hand on 2026-10-17 and the first unattended run is due 2026-10-18. The newest entry in `CHANGELOG.md` says what changed last and what is left for the author to rule on. This paragraph is rewritten, with its date, whenever one of these facts changes.
+**Where it stands on 2026-10-17.** The site has been live at outrunningageing.com since 2026-10-17, after a holding page on 2026-10-16, in its own skin, "Ledger" (paper and ink with a clinical blue). The headline, computed on 2026-10-17 after John's rulings on the outside review of the ranges, is **2058**, with a 4.1 percent chance before 2050 and no run after 2100; nine runs in ten land between 2050 and 2069 (before the rulings: 2058, 3.4 percent, 2050 to 2068). The record holds 8 branches, 44 treatments and tools (6 already in the clinic), 31 claims, 9 self-experiments, 55 publications and 1 weekly reading, and no statement still marked to be checked against a source (the last 76 were sourced or removed on 2026-10-17). The outside review (Google's Gemini 3.1 Pro, four packets) ran on 2026-10-17 and John ruled on its thirteen items the same day: 43 of the 44 estimates are marked reviewed, and the one first pass left is the wide-use range written for plasma exchange on the day it moved to the clinic, which waits on his ruling. The weekly reading runs on Sundays at 06:00 Pacific; the first was run by hand on 2026-10-17 and the first unattended run is due 2026-10-18. The newest entry in `CHANGELOG.md` says what changed last and what is left for the author to rule on. This paragraph is rewritten, with its date, whenever one of these facts changes.
 
 ## The headline
 
@@ -22,7 +22,7 @@ Eight branches, fixed, changed only at a yearly review. The published science gr
 
 | branch | what it covers |
 |---|---|
-| Worn-out cells | cells that have stopped dividing but will not die, and poison their neighbours |
+| Worn-out cells | cells that have stopped dividing but will not die, and poison their neighbors |
 | Damaged DNA | mutations and shortened chromosome ends |
 | The cell's settings | the marks that tell a cell which genes to read, which drift with age |
 | Broken proteins and waste | misfolded proteins, failed recycling, waste that builds up inside and between cells |
@@ -58,9 +58,9 @@ The record layout and the rules the validator enforces are in `docs/record-schem
 
 Every push to `main` that touches the records, the scripts or the site runs `.github/workflows/deploy.yml`, which validates, tests, builds and deploys to Cloudflare Workers. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The holding page went live this way on 2026-10-16, and the full site on 2026-10-17. By hand from a machine with wrangler logged in: `cd site && npm ci && npm run deploy`. `site/wrangler.jsonc` carries the custom domains; `site/worker/redirect.js` forwards www and the American-spelled address to outrunningageing.com.
 
-## Licences
+## Licenses
 
-The data under `data/` is free to reuse with credit under Creative Commons Attribution 4.0 (`LICENSE-DATA`). The scripts and the site's code are under the MIT licence (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`).
+The data under `data/` is free to reuse with credit under Creative Commons Attribution 4.0 (`LICENSE-DATA`). The scripts and the site's code are under the MIT license (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`).
 
 When you reuse the data or the text, please credit it as: *Outrunning Ageing*, by John Andrew Fredrickson, a Sentient Horizons project, https://outrunningageing.com/
 
