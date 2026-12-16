@@ -8,7 +8,7 @@ title = "In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering"
 venue = "Nature (online 2026-11-06), DOI 10.1038/s41586-026-11233-9"
 link = "https://doi.org/10.1038/s41586-026-11233-9"
 finding = """
-The authors describe a single infusion that changes one letter of a liver gene, ANGPTL3, which raises LDL cholesterol and triglycerides. In monkeys it was well tolerated and cut the protein the gene makes by more than 90 per cent on average, with the effect lasting; in human liver cells no editing was found at about 3,000 other candidate sites. It is animal and cell work, not a trial in people.
+The authors describe a single infusion that changes one letter of a liver gene, ANGPTL3, which raises LDL cholesterol and triglycerides. In monkeys it was well tolerated and cut the protein the gene makes by more than 90 percent on average, with the effect lasting; in human liver cells no editing was found at about 3,000 other candidate sites. It is animal and cell work, not a trial in people.
 """
 leaves = ["a-gene-is-edited-inside-a-persons-body"]
 branches = ["damaged-dna"]

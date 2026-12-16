@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "epicrispr-2026"
+date = "2026-12-10"
+added_on = 2026-12-13
+authors = ["Epicrispr Biotechnologies", "Rainier Acquisition Corporation"]
+title = "Epicrispr Biotechnologies and Rainier Acquisition Corporation Announce Business Combination Agreement to Create a Leading Publicly Traded Epigenetic Medicines Company"
+venue = "Company release and investor presentation, filed with the United States Securities and Exchange Commission on form 8-K (2026-12-10)"
+link = "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136116/tm2631628d1_ex99-1.htm"
+finding = """
+Epicrispr, whose one-time treatment for a muscle-wasting disease (facioscapulohumeral muscular dystrophy) rewrites the marks on one gene, agreed to become a listed company in a deal expected to bring up to about 202 million dollars. Its presentation says all 12 people in its first trial have been dosed, six at each of two doses, with no serious side effect put down to the treatment, that a new blood marker of the silenced gene fell, that one-year results on all 12 are expected in the second half of 2027, and that it aims to apply to the United States regulator for approval by the end of 2029. These are the company's own documents, not a peer-reviewed report.
+"""
+leaves = ["a-cells-settings-are-rewritten-at-one-gene-in-a-person"]
+branches = ["cell-settings"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the release and the investor presentation as filed with the Securities and Exchange Commission (exhibits 99.1 and 99.2 of the filing); the release itself carries no date, so the date is the filing's.
+"""

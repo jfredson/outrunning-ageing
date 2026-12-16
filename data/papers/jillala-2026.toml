@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "jillala-2026"
+date = "2026-12-08"
+added_on = 2026-12-13
+authors = ["Ritvik R. Jillala", "Arjun K. Menta", "Carlos A. Aude", "Patrick Kramer", "Vikas N. Vattipally", "Daniel Lubelski", "Timothy F. Witham", "Christopher P. Ames", "Ali Bydon", "Clifford Y. Ko", "Peter M. Abadir", "Daniel E. Hall", "and 2 more"]
+title = "Blood-based biological age improves postoperative risk assessment across multiple surgical cohorts"
+venue = "GeroScience (2026)"
+link = "https://doi.org/10.1007/s11357-026-02692-z"
+finding = """
+A biological age worked out from routine blood tests predicted death within 30 days of an operation better than calendar age, in a national surgical register and again in a separate hospital's records, among 3,219,951 adults in all (a concordance of 0.853, and 0.810 against 0.653 for calendar age in the separate records). The people were followed for a month, not for years.
+"""
+leaves = ["a-blood-test-predicts-a-persons-death-and-disease-better-than-their-age"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract in the Europe PMC paper database and the Crossref record; the publisher's page returned nothing.
+"""

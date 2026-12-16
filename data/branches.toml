@@ -13,7 +13,7 @@
 key = "worn-out-cells"
 order = 1
 name = "Worn-out cells"
-meaning = "Cells that have stopped dividing but will not die, and sit in the tissue giving off signals that inflame their neighbours. They build up with age; clearing them makes old mice healthier and longer-lived."
+meaning = "Cells that have stopped dividing but will not die, and sit in the tissue giving off signals that inflame their neighbors. They build up with age; clearing them makes old mice healthier and longer-lived."
 hallmarks = ["cellular-senescence"]
 required = true
 handled_when = 2
@@ -94,7 +94,7 @@ meaning = "The tools that say whether any of the above worked without waiting de
 hallmarks = []
 required = true
 handled_when = 2
-what_would_move_this = "A regulator accepting a marker of ageing as a trial endpoint, or recognising ageing itself as a condition a drug can be approved to treat."
+what_would_move_this = "A regulator accepting a marker of ageing as a trial endpoint, or recognizing ageing itself as a condition a drug can be approved to treat."
 notes = """
 Marked required in the project's opening plan: without an accepted way to show that a treatment slowed
 ageing, every other branch's path from "shown in animals" to "in clinical use" runs through a

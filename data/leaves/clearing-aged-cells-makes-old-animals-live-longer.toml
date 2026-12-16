@@ -6,7 +6,7 @@ added_on = 2026-10-16
 name = "Clearing aged cells makes old animals live longer"
 branch = "worn-out-cells"
 description = """
-Aged cells (cells that have stopped dividing but will not die, and inflame their neighbours) build
+Aged cells (cells that have stopped dividing but will not die, and inflame their neighbors) build
 up with age. The question that matters for the headline is not whether they can be cleared but
 whether clearing them adds life. In 2016 a Mayo Clinic group bred mice in which such cells could be
 killed on command from middle age on, and the mice lived about a quarter longer and stayed
@@ -33,7 +33,7 @@ the clinical-benefit entry (a controlled trial won) are separate, because a drug
 cells and help a knee without adding a year to anyone's life. The 2018 result is the one that
 matters most for people, since it used ordinary mice and ordinary drugs, and it is in the notes
 rather than the record because the 2016 engineered-mouse result came first.
-Added 2026-11-27: a vaccine has been reported to add life in mice by clearing aged cells. Song and colleagues (Advanced Science, online 2026-10-28, https://doi.org/10.1002/advs.78545) trained the immune systems of old mice against aged cells carrying a surface protein called Gpnmb. The paper's summary says the vaccine cleared such cells from fat, improved the mice's handling of sugar and fat, and lengthened their lives. A news report on the paper (Lifespan.io, 2026-10-30, https://lifespan.io/an-anti-senescence-vaccine-increases-mouse-lifespan/) gives the figure: female mice vaccinated at 75 weeks lived 12 per cent longer at the median. The same report notes that the groups were ten mice each and that the untreated mice died young for their strain; the full paper was not read here. It is small work in mice, so the stage and years are unchanged.
+Added 2026-11-27: a vaccine has been reported to add life in mice by clearing aged cells. Song and colleagues (Advanced Science, online 2026-10-28, https://doi.org/10.1002/advs.78545) trained the immune systems of old mice against aged cells carrying a surface protein called Gpnmb. The paper's summary says the vaccine cleared such cells from fat, improved the mice's handling of sugar and fat, and lengthened their lives. A news report on the paper (Lifespan.io, 2026-10-30, https://lifespan.io/an-anti-senescence-vaccine-increases-mouse-lifespan/) gives the figure: female mice vaccinated at 75 weeks lived 12 percent longer at the median. The same report notes that the groups were ten mice each and that the untreated mice died young for their strain; the full paper was not read here. It is small work in mice, so the stage and years are unchanged.
 """
 
 [estimate]

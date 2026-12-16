@@ -1,0 +1,1783 @@
+# The thirteenth weekly reading of Outrunning Ageing (docs/weekly-reading.md; layout in docs/record-schema.md under
+# "The scan record"). Run by the scheduled task under step 1a. Helpers: six treatment readers (T1 to T5 with eight
+# treatments each in branch order, T6 with the last five), four claim readers (C1 to C3 with nine claims each, C4 with
+# eight) and one reader for the nine self-experiments (E1). Each was given the fixed brief docs/reading-briefs/record-reader.md
+# as a file with only the bracketed values filled in, and no other instruction. The sweep file
+# docs/readings/sweeps/2026-12-13.md was used, so no sweep helper was started. The main session checked every item,
+# opened the sources behind the new flagged items and the publications it logged, moved one claim item from noted to
+# quiet (a news report it could not log as a publication), and re-flagged the nine items of 2026-12-06 that were still
+# open. Written once and never edited.
+
+id = "2026-12-13"
+read_on = 2026-12-13
+covers_from = 2026-12-06
+ran_at = "2026-12-13T14:33:53Z"
+run_by = "scheduled"
+commit_before = "86ca5ca"
+leaves_read = 45
+claims_read = 35
+experiments_read = 9
+searches = 888
+summary = "The weekly reading of 2026-12-13 covers 2026-12-06 to 2026-12-13, so it overlaps the reading of 2026-12-06 by one day, and what that reading already logged is seen again and named as already logged. Every one of the 45 treatments, 35 claims and 9 self-experiments was read. Nothing moved a stage. Twelve publications were logged; 9 items were noted, 68 were quiet and 12 are left for me to decide, nine of them carried over from the reading of 2026-12-06 because they are still open. The week's news for the treatments here: a preprint found that metformin's apparent halving of the death rate in people with diabetes mostly disappears once they are fairly compared with people on an older pill (2026-12-10); canakinumab, the antibody that cut heart attacks by damping one inflammation signal, failed its first test of shrinking lung nodules that might turn into cancer (2026-12-10); Germany's public health insurers agreed a price for the Alzheimer's antibody lecanemab (2026-12-08), and a preprint counted 155 people given these antibodies in Brazil (2026-12-07); two makers of nerve cells grown from stem cells for Parkinson's disease moved forward, XellSmart with a designation from the United States regulator and a new 40-person trial, and Aspen Neuroscience with plans for a late-stage trial from the second half of 2027 (2026-12-07 and 2026-12-10); Epicrispr said all 12 people in its trial of a treatment that rewrites the marks on one gene have been dosed, and that it aims to apply for approval by the end of 2029 (2026-12-10); the society of amyloidosis doctors published guidelines on the drugs for the age-related heart form of the disease (2026-12-12); a mouse study restored old blood-making stem cells by giving back a fat the ageing marrow lacks (2026-12-11); and a biological age from routine blood tests predicted death after surgery better than calendar age in 3.2 million adults (2026-12-08). Aubrey de Grey repeated his even odds of 12 to 15 years at a panel in Dubai (about 2026-12-09), and a magazine report of 2026-08-06 puts the first dose of cell-resetting genes in a person in April 2026, two months before the date the records give. Stories from the week with no treatment of their own here: Voyager stopped its antibody against tau, the protein that forms tangles in Alzheimer's, after it failed to slow tau build-up on brain scans (2026-12-10); a gene-editing company registered a combined mid- and late-stage trial of a one-time edit made inside the body for an inherited lung and liver disease (2026-12-11); thirty years on, about five years of a statin still left men with 16 percent fewer heart deaths (2026-12-09); Lilly's triple-acting weight-loss drug beat its current one head to head, 25.7 against 20.3 percent weight lost (2026-12-07); Europe's medicines committee recommended the first cholesterol-lowering pill of its kind and an mRNA flu vaccine for people aged 50 and over (2026-12-11); a company selling \"rejuvenated\" cells that have never been tested in a registered trial agreed to be taken over at a value of about 1.08 billion dollars (2026-12-07); and the world's oldest person, Ethel Caterham, died aged 117 (2026-12-10)."
+limits = "Eleven helper readers read the records, each given the same fixed written brief, and the separate sweep of the field's news published that morning was used for stories with no record; the reading ran on Opus 5.5. The readers opened about 300 pages between them (trial-registry entries read through the registry's data interface, paper abstracts, company filings and releases, regulators' and companies' pages), and the sweep read 3,929 paper titles and 990 newly registered trials. The search tool's allowance of 200 web searches, shared by all the readers, ran out part-way for the sixth reading running, so nine treatments and two claims had fewer open-web searches than asked for and were read from the trial registry, the paper database, company filings and pages opened directly; the search tool cannot limit results by date in any case, and most journals' own pages refused, so papers were read as abstracts."
+
+
+[[item]]
+leaf = "aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial"
+verdict = "quiet"
+queries = [
+  "registry: senolytic AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: dasatinib AND quercetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: fisetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: UBX1325 OR foselutoclax OR navitoclax AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (UBX1325 OR foselutoclax OR navitoclax OR RLS-1496 OR Rubedo) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: cellular senescence AND placebo AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (senescence OR senescent) AND (eye OR macular OR retina) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04857996 (the entry the record names, opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07984119 (opened)",
+  "papers: (senolytic OR senolytics OR \"dasatinib and quercetin\" OR fisetin OR foselutoclax OR UBX1325) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((senescent OR senescence) AND (randomized OR randomised OR placebo OR \"clinical trial\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"senolytic\"",
+  "filings: \"senescent cells\"",
+  "filings: foselutoclax",
+  "filings: \"Unity Biotechnology\"",
+  "filings: \"cellular senescence\"",
+  "newswire: senolytic drug trial results OR \"did not meet\" OR \"first patient dosed\" December 2026 site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com OR site:sec.gov",
+  "newswire: Unity Biotechnology OR Rubedo Life Sciences OR Deciduous Therapeutics December 2026 announcement",
+  "randomized placebo-controlled senolytic trial peer-reviewed results published December 2026",
+  "drug that clears aged \"zombie\" cells study news this week",
+]
+found = "No peer-reviewed report or posted registry result of a drug meant to kill aged cells beating a placebo or sham, and no regulator's decision, turned up dated between 2026-12-06 and 2026-12-13; the eye trial the record names is unchanged on the trial registry since its results were posted on 2024-05-16. The papers returned were laboratory and animal work, reviews and a commentary of 2026-12-06 in the journal Aging by Sundeep Khosla of the Mayo Clinic on the eye trial report already noted the week before (its page refused, and it was seen only in Europe PMC's and Crossref's listings). The one new registry entry for a drug of this kind was an open-label trial of Rubedo Life Sciences' skin cream RLS-1496 in eight men with hair loss, first posted on 2026-12-09, with no placebo group."
+
+[[item]]
+leaf = "aged-cell-clearing-drug-relieves-knee-arthritis"
+verdict = "quiet"
+queries = [
+  "registry: knee osteoarthritis AND (senolytic OR fisetin OR quercetin OR dasatinib OR senescence) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: osteoarthritis AND (UBX0101 OR senolytic OR senescent) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04210986, NCT04770064, NCT04815902 and NCT05276895 (the four entries the record names, opened)",
+  "registry: GetHealthy-OA (the entry NCT05482672, opened)",
+  "papers: ((osteoarthritis) AND (senolytic OR senescent OR senescence OR fisetin OR quercetin)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"knee osteoarthritis\"",
+  "filings: osteoarthritis senescent",
+  "filings: \"Steadman Philippon\"",
+  "newswire: osteoarthritis drug targeting senescent cells trial results OR \"first patient dosed\" OR approval December 2026 globenewswire businesswire prnewswire sec.gov",
+  "newswire: Unity Biotechnology OR Rubedo Life Sciences OR Deciduous Therapeutics December 2026 announcement",
+  "fisetin knee osteoarthritis randomized trial peer-reviewed report 2026",
+  "drug that clears aged \"zombie\" cells study news this week",
+]
+found = "No trial report, posted registry result or regulator's decision on a drug meant to kill aged cells in knee osteoarthritis turned up dated between 2026-12-06 and 2026-12-13, and the four registry entries the record names are unchanged (the first fisetin trial completed with results posted on 2024-09-19, the second withdrawn, the trial with bone-marrow cells of unknown status since 2024-04-16, the Egyptian trial suspended since 2023-07-25). The knee trials updated in the window were of injections of blood platelets or stem cells, vibration training and exercise programs, and the papers returned were laboratory and animal studies of worn cartilage. A web search also surfaced a planned fisetin trial in knee osteoarthritis with depression, GetHealthy-OA, which the registry shows withdrawn for lack of funding on 2023-05-01 with no one enrolled."
+
+[[item]]
+leaf = "clearing-aged-cells-makes-old-animals-live-longer"
+verdict = "quiet"
+queries = [
+  "registry: (senolytic OR senescent OR senescence) AND (lifespan OR mortality OR healthspan OR frailty) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: ((senolytic OR senescent OR senescence OR \"senescent cells\") AND (lifespan OR \"life span\" OR longevity OR healthspan OR survival) AND (mice OR mouse OR rats)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (senolytic OR senolytics OR \"dasatinib and quercetin\" OR fisetin OR foselutoclax OR UBX1325) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"senescent\" lifespan",
+  "filings: \"healthspan\"",
+  "newswire: senolytic drug trial results OR \"did not meet\" OR \"first patient dosed\" December 2026 site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com OR site:sec.gov",
+  "newswire: Unity Biotechnology OR Rubedo Life Sciences OR Deciduous Therapeutics December 2026 announcement",
+  "clearing senescent cells extends lifespan mice peer-reviewed study December 2026",
+  "anti-ageing treatment old mice lived longer new research senescence vaccine OR senolytic",
+]
+found = "No report of a treatment that clears aged cells lengthening life, in animals or people, turned up dated between 2026-12-06 and 2026-12-13. The nearest papers were mouse studies of removing aged liver cells in liver scarring (Journal of Controlled Release, 2026-12-11) and of a delayed course of such a drug after spinal cord injury (Experimental Neurology, 2026-12-07), neither of which measured lifespan. The web searches returned the 2016 and 2018 mouse results and the vaccine study of October 2026 that the record already holds."
+
+[[item]]
+leaf = "drug-clears-aged-cells-from-a-person"
+verdict = "quiet"
+queries = [
+  "registry: (\"p16INK4a\" OR \"p16\" OR \"senescent cell burden\" OR \"senescence markers\" OR \"SASP\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (dihydroquercetin OR taxifolin OR quercetin) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: senolytic AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: dasatinib AND quercetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: fisetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07965230, NCT07918261 and NCT07888595 (opened)",
+  "papers: ((TITLE:senescent OR TITLE:senescence OR TITLE:senolytic OR TITLE:senolytics OR ABSTRACT:senolytic OR ABSTRACT:senolytics) AND (human OR patients OR participants OR volunteers OR adults)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (senolytic OR senolytics OR \"dasatinib and quercetin\" OR fisetin OR foselutoclax OR UBX1325) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"senescent cell\" clinical",
+  "filings: p16INK4a",
+  "filings: \"Mayo Clinic\" senolytic",
+  "filings: taxifolin OR dihydroquercetin",
+  "newswire: senolytic \"first patient dosed\" OR \"phase 1 results\" OR \"topline\" senescent cells December 2026 globenewswire OR businesswire OR prnewswire",
+  "newswire: Unity Biotechnology OR Rubedo Life Sciences OR Deciduous Therapeutics December 2026 announcement",
+  "senolytic reduced senescent cell burden in patients biopsy p16 peer-reviewed report December 2026",
+  "drug that clears aged \"zombie\" cells study news this week",
+]
+found = "No peer-reviewed report of fewer aged cells in people after a drug meant to kill them, no posted registry result and no regulator's decision turned up dated between 2026-12-06 and 2026-12-13. The trial registry shows the Moscow heart-failure trial of dihydroquercetin first posted on 2026-11-30 unchanged and still recruiting, and the finished 82-person fisetin study that measures aged cells in blood unchanged since 2026-11-05 with no results; the papers returned were laboratory work and reviews, and the web searches returned the 2019 kidney-disease pilot the record already holds."
+sibling_stage = "first-human"
+sibling_agrees = true
+
+[[item]]
+leaf = "immune-cells-engineered-to-kill-aged-cells"
+verdict = "quiet"
+queries = [
+  "registry: \"CAR T\" AND (senescent OR senescence OR senolytic) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: uPAR AND CAR AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: NKG2D AND (senescent OR aging) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (SenoMune OR \"Immorta Bio\" OR \"senolytic CAR\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: (((CAR OR \"CAR-T\" OR \"CAR T\" OR \"chimeric antigen receptor\" OR \"NK cells\" OR NKG2D OR uPAR OR \"senolytic immunotherapy\") AND (senescent OR senescence OR senolytic))) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"senolytic CAR\"",
+  "filings: \"CAR-T\" senescent",
+  "filings: uPAR",
+  "filings: \"Immorta Bio\"",
+  "newswire: senolytic CAR-T OR senolytic immunotherapy \"first patient\" OR trial OR results December 2026 globenewswire OR businesswire OR prnewswire",
+  "CAR T cells kill senescent cells first human trial peer-reviewed 2026",
+  "engineered immune cells target ageing cells research news December 2026",
+]
+found = "No registry entry, peer-reviewed report or company release on engineered immune cells that kill aged cells in a person turned up dated between 2026-12-06 and 2026-12-13. The trials of engineered immune cells posted or updated in the window were cancer trials, and the papers returned were reviews and cancer work, among them a Nature Cancer paper of 2026-12-09 on altering immune cells outside the body to make cancer cell therapies, which does not aim them at aged cells. The web searches returned the 2020 and 2024 mouse studies from New York and a review in the journal Research publicized on 2026-11-05, before the window."
+
+[[item]]
+leaf = "a-drug-lengthens-chromosome-ends-in-a-person"
+verdict = "flagged"
+queries = [
+  "registry: danazol AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: \"telomere length\" AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (telomerase OR \"TA-65\" OR cycloastragenol OR \"telomere biology disorder\" OR \"dyskeratosis congenita\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT03312400 and NCT04638517 (the two entries the record names, opened)",
+  "papers: ((telomere OR telomeres OR telomerase OR danazol) AND (lengthening OR elongation OR \"telomere length\" OR treatment OR trial OR patients)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: danazol telomere",
+  "filings: \"telomere length\"",
+  "filings: telomerase activator",
+  "filings: \"TA-65\"",
+  "newswire: telomere lengthening treatment trial results OR approval OR \"first patient dosed\" December 2026 globenewswire businesswire prnewswire sec.gov",
+  "danazol telomere length patients peer-reviewed study 2026",
+  "drug lengthens telomeres in people new study news",
+]
+found = "No peer-reviewed report of longer telomeres in people after a treatment, and no regulator's decision, turned up dated between 2026-12-06 and 2026-12-13; the two danazol trials the record names are unchanged on the trial registry since 2026-10-27 and 2025-08-05, and the only new entry naming danazol was a myelofibrosis trial in which it is one of the usual treatments. The papers returned were studies that measure telomeres without trying to lengthen them, among them a preprint of 2026-12-08 on the course of telomere diseases in 113 adults at the Mayo Clinic, which reports their deaths and lung disease but no treatment result. The web searches returned the 2016 danazol and supplement trials and the 2025 French danazol trial, each already in the record or raised the week before."
+sources = [
+  "https://doi.org/10.1089/rej.2015.1793",
+  "https://api.crossref.org/works/10.1089/rej.2015.1793",
+]
+for_john = "Correction, still open from the weekly reading of 2026-12-06: the entry says the 2016 danazol report is the first measured lengthening of telomeres in people by a drug, but a randomized, placebo-controlled trial of the supplement TA-65 (Salvador and colleagues, Rejuvenation Research, first published online on 2016-03-30, already in the publications log) reported that people on the lower dose gained telomere length in a year while the placebo group lost it. Whether a supplement counts as a drug, and whether that changes the date the stage was reached, is still undecided; nothing in this week's window adds to it. The paper's record on Crossref was opened again; the rest was opened at the reading of 2026-12-06."
+
+[[item]]
+leaf = "a-gene-is-edited-inside-a-persons-body"
+verdict = "quiet"
+queries = [
+  "registry: (CRISPR OR \"base editing\" OR \"base editor\" OR \"prime editing\" OR \"gene editing\") AND (in vivo OR intravenous OR \"lipid nanoparticle\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (NTLA-2001 OR \"nexiguran ziclumeran\" OR VERVE-102 OR VERVE-101 OR CTX310 OR CTX320 OR CTX340 OR EDIT-401 OR BEAM-302 OR YOLT-101 OR YOLT-201 OR YOLT-203 OR NTLA-2002 OR lonvoguran) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: transthyretin AND (editing OR CRISPR) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT06128629, NCT06672237 and NCT07839936 (the three entries the record names, opened), NCT06164730 and NCT07989332 (opened)",
+  "papers: ((TITLE:\"gene editing\" OR TITLE:\"base editing\" OR TITLE:\"base editor\" OR TITLE:\"prime editing\" OR TITLE:CRISPR OR TITLE:\"genome editing\" OR TITLE:Cas9 OR ABSTRACT:\"in vivo gene editing\") AND (patients OR participants OR \"phase 1\" OR \"first-in-human\" OR clinical OR transthyretin OR PCSK9 OR ANGPTL3)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"nexiguran ziclumeran\" OR NTLA-2001 OR VERVE-102 OR CTX310 OR \"transthyretin\" AND editing OR \"PCSK9\" AND \"base editing\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"in vivo\" \"gene editing\"",
+  "filings: \"gene editing\"",
+  "filings: \"base editing\"",
+  "filings: Intellia",
+  "filings: \"CRISPR Therapeutics\"",
+  "filings: \"Verve Therapeutics\"",
+  "filings: \"Editas\"",
+  "filings: \"Beam Therapeutics\"",
+  "filings: each company's own list of filings on the filings site for 2026-12-06 to 2026-12-13 (Intellia, CRISPR Therapeutics, Editas Medicine, Beam Therapeutics, Boundless Bio)",
+  "newswire: in vivo gene editing results OR approval OR \"first patient dosed\" OR \"clinical hold\" December 2026 globenewswire businesswire prnewswire sec.gov (refused: the search allowance was used up)",
+  "newswire: Intellia OR \"CRISPR Therapeutics\" OR \"Verve\" OR \"Editas Medicine\" news December 2026 (refused: the search allowance was used up)",
+]
+search_short = "The shared web search allowance for the day ran out before this record's web searches could run, so it rests on the trial registry, Europe PMC, the filings site's full-text search and each company's own list of filings."
+found = "No peer-reviewed report, posted registry result or regulator's decision on a gene editor given inside the body turned up dated between 2026-12-06 and 2026-12-13. The two late-stage transthyretin trials are unchanged on the trial registry since 2026-11-04 and 2026-11-05; the two cholesterol-lowering VERVE-102 trials were updated on 2026-12-09 and are still recruiting, the mid-stage one still planning 175 people. Serapha Bio first posted a trial of its base editor for alpha-1 antitrypsin deficiency on 2026-12-11 (56 people planned, not yet recruiting), and Boundless Bio said on 2026-12-07 that its shareholders had approved the merger with Serapha; that inherited disease is neither age-related nor a disease of DNA damage, and the other companies the record names filed nothing but share-dealing notices."
+
+[[item]]
+leaf = "gene-therapy-lengthens-chromosome-ends-in-an-old-animal"
+verdict = "quiet"
+queries = [
+  "registry: (TERT OR telomerase OR ZSCAN4 OR EXG34217 OR Libella) AND (\"gene therapy\" OR AAV OR vector) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (telomerase OR \"TA-65\" OR cycloastragenol OR \"telomere biology disorder\" OR \"dyskeratosis congenita\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04133649, NCT04211714 and NCT05837143 (the three entries the record names, opened)",
+  "papers: ((telomerase OR TERT OR ZSCAN4 OR telomere OR telomeres) AND (\"gene therapy\" OR AAV OR \"adeno-associated\" OR lifespan OR longevity OR healthspan)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:telomerase OR TITLE:TERT OR TITLE:telomere OR TITLE:telomeres OR TITLE:ZSCAN4) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: telomerase \"gene therapy\"",
+  "filings: Elixirgen OR ZSCAN4",
+  "filings: \"Libella\"",
+  "filings: telomere",
+]
+search_short = "The shared web search allowance for the day ran out before this record's newswire and web searches could run, so it rests on the trial registry, Europe PMC and the filings site's full-text search."
+found = "No peer-reviewed report of a telomere-lengthening treatment making animals live longer or stay healthier, and no registry entry or report of such a gene therapy given to a person, turned up dated between 2026-12-06 and 2026-12-13. The three registry entries the record names are unchanged (the Colombian and Shanghai trials of unknown status with no results, the ZSCAN4 trial active and not recruiting since its last update on 2026-02-06). The papers with telomeres in the title were studies that measure them, among them a report in Haematologica of 2026-12-10 on one patient with an inherited telomere disease, and none tested a gene therapy."
+
+[[item]]
+leaf = "premature-ageing-mutation-corrected-in-a-living-animal"
+verdict = "quiet"
+queries = [
+  "registry: Hutchinson-Gilford AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: progeria AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: base editing AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: Werner syndrome AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (lamin OR LMNA) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: NCT07839351",
+  "papers: (progeria) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"base editing\" OR \"base editor\" OR \"prime editing\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (Hutchinson-Gilford OR \"Werner syndrome\" OR \"premature aging\" OR \"premature ageing\" OR laminopathy) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"base editing\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"progeria\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Forge Biologics\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"premature aging\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: gene therapy base editing results first patient dosed approval December 2026 globenewswire businesswire prnewswire (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Progeria Research Foundation Forge Biologics SamPro-2 news",
+  "progeria gene editing December 2026",
+  "peer-reviewed study mice premature aging mutation corrected lifespan extended in vivo editing 2026",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 corrects a premature-ageing mutation in an animal or a person. The paper searches returned a preprint of 2026-12-08 on a worm model of a different, rarer premature-ageing disease, which studies how the mutation affects nerve cells and corrects nothing, and the registry's one study of a child with progeria, registered on 2026-09-24, is unchanged and still not recruiting. The searches by company found nothing on the progeria gene therapy after the manufacturing partnership announced on 2026-03-03."
+
+[[item]]
+leaf = "a-cells-settings-are-rewritten-at-one-gene-in-a-person"
+verdict = "noted"
+queries = [
+  "registry: NCT06671093",
+  "registry: NCT06907875",
+  "registry: NCT07428473",
+  "registry: NCT07200193",
+  "registry: (epigenetic editing OR epigenetic silencing OR epigenetic editor) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (TUNE-401 OR EPI-321 OR CRMA-1001 OR NCHR) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (hepatitis B AND (epigenetic OR silencer)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: (\"epigenetic editing\" OR \"epigenetic editor\" OR \"epigenome editing\" OR \"epigenetic editors\" OR \"CRISPRoff\" OR \"dCas9-KRAB\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"facioscapulohumeral\" OR FSHD OR DUX4) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"hepatitis B\" AND (silencing OR \"epigenetic\") AND cccDNA) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"epigenetic editing\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"epigenetic silencer\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Epicrispr (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Tune Therapeutics\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: nChroma (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"EPI-321\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: FSHD (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: epigenetic editing therapy results announced December 2026 globenewswire OR businesswire OR prnewswire",
+  "Tune Therapeutics TUNE-401 OR nChroma CRMA-1001 OR Epicrispr EPI-321 news December 2026",
+  "peer-reviewed paper first-in-human epigenetic silencing trial hepatitis B durable 2026 journal",
+]
+found = "On 2026-12-10 Epicrispr Biotechnologies, whose treatment for a muscle-wasting disease (facioscapulohumeral muscular dystrophy) rewrites the marks on one gene, agreed to become a listed company by merging with a company formed to buy one, and the filing carries an investor presentation. It says all twelve people in the first trial have been dosed, that a blood marker of the silenced gene's activity trended lower in five people at six months, that results from all twelve at one year are expected in the second half of 2027, and that the company aims to ask the United States regulator for approval by the end of 2029. These are company documents, not a peer-reviewed report or results posted to the registry, so the test is not met; no paper or registry result on the hepatitis B trials of this kind was dated in the window."
+sources = [
+  "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136116/tm2631628d1_8k.htm",
+  "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136116/tm2631628d1_ex99-1.htm",
+  "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136116/tm2631628d1_ex99-2.htm",
+  "https://clinicaltrials.gov/study/NCT06907875",
+]
+publications = [
+  "epicrispr-2026",
+]
+
+[[item]]
+leaf = "a-cocktail-of-ordinary-drugs-resets-cell-age"
+verdict = "quiet"
+queries = [
+  "registry: (chemical reprogramming OR RepSox OR tranylcypromine OR small molecule reprogramming) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (rejuvenation AND (epigenetic clock OR biological age)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: (\"chemical reprogramming\" OR \"chemically induced reprogramming\" OR \"partial chemical reprogramming\" OR RepSox OR \"small-molecule reprogramming\" OR \"chemical cocktail\" AND (aging OR ageing OR rejuvenation)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"chemical reprogramming\" OR \"chemically induced\" OR RepSox OR \"small-molecule reprogramming\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (reprogramming AND (aging OR ageing OR rejuvenation)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((rejuvenation OR \"epigenetic age\" OR \"epigenetic clock\") AND (mice OR mouse) AND (\"small molecule\" OR cocktail OR drug)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"chemical reprogramming\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"partial reprogramming\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: rejuvenation (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: reprogramming longevity company results trial announcement globenewswire businesswire prnewswire December 2026",
+  "chemical reprogramming small molecule cocktail rejuvenation mice study December 2026",
+  "peer-reviewed report drug cocktail reverses epigenetic clock aged mice no genes delivered",
+]
+found = "No report dated between 2026-12-06 and 2026-12-13 gave a living animal a mix of drugs to reset cell age. The paper searches returned a computer-modeling preprint of 2026-12-10 that compares combinations of the cell-resetting genes in published mouse data, which uses no drugs and treats no animal, and the web searches returned only the cell and worm studies of 2023 to 2025 that the record already describes."
+
+[[item]]
+leaf = "a-person-receives-cell-resetting-genes-in-a-trial"
+verdict = "flagged"
+queries = [
+  "registry: NCT07290244",
+  "registry: (ER-100 OR partial epigenetic reprogramming OR OSK OR Yamanaka) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (optic neuropathy AND gene therapy) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (YB002 OR Turn Bio OR TRN-001 OR Life Biosciences) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: (Yamanaka OR OSKM OR \"OSK\" OR \"partial reprogramming\" OR \"epigenetic reprogramming\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Life Biosciences\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"ER-100\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Yamanaka (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"YouthBio\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Turn Biotechnologies\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"NewLimit\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Retro Biosciences\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: partial reprogramming therapy first patient dosed results discontinued globenewswire businesswire prnewswire sec.gov December 2026",
+  "Life Biosciences ER-100 trial update December 2026",
+  "cell reprogramming gene therapy first patient dosed trial registry 2026 Yamanaka factors new trial",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 bears on this treatment. The eye trial's registry entry still reads recruiting, last updated on 2026-05-19, with no results posted, and the company's news page, opened on 2026-12-13, has nothing newer than its interim results of 2026-10-08; the company had said a first readout would come in the last quarter of 2026, and none had appeared by the end of the window. The paper and registry searches found no other trial of these genes in people."
+sources = [
+  "https://clinicaltrials.gov/study/NCT07290244",
+  "https://www.nationalgeographic.com/health/article/end-of-aging-cellular-reprogramming-longevity",
+  "https://www.einpresswire.com/article/958534081/triple-helix-science-reports-first-yamanaka-factor-gene-therapy-delivered-into-the-human-brain",
+]
+for_john = "Correction: the entry dates its first human stage to 2026-06-09, the company's announcement of the first dose, but National Geographic's feature by D.T. Max, published 2026-08-06, opens with David Sinclair watching an eye doctor in Glendale, California, inject the treatment into a man with advanced glaucoma 'this past April', and says it was the first time it was given to a person; Axios on 2026-06-18 is reported to say the first person was treated the week before, which fits June, but that page refused and was seen in a search result only. The two accounts should be weighed before the date changes; it would not change the stage. Still open from the weekly reading of 2026-12-06: a company's claim that five people were given cell-resetting genes through the lining of the nose, outside any registered trial, is wider than the entry carries. I opened the magazine's page and read the passage and its date there; the registry entry and the company's release were opened at the reading of 2026-12-06."
+
+[[item]]
+leaf = "a-persons-biological-age-reading-falls-after-treatment"
+verdict = "quiet"
+queries = [
+  "registry: NCT04375657",
+  "registry: (epigenetic age OR epigenetic clock OR DNA methylation age OR biological age) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (\"epigenetic age\" OR \"epigenetic clock\" OR \"DNA methylation age\" OR \"biological age\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (thymus regeneration OR TRIIM OR Intervene Immune) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: ((\"epigenetic clock\" OR \"epigenetic age\" OR \"DNA methylation age\" OR \"biological age\" OR DunedinPACE OR GrimAge OR PhenoAge) AND (trial OR randomized OR randomised OR intervention)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"epigenetic age\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"biological age\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"epigenetic clock\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Intervene Immune\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: biological age reversal therapy trial results announced press release globenewswire businesswire prnewswire December 2026",
+  "TRIIM-X thymus regeneration trial results Fahy Intervene Immune 2026",
+  "randomized controlled trial epigenetic clock reversed treatment peer-reviewed published December 2026",
+]
+found = "No peer-reviewed report dated between 2026-12-06 and 2026-12-13 showed a treatment lowering a person's reading on a clock read from the chemical marks on their DNA. The registry showed a Singapore trial of a daily multivitamin, with biological age as its measure, updated on 2026-12-07 as no longer recruiting, with results not due until 2027, and the thymus trial's entry still reads recruiting with a completion date that has passed and no results. A company filing of 2026-12-08 announced a merger with a firm offering skin-cell treatments for biological age reversal, but it reports no measured result."
+
+[[item]]
+leaf = "partially-resetting-cells-reverses-ageing-in-an-animal"
+verdict = "quiet"
+queries = [
+  "registry: (\"reprogramming\" AND (aging OR ageing OR rejuvenation)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (Sewell OR \"Triple Helix\" OR \"KHL Foundation\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "papers: ((\"partial reprogramming\" OR \"in vivo reprogramming\" OR OSKM OR \"Yamanaka factors\" OR \"Oct4, Sox2\") AND (mice OR mouse OR monkey OR primate OR rat)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Triple Helix Science\" OR \"KHL Foundation\" OR \"Sewell P\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (Yamanaka OR OSKM OR \"OSK\" OR \"partial reprogramming\" OR \"epigenetic reprogramming\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"partial epigenetic reprogramming\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Triple Helix\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"cellular rejuvenation\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "KHL Foundation Triple Helix Science Patrick Sewell reprogramming therapy update",
+]
+reused = [
+  "papers: (Yamanaka OR OSKM OR \"OSK\" OR \"partial reprogramming\" OR \"epigenetic reprogramming\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13], first run for the treatment of a person receiving cell-resetting genes in a trial; it asked for any paper on the same genes in the window and would have found an animal or human result for this record too",
+]
+search_short = "The shared web search allowance ran out on the second web search for this record, so only one web search of its own was run; the paper, registry and filings searches by date were all run."
+found = "No report dated between 2026-12-06 and 2026-12-13 measured a marker of age moved by these genes in an animal or a person. The paper searches returned a review of 2026-12-08 that asks whether partly resetting memory-holding nerve cells could restore thinking in old age and Alzheimer's disease, which reports no new experiment, and the web search returned a blog post of 2026-12-03 on the Mexican company's release of 2026-11-24 about five people given these genes through the nose, which the records already hold and which reports no measured result."
+sibling_stage = "shown-in-animals"
+sibling_agrees = true
+
+[[item]]
+leaf = "antibody-clears-amyloid-from-the-brain-and-slows-decline"
+verdict = "flagged"
+queries = [
+  "registry: (lecanemab OR donanemab OR trontinemab OR remternetug OR gantenerumab OR aducanumab) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: (Alzheimer AND (anti-amyloid OR amyloid antibody)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: NCT07717411, NCT04639050, NCT05738486, NCT05508789",
+  "papers: (lecanemab OR donanemab OR trontinemab OR remternetug OR \"anti-amyloid\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: lecanemab (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: LEQEMBI (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: donanemab (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Kisunla (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: trontinemab (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"anti-amyloid\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Alzheimer\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+]
+search_short = "The shared web search allowance had run out before this record was reached, so no newswire or open-web search could be run; the registry, paper and filings searches by date were run, and the drug maker's own news page was read directly."
+found = "Two things dated in the window bear on the wide-use step, which waits on these antibodies being taken by a substantial share of the people who could have them, and neither meets it. On 2026-12-08 Eisai and Biogen announced that Germany's statutory health insurers had agreed a price for lecanemab, backdated to 2026-03-01, so it is paid for in Germany's public system; and a preprint of 2026-12-07, not yet checked by other scientists, describes 155 people given lecanemab or donanemab at private memory clinics in Brazil, with brain swelling or bleeding in 12 percent, but gives no share of eligible people treated. The registry showed routine updates on 2026-12-07 to 2026-12-11 to four trials of the related antibodies trontinemab and donanemab, none with a change of status or new results."
+sources = [
+  "https://doi.org/10.64898/2026.12.04.26369689",
+]
+publications = [
+  "haddad-santos-2026",
+]
+for_john = "Bears on the estimate, toward earlier, still open from the weekly reading of 2026-12-06: that reading's preprint showed the new antibodies reaching a fifth of people on any Alzheimer's drug at one United States health system in 2025, and this week adds two smaller signs of wider use, a price agreed with Germany's public health insurers for lecanemab (the makers' release of 2026-12-08, backdated to 2026-03-01) and a preprint of 2026-12-07 counting 155 people treated at private clinics in Brazil, with brain swelling or bleeding in 12 percent. None gives a share of all eligible people treated, which the wide-use years wait on. I read the Brazilian preprint's abstract in the Europe PMC paper database and its record on Crossref; the makers' release was read by one reader of this reading and refused when opened again, so it is not logged."
+
+[[item]]
+leaf = "drug-boosts-the-cells-recycling-of-worn-parts"
+verdict = "quiet"
+queries = [
+  "registry: (autophagy OR mitophagy OR urolithin OR spermidine OR trehalose OR RTR242) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13] (and the same with StudyFirstPostDate)",
+  "registry: NCT06274749, NCT06022822, NCT07871357, NCT07451496",
+  "papers: ((autophagy OR mitophagy OR \"urolithin A\" OR spermidine OR trehalose) AND (trial OR randomized OR randomised OR placebo)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"urolithin\" OR spermidine OR \"autophagy inducer\" OR \"autophagy activator\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: autophagy (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"urolithin A\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: spermidine (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Amazentis (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: mitophagy (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: RTR242 (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+]
+search_short = "The shared web search allowance had run out before this record was reached, so no newswire or open-web search could be run; the registry, paper and filings searches by date were run."
+found = "No controlled trial in people of a drug or supplement given to boost the cell's recycling reported a result between 2026-12-06 and 2026-12-13. The registry showed only plans: a Canadian placebo-controlled trial of urolithin A in 198 people with chronic lung disease during rehabilitation, whose main measure is exercise endurance, now shows a start of 2026-12-02, and the trial of urolithin A in healthy adults aged 55 and over moved its expected start again, to 2026-12-16. The paper searches returned laboratory studies of urolithins in cells and a worm study of 2026-12-08 finding that switching off recycling genes changes lifespan in ways that depend heavily on conditions."
+
+[[item]]
+leaf = "drug-breaks-the-sugar-cross-links-that-stiffen-old-tissue"
+verdict = "quiet"
+queries = [
+  "registry: glycation cross-link, last updated 2026-12-06 to 2026-12-13",
+  "registry: glycation cross-link, first posted 2026-12-06 to 2026-12-13",
+  "registry: arterial stiffness, last updated 2026-12-06 to 2026-12-13",
+  "registry: arterial stiffness, first posted 2026-12-06 to 2026-12-13",
+  "registry: advanced glycation end products, last updated 2026-12-06 to 2026-12-13",
+  "registry: advanced glycation end products, first posted 2026-12-06 to 2026-12-13",
+  "registry: alagebrium OR glucosepane, last updated 2026-12-06 to 2026-12-13",
+  "registry: alagebrium OR glucosepane, first posted 2026-12-06 to 2026-12-13",
+  "papers: (\"cross-link breaker\" OR alagebrium OR glucosepane OR \"AGE breaker\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"advanced glycation\" AND (arterial OR stiffness OR collagen)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (glycation AND (crosslink OR \"cross-link\" OR crosslinks OR \"cross-links\" OR deglycation OR \"breaker\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"pulse wave velocity\" AND (randomized OR randomised) AND (aging OR ageing OR older)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"glucosepane\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"glycation\" \"cross-link\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"advanced glycation\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"Revel Pharmaceuticals\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "newswire: glycation cross-link breaker drug results OR \"first patient dosed\" OR approval December 2026 globenewswire businesswire prnewswire sec.gov",
+  "Revel Pharmaceuticals glucosepane news December 2026",
+  "peer-reviewed study AGE crosslink breaker arterial stiffness 2026",
+]
+found = "No result dated 2026-12-06 to 2026-12-13 reports a drug breaking sugar cross-links in an animal or a person. The trial registry returned 22 updated and 6 new studies on artery stiffness, all of them exercise, diet, device or measurement studies, and nothing for the old cross-link breaker alagebrium or for glucosepane; the literature database returned 15 papers on sugar-damaged proteins, all reviews or studies of diabetes, none on a cross-link breaker; and the filings search returned nothing. The newest coverage the web searches found of the company working on these drugs was its paper of 2026-07-14, which the entry already holds."
+
+[[item]]
+leaf = "drug-stops-a-misfolded-protein-piling-up-in-the-heart"
+verdict = "noted"
+queries = [
+  "registry: transthyretin amyloid cardiomyopathy, last updated 2026-12-06 to 2026-12-13",
+  "registry: transthyretin amyloid cardiomyopathy, first posted 2026-12-06 to 2026-12-13",
+  "registry: tafamidis OR acoramidis OR vutrisiran OR eplontersen OR nucresiran OR nexiguran OR ALXN2220 OR coramitug OR patisiran, last updated 2026-12-06 to 2026-12-13",
+  "registry: tafamidis OR acoramidis OR vutrisiran OR eplontersen OR nucresiran OR nexiguran OR ALXN2220 OR coramitug OR patisiran, first posted 2026-12-06 to 2026-12-13",
+  "registry: transthyretin, last updated 2026-12-06 to 2026-12-13",
+  "registry: transthyretin, first posted 2026-12-06 to 2026-12-13",
+  "papers: ((transthyretin OR ATTR) AND (cardiomyopathy OR amyloid) AND (tafamidis OR acoramidis OR vutrisiran OR eplontersen OR patisiran OR nucresiran OR nexiguran OR \"NTLA-2001\" OR ALXN2220 OR coramitug OR stabilizer OR silencer)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"transthyretin\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"ATTR-CM\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: acoramidis, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: vutrisiran, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: eplontersen, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: tafamidis, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: nexiguran, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "newswire: transthyretin amyloid cardiomyopathy drug approval OR results OR \"did not meet\" OR discontinued December 2026 globenewswire businesswire prnewswire",
+  "BridgeBio Attruby OR Pfizer Vyndamax OR Alnylam Amvuttra OR Intellia nex-z ATTR news December 2026",
+  "ATTR cardiomyopathy treatment uptake prescriptions share of patients study published December 2026",
+]
+found = "The International Society of Amyloidosis published guidelines for the age-related form of this heart disease in the journal Amyloid on 2026-12-12: they say the two drugs that steady the protein (tafamidis and acoramidis) and one that stops the liver making it (vutrisiran) lower deaths and heart admissions, that a fourth drug (eplontersen) missed its main goal, and that the evidence is not enough to recommend giving a drug of each kind together, a point a letter in JAMA of 2026-12-09 also makes. Neither gives the uptake figures the next stage needs, so the stage stays. The registry showed only observational studies and a completed small study of an antibody against the deposits, with no results posted, and no approval or company filing on these drugs turned up in the window."
+sources = [
+  "https://doi.org/10.1080/13506129.2026.2774868",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1080/13506129.2026.2774868%22&format=json&resultType=core",
+  "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.23665",
+]
+publications = [
+  "palladini-2026",
+]
+
+[[item]]
+leaf = "eye-drops-dissolve-the-clouded-protein-of-a-cataract"
+verdict = "quiet"
+queries = [
+  "registry: cataract, last updated 2026-12-06 to 2026-12-13",
+  "registry: cataract, first posted 2026-12-06 to 2026-12-13",
+  "registry: lanosterol OR C-KAD OR Ocusun, last updated 2026-12-06 to 2026-12-13",
+  "registry: lanosterol OR C-KAD OR Ocusun, first posted 2026-12-06 to 2026-12-13",
+  "registry: NCT07395986, the record's pilot trial, read as it stands",
+  "papers: (lanosterol AND (cataract OR lens OR crystallin)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (cataract AND (\"eye drops\" OR \"topical\" OR \"pharmacological\" OR \"anti-cataract\" OR \"crystallin aggregation\" OR \"lens opacity\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (cataract AND (mice OR mouse OR rat OR rats OR rabbit OR dog OR dogs OR \"in vivo\") AND lens) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((lens OR cataract) AND (crystallin OR opacity OR transparency) AND (treatment OR drug OR compound)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: lanosterol, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"cataract\" \"eye drop\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: presbyopia cataract lens, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "newswire: cataract eye drop drug trial results OR \"first patient\" OR approval December 2026 globenewswire businesswire prnewswire",
+  "Ocusun lanosterol eye drop cataract trial news",
+  "peer-reviewed study drops reverse cataract lens clarity animals December 2026",
+]
+found = "Nothing dated 2026-12-06 to 2026-12-13 reports clearer lenses from eye drops in an animal or a person. The registry entry for the pilot trial of the drop its makers say is derived from lanosterol is unchanged since 2026-08-11 (no longer recruiting, 8 people enrolled, no results); the week's new cataract registrations were about surgery and replacement lenses; the literature database returned nothing on lanosterol and only case reports and surgical papers on cataract; and the one filing on cataract, of 2026-12-09, was about an implant to ease pain after cataract surgery. Coverage of the pilot trial found by search was from July and August 2026."
+
+[[item]]
+leaf = "a-drug-adds-healthy-years-to-a-life"
+verdict = "quiet"
+queries = [
+  "registry: rapamycin OR sirolimus OR everolimus OR metformin AND (aging OR ageing OR older), last updated 2026-12-06 to 2026-12-13",
+  "registry: rapamycin OR sirolimus OR everolimus OR metformin AND (aging OR ageing OR older), first posted 2026-12-06 to 2026-12-13",
+  "registry: healthspan OR gerotherapeutic OR geroscience OR \"biological aging\", last updated 2026-12-06 to 2026-12-13",
+  "registry: healthspan OR gerotherapeutic OR geroscience OR \"biological aging\", first posted 2026-12-06 to 2026-12-13",
+  "registry: NCT07923630, the trial of dapagliflozin and semaglutide named in the notes, read as it stands",
+  "papers: ((rapamycin OR sirolimus OR metformin OR \"TAME trial\" OR geroprotector OR gerotherapeutic OR healthspan) AND (aging OR ageing OR lifespan OR longevity OR mortality)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"randomized\" OR \"randomised\" OR \"placebo\") AND (\"all-cause mortality\" OR \"lifespan\" OR \"healthspan\" OR \"age-related disease\") AND (rapamycin OR metformin OR acarbose OR \"17-alpha estradiol\" OR geroprotect* OR \"aging intervention\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"healthspan\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"aging\" \"lifespan\" \"trial\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: rapamycin aging, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "newswire: aging drug trial lifespan healthspan results OR \"first participant\" OR launch December 2026 globenewswire businesswire prnewswire",
+  "TAME metformin trial OR rapamycin longevity trial news December 2026",
+  "randomized controlled trial drug delays age-related disease older adults peer-reviewed report 2026",
+]
+found = "No trial dated 2026-12-06 to 2026-12-13 reports a drug that made people live longer or stay free of age-related disease longer. The nearest paper was a preprint posted on 2026-12-10, not yet checked by other scientists, which re-analyzed United States health survey data on 1,343 people with diabetes taking metformin and 663 taking another diabetes drug: the lower death rate among metformin users largely disappeared once differences between the groups were allowed for, and the authors conclude their findings do not support an anti-ageing effect of metformin in people. The trial of dapagliflozin and semaglutide named in the notes is unchanged since 2026-11-06 and not yet recruiting, and the registry still has no entry for the metformin trial designed to measure this."
+sibling_stage = "shown-in-animals"
+sibling_agrees = true
+
+[[item]]
+leaf = "a-drug-is-approved-to-make-dogs-live-longer"
+verdict = "quiet"
+queries = [
+  "registry: Loyal OR LOY-002 OR \"Cellular Longevity\" OR \"Dog Aging Project\", last updated 2026-12-06 to 2026-12-13",
+  "registry: Loyal OR LOY-002 OR \"Cellular Longevity\" OR \"Dog Aging Project\", first posted 2026-12-06 to 2026-12-13",
+  "papers: ((dog OR dogs OR canine) AND (lifespan OR longevity OR aging OR ageing) AND (drug OR rapamycin OR \"LOY-002\" OR \"LOY-001\" OR treatment OR intervention)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Loyal\" dog lifespan, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"canine\" \"lifespan\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"LOY-002\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "regulator: the United States veterinary regulator's list of announcements, read 2026-12-13",
+  "newswire: dog lifespan drug FDA conditional approval OR \"technical section\" OR results December 2026 globenewswire businesswire prnewswire",
+  "Loyal LOY-002 senior dog drug news December 2026",
+]
+found = "No approval of a drug to lengthen dogs' lives was announced between 2026-12-06 and 2026-12-13: the United States veterinary regulator's list of announcements, read on 2026-12-13, has only a yearly report on antibiotic sales of 2026-12-10 since 2026-11-27, and the company's page for veterinarians still shows the manufacturing section and the conditional approval as in progress. The literature database returned one paper on old dogs, a preprint on an electrical stimulation device that measured blood markers and not length of life, and the registry and the filings search returned nothing on the company; the newest coverage the web searches found was from January and April 2026."
+
+[[item]]
+leaf = "a-drug-renews-the-cells-power-plants-and-improves-muscle-in-older-people"
+verdict = "quiet"
+queries = [
+  "registry: sarcopenia, last updated 2026-12-06 to 2026-12-13",
+  "registry: sarcopenia, first posted 2026-12-06 to 2026-12-13",
+  "registry: urolithin OR elamipretide OR mitoquinone OR MitoQ OR SS-31 OR mitochondrial muscle, last updated 2026-12-06 to 2026-12-13",
+  "registry: urolithin OR elamipretide OR mitoquinone OR MitoQ OR SS-31 OR mitochondrial muscle, first posted 2026-12-06 to 2026-12-13",
+  "registry: NCT07531251, the confirming trial of elamipretide named in the notes, read as it stands",
+  "papers: ((urolithin OR elamipretide OR mitoquinone OR MitoQ OR \"SS-31\" OR mitophagy OR \"mitochondrial biogenesis\") AND (muscle OR sarcopenia OR \"physical function\" OR walking OR endurance)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (sarcopenia AND (randomized OR randomised OR placebo) AND (drug OR supplement OR pharmacological)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: sarcopenia, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: elamipretide, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"urolithin\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"mitochondrial\" \"muscle\" \"older adults\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "newswire: mitochondrial drug sarcopenia older adults trial results OR \"did not meet\" OR \"first patient dosed\" December 2026 globenewswire businesswire prnewswire",
+  "Stealth BioTherapeutics elamipretide OR Amazentis urolithin A muscle news December 2026",
+  "placebo-controlled trial mitochondria supplement muscle endurance older people published study 2026",
+]
+found = "No controlled trial dated 2026-12-06 to 2026-12-13 reports a drug for the cell's power plants improving muscle in people, and no approval for muscle loss with age turned up. The confirming trial of elamipretide is unchanged since 2026-11-09 and recruiting; the registry's updates on urolithin A were trials still recruiting, in older adults' blood sugar, lung disease and prostate cancer; the literature database returned reviews, a study of muscle cells in a dish and a mouse study; and the one filing on muscle loss with age, from Biophytis on 2026-12-08, announced investor meetings and preparations for a late-stage trial, not a result."
+
+[[item]]
+leaf = "a-weight-loss-drug-is-approved-to-prevent-heart-attacks-and-strokes"
+verdict = "quiet"
+queries = [
+  "registry: (semaglutide OR tirzepatide OR orforglipron OR retatrutide OR cagrilintide OR survodutide OR liraglutide) AND (cardiovascular OR mortality OR \"major adverse\"), last updated 2026-12-06 to 2026-12-13",
+  "registry: (semaglutide OR tirzepatide OR orforglipron OR retatrutide OR cagrilintide OR survodutide OR liraglutide) AND (cardiovascular OR mortality OR \"major adverse\"), first posted 2026-12-06 to 2026-12-13",
+  "registry: NCT05556512, Lilly's tirzepatide outcome trial named in the notes, read as it stands",
+  "papers: ((semaglutide OR tirzepatide OR \"GLP-1\" OR orforglipron OR retatrutide OR survodutide) AND (\"cardiovascular events\" OR \"myocardial infarction\" OR stroke OR \"all-cause mortality\" OR MACE) AND (obesity OR overweight OR \"without diabetes\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((semaglutide OR Wegovy OR tirzepatide OR \"GLP-1\") AND (uptake OR utilization OR utilisation OR prescribing OR coverage OR \"eligible\") AND (cardiovascular OR SELECT)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"cardiovascular\" semaglutide Wegovy, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: tirzepatide \"cardiovascular\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"Novo Nordisk\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"Eli Lilly\" obesity, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: orforglipron, 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "regulator: the United States regulator's list of press announcements, read 2026-12-13",
+]
+search_short = "The web search allowance shared by the whole reading ran out before this record's newswire and open-web searches could be run; the company releases were looked for through the filings search and the regulator's own list instead."
+found = "No trial result, approval or uptake figure for these drugs in preventing heart attacks and strokes in people without diabetes is dated 2026-12-06 to 2026-12-13. Two papers came close: a pooled analysis of five semaglutide trials (Diabetes, Obesity and Metabolism, 2026-12-10) found heart attacks, strokes and heart deaths cut by about a fifth, which the entry already holds from the trials themselves, and a study of health records (Obesity Research and Clinical Practice, 2026-12-09) found that about one in five adults of 45 and over with a raised body weight in a global records network would have qualified for the large semaglutide heart trial, but it counted who qualifies, not who takes the drug. Lilly's tirzepatide outcome trial was updated on 2026-12-08 with its main result still due in October 2027, and the regulator's announcements and the filings of Novo Nordisk in the window carried nothing on this use."
+
+[[item]]
+leaf = "an-nad-raising-supplement-improves-a-function-in-a-controlled-trial"
+verdict = "quiet"
+queries = [
+  "registry: nicotinamide riboside OR nicotinamide mononucleotide OR NAD+ OR NMN OR NR supplementation OR MIB-626, last updated 2026-12-06 to 2026-12-13",
+  "registry: nicotinamide riboside OR nicotinamide mononucleotide OR NAD+ OR NMN OR NR supplementation OR MIB-626, first posted 2026-12-06 to 2026-12-13",
+  "registry: NCT07945340, the glaucoma trial named in the notes, read as it stands",
+  "papers: ((\"nicotinamide riboside\" OR \"nicotinamide mononucleotide\" OR NMN OR \"NAD+ precursor\" OR \"NAD precursor\" OR \"MIB-626\" OR niacin) AND (trial OR randomized OR randomised OR placebo OR mice OR older)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"nicotinamide riboside\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"NAD+\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+  "filings: \"Niagen\", 8-K and 6-K, 2026-12-06 to 2026-12-13",
+]
+search_short = "The web search allowance shared by the whole reading ran out before this record's newswire and open-web searches could be run; the dated sources above were run in full."
+found = "No controlled trial dated 2026-12-06 to 2026-12-13 reports an NAD-raising compound improving an age-related function in people. Two supplement trials were newly registered in the window, one completed with 120 people and no results posted and one of 70 people due to start in January 2027, but both measure NAD in the blood as their main result and not a function; the glaucoma trial in the notes is unchanged since 2026-11-25. The one paper was a mouse study (Life Science Alliance, 2026-12-07) in which nicotinamide riboside restored heart function in mice with an inherited disease of the cell's power plants, which is not an age-related function."
+
+[[item]]
+leaf = "metformin-delays-age-related-disease-in-people-without-diabetes"
+verdict = "flagged"
+queries = [
+  "registry: metformin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: metformin AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: metformin AND aging AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: metformin AND aging AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04264897 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07888595 (opened, an ageing-clock study updated in the window)",
+  "papers: (metformin AND (aging OR ageing OR frailty OR longevity OR TAME)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"metformin\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"TAME trial\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: metformin aging trial results OR first patient dosed OR funding December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "newswire: American Federation for Aging Research TAME trial metformin December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "TAME trial metformin aging randomized controlled trial published December 2026",
+  "metformin longevity news this week older adults study",
+]
+found = "A preprint posted on Research Square on 2026-12-10, not yet checked by other scientists (Fotros, Sakhdari and Shin), compared people with diabetes taking metformin or an older class of diabetes pill in United States survey data, and found that the apparent lower death rate and younger measured biological age on metformin largely disappeared once the differences between the two groups were allowed for. It is a study of records in people with diabetes, not a controlled trial in people without it, so it does not meet or fail the test, but it weighs against the drug having a strong effect on ageing itself. No registry entry, company filing or release in the window concerned the planned large trial of metformin against ageing; the registry's entry for the finished Oklahoma trial is unchanged since 2026-11-05."
+sources = [
+  "https://doi.org/10.21203/rs.3.rs-11517952/v1",
+  "https://www.researchsquare.com/article/rs-11517952/v1",
+  "https://clinicaltrials.gov/study/NCT04264897",
+  "https://doi.org/10.1016/j.lanhl.2025.100695",
+]
+publications = [
+  "fotros-2026",
+]
+for_john = "Bears on the estimate, toward later: a preprint of 2026-12-10 by Fotros, Sakhdari and Shin, not yet checked by other scientists, finds that in United States survey data the halving of the death rate seen in people with diabetes taking metformin shrinks to a hazard ratio of 0.89, with a range that includes no effect, once they are fairly compared with people taking an older diabetes pill, and that the younger measured biological age largely goes away. Studies of records like this are much of the case for metformin as a drug against ageing, so a careful reader would weigh it when revising the years, though it is not a trial in people without diabetes. Also still open from the weekly readings of 2026-11-29 and 2026-12-06: the entry does not mention the trial in England (Witham and colleagues, The Lancet Healthy Longevity, 2025-03-24), already in the publications log, in which four months of metformin did not improve walking speed in 72 frail people aged 65 and over. I read the preprint's abstract and dates in the Europe PMC paper database and Crossref; the English trial's page was opened at the reading of 2026-12-06 and not again."
+
+[[item]]
+leaf = "mitochondria-are-transplanted-into-a-person"
+verdict = "quiet"
+queries = [
+  "registry: mitochondrial transplantation AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: mitochondrial transplantation AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (mitochondria OR mitochondrial) AND (transfer OR transplant OR augmentation OR infusion) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (mitochondria OR mitochondrial) AND (transfer OR transplant OR augmentation OR infusion) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04998357 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT02851758 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04976140 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07983716 (opened, first posted in the window)",
+  "papers: (\"mitochondrial transplantation\" OR \"mitochondria transplantation\" OR \"mitochondrial transfer\" OR \"transplanted mitochondria\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"mitochondrial augmentation\" OR MNV-201 OR Minovia) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"mitochondrial transplantation\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"mitochondria transplantation\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"mitochondrial transfer\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Minovia\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"mitochondrial augmentation\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: mitochondrial transplantation first patient OR results OR clinical trial December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "newswire: Paean Biotechnology PN-101 OR Cellvie OR Luca Science mitochondria December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "mitochondrial transplantation patients peer-reviewed report 2026 heart stroke",
+  "mitochondria transplant therapy news December 2026",
+]
+found = "No report of mitochondria given to a person turned up in the window. The papers first published between 2026-12-06 and 2026-12-13 on moving mitochondria between cells were reviews and laboratory or animal studies, among them one in Blood on 2026-12-09 on giving extra mitochondria to engineered immune cells against cancer; the registry's stroke trial at the University of Washington was last updated on 2026-12-02, still recruiting, and the Boston and Korean entries are unchanged. Releases found by search, from Minovia Therapeutics and the Feinstein Institutes, were dated before the window."
+
+[[item]]
+leaf = "rapamycin-improves-an-age-related-measure-in-older-people"
+verdict = "quiet"
+queries = [
+  "registry: (rapamycin OR sirolimus OR everolimus OR RTB101 OR rapalog) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (rapamycin OR sirolimus OR everolimus OR RTB101 OR rapalog) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (rapamycin OR sirolimus OR everolimus OR mTOR) AND (aging OR ageing OR older OR frailty OR immunosenescence OR periodontitis) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (rapamycin OR sirolimus OR everolimus OR mTOR) AND (aging OR ageing OR older OR frailty OR immunosenescence OR periodontitis) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: rapamycin AND (aging OR frailty) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: rapamycin AND (aging OR frailty) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: rapamycin AND (frailty OR aging), sorted by last update, no date limit (to see whether the University of Arizona trial has been registered)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07451496 (opened, a healthy-ageing study updated in the window)",
+  "papers: (rapamycin OR sirolimus OR everolimus OR rapalog OR \"mTOR inhibitor\") AND (aging OR ageing OR older OR elderly OR frailty OR longevity OR healthspan OR immunosenescence) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"rapamycin\" aging forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"mTOR\" aging forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Tornado Therapeutics\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Ageless Partners\" OR \"AgelessRx\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: rapamycin aging older adults trial results OR first participant OR approval December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "newswire: AgelessRx OR Tornado Therapeutics OR resTORbio rapamycin 2026 news (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "rapamycin randomized placebo-controlled trial older adults peer-reviewed December 2026 immune OR muscle OR frailty",
+  "University of Arizona rapamycin phase 3 trial frailty enrollment begins",
+]
+found = "No controlled trial of rapamycin or a related drug given against ageing reported in the window. The papers first published between 2026-12-06 and 2026-12-13 that matched were reviews and animal studies, the registry entries updated in the window were for cancer, transplants and rare diseases, and the University of Arizona's planned trial in people of 65 and over still has no registry entry that a search could find; the newest rapamycin release, dated 2026-12-10, was about a rapamycin gel for a rare skin condition, not ageing."
+
+[[item]]
+leaf = "a-human-organ-is-grown-inside-an-animal"
+verdict = "noted"
+queries = [
+  "registry: (chimera OR chimeric OR blastocyst complementation OR interspecies) AND (organ OR kidney OR pancreas OR liver) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (chimera OR chimeric OR blastocyst complementation OR interspecies) AND (organ OR kidney OR pancreas OR liver) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (\"blastocyst complementation\" OR \"interspecies chimera\" OR \"human-pig chimera\" OR \"humanized organ\" OR \"interspecies chimeras\" OR \"human-animal chimera\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((chimera OR chimeric) AND (pig OR porcine OR monkey) AND (\"human cells\" OR \"human pluripotent\") AND (kidney OR pancreas OR liver OR heart OR lung OR organ)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"blastocyst complementation\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"chimeric\" \"pig\" \"human organ\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Renewal Bio\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: human organ grown in pig chimera results December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "human-pig chimera humanized kidney embryo peer-reviewed study 2026",
+  "scientists grow human organs inside animals news December 2026",
+]
+found = "A preprint posted on bioRxiv on 2026-12-10, not yet checked by other scientists, from a group at the University of Navarra in Pamplona with Hiromitsu Nakauchi among the authors, reports that a change made to the host embryo raised the share of added human stem cells in early mouse embryos and made rat hearts grown in mice form more often. It works on the problem the entry's reasoning names, the host embryo pushing out the foreign cells, but in mice and at an early embryo stage, so it does not meet the test of an animal born with a working, mostly human organ. No registry entry, company filing or release in the window bore on the entry."
+sources = [
+  "https://doi.org/10.64898/2026.12.07.771819",
+  "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.07.771819",
+]
+publications = [
+  "barlabe-2026",
+]
+
+[[item]]
+leaf = "a-persons-own-cells-are-grown-to-rebuild-a-worn-joint-surface"
+verdict = "flagged"
+queries = [
+  "registry: (autologous chondrocyte OR chondrocyte implantation OR MACI OR cartilage repair OR JACC OR cartilage defect) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (autologous chondrocyte OR chondrocyte implantation OR MACI OR cartilage repair OR JACC OR cartilage defect) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (cultured chondrocytes OR engineered cartilage OR chondrocyte) AND osteoarthritis AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (cultured chondrocytes OR engineered cartilage OR chondrocyte) AND osteoarthritis AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT06163573 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT06576583 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT06915233 (opened, Vericel's ankle study, updated in the window)",
+  "papers: (\"autologous chondrocyte\" OR \"chondrocyte implantation\" OR \"matrix-induced autologous\" OR MACI OR \"cultured chondrocytes\" OR \"tissue-engineered cartilage\" OR \"engineered cartilage\" OR JACC) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"autologous chondrocyte\" OR \"chondrocyte implantation\" OR \"matrix-induced autologous\" OR \"cultured chondrocytes\" OR \"tissue-engineered cartilage\" OR \"engineered cartilage\" OR \"chondrocyte transplantation\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13] (refused by Europe PMC, run instead on PubMed by entry date 2026/12/06 to 2026/12/13)",
+  "filings: \"MACI\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Vericel\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"autologous chondrocyte\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: autologous chondrocyte cartilage osteoarthritis approval OR results OR first patient December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "newswire: Vericel MACI OR Japan Tissue Engineering JACC December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "regulator approval cultured cartilage cells knee osteoarthritis 2026 peer-reviewed controlled trial",
+  "grown cartilage cell therapy knee news this month",
+]
+found = "Nothing dated in the window bears on the test. The one paper on a person's own grown cartilage cells first published in the window, a German and Austrian registry study in Knee Surgery, Sports Traumatology, Arthroscopy on 2026-12-07, compared people given grown cartilage cells along with knee ligament repair against people who had the ligament repair alone, not against a standard cartilage treatment, and it was not a trial in worn joints. Vericel's registry entry for its grown-cartilage product in the ankle was updated on 2026-12-11 and is still recruiting; the news searches returned reports of November 2026 on a stem-cell product from donor cord blood, which is not a person's own cells."
+sources = [
+  "https://www.isrctn.com/ISRCTN98997175",
+  "https://doi.org/10.1016/j.joca.2026.03.112",
+]
+for_john = "Correction, still open from the weekly reading of 2026-12-06: the entry lacks two older British trials of a person's own grown cartilage cells, the ASCOT trial at Oswestry, which randomizes people aged 18 to 80 with knee osteoarthritis between kinds of grown cells, and the ten-year report of the ACTIVE trial (Snow and colleagues, Osteoarthritis and Cartilage, 2026-03-13, already in the publications log), which found grown cartilage cells gave better knee scores than other operations in 390 people. Neither is dated in this window or changes the stage. Both pages were opened at the reading of 2026-12-06 and not again; nothing in this week's window adds to it."
+
+[[item]]
+leaf = "an-old-animals-blood-stem-cells-are-rejuvenated"
+verdict = "noted"
+queries = [
+  "registry: (hematopoietic stem cell OR haematopoietic OR myeloid-biased) AND (aging OR rejuvenation OR clonal hematopoiesis OR immunosenescence) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (hematopoietic stem cell OR haematopoietic OR myeloid-biased) AND (aging OR rejuvenation OR clonal hematopoiesis OR immunosenescence) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (clonal hematopoiesis OR CHIP) AND (antibody OR depletion OR treatment) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (clonal hematopoiesis OR CHIP) AND (antibody OR depletion OR treatment) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: ((\"hematopoietic stem cell\" OR \"haematopoietic stem cell\" OR HSC OR \"myeloid-biased\" OR \"my-HSC\") AND (aging OR aged OR ageing OR old) AND (rejuvenat* OR deplet* OR restor* OR revers*)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"myeloid-biased\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"hematopoietic stem cell\" aging rejuvenation forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"clonal hematopoiesis\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: hematopoietic stem cell rejuvenation aging immune first patient OR results OR trial December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "old mice blood stem cells rejuvenated immune system study peer-reviewed December 2026",
+  "myeloid-biased stem cells depletion antibody ageing immune system news 2026",
+]
+found = "A peer-reviewed paper in Nature Aging on 2026-12-11, from Zhu Chen, Saijuan Chen and colleagues at Ruijin Hospital in Shanghai, mapped where blood-making stem cells wear out in the marrow of old mice and reports that giving back a fat the worn region lacks restored the old stem cells and reversed the age-related tilt of the blood toward one family of cells. It is a second animal result of the kind this entry already counts, not a first person treated; the abstract and the page do not report a test of the immune response, such as a vaccination. No registry entry, company filing or release in the window concerned treating a person's ageing blood stem cells."
+sources = [
+  "https://doi.org/10.1038/s43587-026-01281-1",
+  "https://pubmed.ncbi.nlm.nih.gov/43173291/",
+]
+publications = [
+  "su-2026",
+]
+
+[[item]]
+leaf = "cells-grown-from-stem-cells-restore-a-lost-organ-function"
+verdict = "noted"
+queries = [
+  "registry: (zimislecel OR VX-880 OR VX-264 OR stem cell-derived islet OR islet cells) AND diabetes AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (zimislecel OR VX-880 OR VX-264 OR stem cell-derived islet OR islet cells) AND diabetes AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (bemdaneprocel OR dopaminergic OR iPS OR induced pluripotent OR embryonic stem cell) AND (Parkinson OR macular OR retinal OR diabetes OR cell therapy) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (bemdaneprocel OR dopaminergic OR iPS OR induced pluripotent OR embryonic stem cell) AND (Parkinson OR macular OR retinal OR diabetes OR cell therapy) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (stem cell-derived OR pluripotent stem cell-derived OR iPSC-derived OR ESC-derived) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (stem cell-derived OR pluripotent stem cell-derived OR iPSC-derived OR ESC-derived) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04786262 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07981090 (opened, first posted in the window)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT07617012 (opened, updated in the window)",
+  "papers: ((\"stem cell-derived\" OR \"pluripotent stem cell-derived\" OR \"iPSC-derived\" OR \"ESC-derived\" OR zimislecel OR bemdaneprocel) AND (patients OR transplantation OR trial) AND (islet OR insulin OR dopamine OR dopaminergic OR Parkinson OR retinal OR \"type 1 diabetes\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"zimislecel\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"bemdaneprocel\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"stem cell-derived islet\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"dopaminergic\" \"cell therapy\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Sumitomo Pharma\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Vertex Pharmaceuticals\" \"type 1 diabetes\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"BlueRock\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: stem cell-derived cell therapy Parkinson's OR type 1 diabetes results OR approval OR first patient dosed December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "newswire: Vertex zimislecel OR BlueRock bemdaneprocel OR Sumitomo Pharma AMCHEPRY December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "zimislecel filing approval FDA timeline update Vertex",
+  "stem cell transplant restores insulin or dopamine patients peer-reviewed report December 2026",
+]
+found = "Two makers of dopamine-making cells for Parkinson's disease reported progress, neither in a peer-reviewed report. XellSmart of Shanghai said on 2026-12-07 that the United States regulator had given its cells from donor stem cells a designation that speeds review, citing an open first trial in nine people, and a further trial of 40 people with no comparison group was first posted on the trial registry on 2026-12-08; Aspen Neuroscience said on 2026-12-10, in a release filed with the United States securities regulator, that 15 people have had cells grown from their own stem cells and that it expects to treat the first patient in a late-stage trial in the second half of 2027. Nothing in the window reported a filing for approval of the diabetes cell therapy or a new approval anywhere, so the clinic rung is not reached."
+sources = [
+  "https://www.prnewswire.com/news-releases/xellsmarts-xs411-receives-fda-rmat-designation-marking-a-new-milestone-in-the-global-clinical-development-of-ipsc-derived-cell-therapy-for-parkinsons-disease-302958860.html",
+  "https://clinicaltrials.gov/study/NCT07981090",
+  "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
+]
+publications = [
+  "xellsmart-2026",
+  "aspen-neuroscience-2026",
+]
+
+[[item]]
+leaf = "heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart"
+verdict = "quiet"
+queries = [
+  "registry: (cardiomyocyte OR cardiomyocytes OR heart muscle OR engineered heart OR cardiac spheroid OR heart patch) AND (iPS OR induced pluripotent OR stem cell OR embryonic) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (cardiomyocyte OR cardiomyocytes OR heart muscle OR engineered heart OR cardiac spheroid OR heart patch) AND (iPS OR induced pluripotent OR stem cell OR embryonic) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04396899 (opened, the German patch trial)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT04696328 (opened)",
+  "registry: https://clinicaltrials.gov/api/v2/studies/NCT05223894 (opened)",
+  "papers: ((\"engineered heart muscle\" OR \"engineered heart tissue\" OR \"cardiomyocyte sheet\" OR \"iPSC-derived cardiomyocytes\" OR \"pluripotent stem cell-derived cardiomyocytes\" OR \"cardiac spheroids\" OR RiHEART OR HS-001) AND (patient* OR transplant* OR graft* OR heart failure OR trial)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Heartseed\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Cuorips\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"cardiomyocyte\" \"heart failure\" \"iPSC\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"engineered heart muscle\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Repairon\" forms 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: iPS cell heart muscle cardiomyocyte heart failure approval OR results OR first patient December 2026 (globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Cuorips RiHEART OR Heartseed HS-001 OR Repairon heart patch news December 2026",
+  "engineered heart muscle stem cell graft heart failure peer-reviewed trial report 2026",
+  "heart cells grown from stem cells transplanted patients news this week",
+]
+found = "Nothing dated in the window bears on the entry. The papers first published between 2026-12-06 and 2026-12-13 on heart muscle grown from stem cells were laboratory studies, such as one in Advanced Science on 2026-12-06 on keeping grown heart tissue in step with the host's beat, and the German patch trial's registry entry is unchanged since 2026-02-20. The searches returned the Japanese approval of 2026-03-06, the first insured operation of 2026-09-29 and the New England Journal of Medicine report of 2026 on the German patches, all of which the entry already holds, and no news from Heartseed or Cuorips dated in the window."
+
+[[item]]
+leaf = "lab-grown-organ-works-in-a-person-for-a-year"
+verdict = "quiet"
+queries = [
+  "registry: (tissue-engineered OR bioengineered OR bioprinted OR \"engineered organ\") AND (bladder OR kidney OR liver OR trachea OR esophagus OR intestine OR pancreas OR heart OR lung) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (tissue engineering OR bioprinting OR \"organ regeneration\" OR organoid transplantation) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: ((\"tissue-engineered\" OR bioengineered OR bioprinted OR \"3D-printed\" OR \"lab-grown\" OR \"engineered organ\") AND (bladder OR trachea OR oesophagus OR esophagus OR intestine OR urethra OR liver OR kidney OR windpipe) AND (patient OR patients OR human OR implantation OR transplant OR clinical)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"engineered bladder\" OR \"engineered trachea\" OR \"tissue-engineered trachea\" OR \"engineered oesophagus\" OR \"engineered esophagus\" OR \"bioartificial\" OR \"lab-grown organ\" OR \"organoid transplantation\" OR \"bioengineered liver\" OR \"bioengineered kidney\") AND (patient OR patients OR \"first-in-human\" OR \"first in human\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"tissue-engineered\" OR bioprinted OR \"engineered organ\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: bioprinting (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Humacyte (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"organ manufacturing\" OR \"bioengineered organ\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: engineered organ transplant patient results December 2026 globenewswire businesswire prnewswire",
+  "peer-reviewed report lab-grown bioengineered organ implanted in patient one year follow-up 2026",
+  "lab-grown organ news December 2026",
+]
+found = "No report dated 2026-12-06 to 2026-12-13 of an organ built from living cells working in a person turned up. The dated paper searches returned reviews and laboratory work only, the nearest being two reviews of engineered gut and immune organoids published on 2026-12-10 and 2026-12-12; the registry's only engineered-tissue entries in the window were two trials of engineered blood vessels for heart bypass surgery, one first posted in the window, and blood vessels are counted as tissues and left out here. The filings searches returned nothing, and the web searches returned only older work."
+sibling_stage = "first-human"
+sibling_agrees = true
+
+[[item]]
+leaf = "organ-from-a-gene-edited-pig-keeps-a-person-alive"
+verdict = "flagged"
+queries = [
+  "registry: NCT06878560, NCT07224763 and NCT07696962 opened one by one",
+  "registry: xenotransplantation AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (pig kidney OR porcine kidney OR xenokidney OR UKidney OR EGEN-2784 OR thymokidney OR pig heart OR porcine heart OR UHeart OR pig liver OR porcine liver OR pig lung) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: ((xenotransplant* OR xenograft* OR \"pig kidney\" OR \"porcine kidney\" OR \"pig heart\" OR \"porcine heart\" OR \"pig liver\" OR \"pig lung\" OR xenokidney) AND (human OR patient OR recipient OR decedent OR clinical OR gene-edited OR \"genetically modified\" OR \"genetically engineered\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13] (returned mostly cancer studies in mice, because of the word xenograft; run again below)",
+  "papers: (xenotransplantation OR xenotransplant OR \"pig kidney\" OR \"porcine kidney\" OR \"pig heart\" OR \"porcine heart\" OR \"pig liver\" OR \"porcine liver\" OR \"pig lung\" OR xenokidney OR \"pig-to-human\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: xenotransplantation (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: xenotransplant (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"pig kidney\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"gene-edited pig\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: UKidney (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: eGenesis (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"United Therapeutics\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire businesswire prnewswire xenotransplantation pig organ trial first patient transplanted approval December 2026",
+  "pig kidney OR pig heart OR pig liver xenotransplant transplant centre announces patient December 2026",
+  "eGenesis United Therapeutics xenotransplant news December 2026",
+]
+found = "No transplant center's release, case report or regulator's decision on a pig organ dated 2026-12-06 to 2026-12-13 turned up. The three registered pig kidney trials were all still recruiting, with no update in the window, and the newest releases on the two companies' own news pages are of 2026-11-20 and 2026-11-23, both before the window. The dated paper searches returned reviews of pig heart transplants and a Chinese laboratory paper on the pigs bred for the purpose, published on 2026-12-12, which reports no patient."
+sources = [
+  "https://ir.unither.com/press-releases/2026/11-20-2026-120027408",
+  "https://clinicaltrials.gov/study/NCT07224763",
+]
+for_john = "Correction, still open from the weekly reading of 2026-12-06: the entry lacks the first transplant in United Therapeutics' second pig kidney trial, of a kidney carrying the pig's thymus tissue, at NYU Langone Health, announced on 2026-11-20 (already in the publications log); the description and the reasoning on the years still speak only of the trials being cleared and the first beginning in October 2025. It does not change the stage. The company's release and the registry entry were opened at the reading of 2026-12-06; this week's reader found the three pig kidney trials unchanged and no new release."
+sibling_stage = "first-human"
+sibling_agrees = true
+
+[[item]]
+leaf = "an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"
+verdict = "noted"
+queries = [
+  "registry: NCT05636176, NCT06118281 and NCT05021835 opened one by one",
+  "registry: colchicine AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: ziltivekimab AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (canakinumab OR clazakizumab OR pacibekitug OR \"interleukin-6\" OR \"IL-6 inhibitor\") AND (cardiovascular OR atherosclerosis OR \"myocardial infarction\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: NCT07938411 opened (a trial updated in the window)",
+  "papers: ((colchicine OR ziltivekimab OR canakinumab OR clazakizumab OR pacibekitug OR \"interleukin-6 inhibition\" OR \"anti-inflammatory therapy\" OR \"residual inflammatory risk\") AND (cardiovascular OR coronary OR \"myocardial infarction\" OR stroke OR atherosclerosis)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: ziltivekimab (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: colchicine cardiovascular (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: pacibekitug (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: clazakizumab (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"NLRP3\" cardiovascular (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"residual inflammatory risk\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire businesswire prnewswire anti-inflammatory cardiovascular outcomes trial results OR discontinued OR approval December 2026",
+  "newswire: Novo Nordisk ziltivekimab OR Novartis pacibekitug OR Kiniksa NLRP3 OR colchicine heart news December 2026",
+  "low-dose colchicine prescribing uptake coronary disease published study 2026",
+]
+found = "On 2026-12-09 the trial registry posted the trial of ziltivekimab in 4,874 people with heart failure as terminated, with its last patient seen on 2026-09-03, which agrees with the maker's report that it was closed early; on 2026-12-10 a report in Nature Medicine said canakinumab, the antibody that cut heart attacks in the large heart trial, failed its planned interim test of shrinking lung nodules that might turn into cancer (none of the first 15 people reached a 30 percent shrinkage), and AC Immune licensed its pills that block an inflammatory switch to Kiniksa, which plans a mid-stage trial in a heart condition. A mid-stage trial of another such pill, ruvonoflast, in 176 adults with obesity was reported on 2026-12-08 to lower inflammation markers without measuring heart attacks or strokes. None of these is a trial result on heart attacks, an approval or a figure for how widely colchicine is prescribed, so the test for wide use is not met."
+sources = [
+  "https://clinicaltrials.gov/study/NCT05636176",
+  "https://www.healio.com/news/cardiology/20261208/ruvonoflast-shows-potential-as-antiinflammatory-cv-agent",
+  "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_ex9901.htm",
+  "https://clinicaltrials.gov/study/NCT07938411",
+  "https://doi.org/10.1038/s41591-026-04780-1",
+]
+publications = [
+  "hu-2026",
+  "ac-immune-2026",
+]
+
+[[item]]
+leaf = "blocking-one-messenger-protein-makes-old-animals-live-longer"
+verdict = "quiet"
+queries = [
+  "registry: interleukin-11 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (IL-11 OR anti-IL-11 OR LASN01 OR \"BI 765423\" OR 9MW3811) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (klotho OR GDF11 OR oxytocin OR \"TGF-beta\") AND (aging OR frailty OR sarcopenia) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: ((\"interleukin-11\" OR \"interleukin 11\" OR IL-11 OR IL11) AND (aging OR ageing OR lifespan OR \"life span\" OR longevity OR frailty OR old OR aged)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13] (252 hits, nearly all off the subject because the short name matched loosely; run again below)",
+  "papers: (\"interleukin-11\" OR \"interleukin 11\" OR \"anti-IL-11\" OR \"IL-11 signalling\" OR \"IL-11 signaling\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((lifespan OR \"life span\" OR longevity) AND (antibody OR \"neutralizing\" OR blockade OR inhibition) AND (mice OR mouse OR rats) AND (cytokine OR chemokine OR \"secreted factor\" OR \"circulating factor\" OR GDF11 OR klotho OR oxytocin OR \"TGF-beta\" OR activin OR CCL11)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((lifespan OR \"life span\" OR longevity OR \"healthspan\") AND (mice OR mouse) AND (antibody OR neutralizing OR blockade) AND (aged OR old OR \"late-life\" OR \"late life\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"interleukin-11\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: IL-11 (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"anti-IL-11\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: LASN01 (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Lassen Therapeutics\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire businesswire prnewswire anti-IL-11 OR interleukin-11 antibody trial results OR first patient dosed December 2026",
+  "peer-reviewed study antibody blocking single protein extends lifespan old mice December 2026",
+  "interleukin-11 ageing longevity news December 2026",
+]
+found = "No second lifespan study of blocking interleukin-11 or another single messenger protein in old animals, and no trial in people on an age-related measure, dated 2026-12-06 to 2026-12-13, turned up. The registry had no trial of a drug against interleukin-11 posted or updated in the window, the only paper naming the protein was a review of scarring cells in bowel disease published on 2026-12-10, and the filings searches returned nothing. The web searches returned only the 2024 mouse lifespan study the record already holds and older reports of the drugs' early trials in scarring diseases."
+
+[[item]]
+leaf = "replacing-a-persons-plasma-slows-an-age-related-disease"
+verdict = "flagged"
+queries = [
+  "registry: (\"plasma exchange\" OR plasmapheresis OR \"plasma dilution\" OR \"therapeutic plasma exchange\") AND (Alzheimer OR aging OR ageing OR dementia OR frailty OR \"biological age\" OR Parkinson OR \"cognitive impairment\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (albumin AND Alzheimer) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (AMBAR OR \"plasma exchange\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: ((\"plasma exchange\" OR plasmapheresis OR \"plasma dilution\" OR \"therapeutic plasma exchange\" OR \"albumin replacement\" OR AMBAR) AND (Alzheimer OR aging OR ageing OR dementia OR frailty OR \"biological age\" OR \"epigenetic\" OR rejuvenation OR \"cognitive\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"plasma exchange\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: plasmapheresis (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Grifols (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: AMBAR (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Circulate Health\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Grifols' list of 6-K filings on the filings site, read for any filed 2026-12-06 to 2026-12-13",
+  "newswire: globenewswire businesswire prnewswire therapeutic plasma exchange longevity OR Alzheimer results OR approval OR clinic December 2026",
+  "plasma exchange Alzheimer OR ageing peer-reviewed trial results published December 2026",
+  "Grifols AMBAR OR Ace Alzheimer Center OR Circulate Health plasma news December 2026",
+]
+found = "No trial report, regulator decision or published practice of plasma exchange for an age-related condition dated 2026-12-06 to 2026-12-13 turned up. The registry's only plasma-exchange entries in the window were a trial against a rare blood-clotting disorder and two unrelated studies, the dated paper searches returned nothing on the subject, and Grifols filed nothing on the filings site in the window, its latest being of 2026-12-01. The newest item the web searches returned was a release of 2026-11-20 on a planned pilot trial in veterans with early memory loss, which the records already hold."
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12341816/",
+  "https://www.corresponsables.com/actualidad/grifols-ambar-alzheimer-recambio-plasmatico-albumina-estudio-real/",
+]
+for_john = "Correction, still open from the weekly readings of 2026-11-29 and 2026-12-06: the entry describes the 2025 placebo-controlled trial in 42 healthy adults over 50 as reporting younger readings than placebo on 15 age clocks, but the paper's own full text says that at the third time point no group differed significantly from sham; and a Spanish news report says the Barcelona center's routine program presented 18-month results on 71 patients in November 2026, where the entry still cites the 15-month figure. Both pages were opened at the reading of 2026-12-06 and not again; nothing in this week's window adds to it."
+
+[[item]]
+leaf = "young-blood-rejuvenates-an-old-animal"
+verdict = "quiet"
+queries = [
+  "registry: NCT03981419 opened",
+  "registry: (\"young plasma\" OR \"young donor plasma\" OR \"plasma fraction\" OR GRF6019 OR GRF6021 OR \"young blood\" OR \"plasma-derived\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (plasma) AND (aging OR ageing OR frailty OR elderly) AND (rejuvenation OR \"young donor\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: NCT07888595 opened (an age-clock study updated in the window)",
+  "papers: ((\"young plasma\" OR \"young blood\" OR \"heterochronic parabiosis\" OR parabiosis OR \"young serum\" OR \"plasma fraction\" OR \"young donor plasma\" OR \"heterochronic\") AND (aging OR ageing OR aged OR old OR rejuvenat* OR elderly)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"young plasma\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: Alkahest (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"plasma fraction\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: parabiosis (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire businesswire prnewswire young plasma fraction older adults trial results OR first patient dosed December 2026",
+  "young blood OR young plasma rejuvenates old mice peer-reviewed study December 2026",
+]
+found = "No controlled trial in older people of young plasma or a factor from it, and no new animal study of young blood in old animals, dated 2026-12-06 to 2026-12-13, turned up. The nearest paper was a review in the journal Transplantation, dated 2026-12-08 on PubMed, of what transplants between donors and recipients of different ages may show about rejuvenation; it reports no new experiment. The 2025 joint-replacement trial's registry entry is unchanged since 2024-03-13, the one ageing study updated in the window tests other drugs, and the filings searches returned nothing."
+
+[[item]]
+leaf = "young-gut-microbes-rejuvenate-an-old-animal"
+verdict = "quiet"
+queries = [
+  "registry: (\"fecal microbiota transplantation\" OR \"faecal microbiota transplantation\" OR \"microbiota transfer\" OR FMT OR \"microbiome therapeutic\") AND (elderly OR older OR aging OR ageing OR frailty OR sarcopenia OR \"cognitive decline\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (probiotic OR \"live biotherapeutic\" OR microbiome) AND (frailty OR sarcopenia OR \"healthy aging\" OR \"healthy ageing\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: ((\"fecal microbiota transplantation\" OR \"faecal microbiota transplantation\" OR \"fecal microbiota transfer\" OR \"microbiota transplant\" OR FMT OR \"young microbiota\" OR \"young donor microbiota\" OR \"gut microbiota\") AND (aged OR aging OR ageing OR old OR elderly OR older OR frailty OR lifespan OR rejuvenat* OR inflammaging)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13] (83 titles, all read)",
+  "filings: \"fecal microbiota\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"microbiome therapeutic\" aging (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"live biotherapeutic\" aging (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+]
+search_short = "The web search tool's allowance, shared by every reader of this reading, ran out before any web search could be run for this treatment, so it rests on the registry, paper and filings searches only."
+found = "No controlled trial of a gut microbe transfer in older people and no new study of young animals' microbes given to old ones, dated 2026-12-06 to 2026-12-13, turned up in the registry, paper and filings searches. The nearest paper was a study in the journal Gut Microbes, published on 2026-12-08, in which giving aged mice a single gut bacterium, Akkermansia muciniphila, raised the share of a kind of young immune cell in their blood; it is one bacterium, not a transfer of microbes from young animals, and the record already stands at the animal stage. No web search could be run for this treatment, because the search tool's allowance had run out."
+
+[[item]]
+leaf = "a-blood-count-of-mitochondrial-dna-predicts-death-and-disease"
+verdict = "quiet"
+queries = [
+  "papers: (\"mitochondrial DNA copy number\" OR \"mtDNA copy number\" OR \"mtDNA-CN\" OR \"mtDNAcn\" OR \"mitochondrial DNA content\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"mitochondrial DNA\" OR mtDNA) AND (mortality OR death OR \"cardiovascular disease\" OR \"coronary heart disease\" OR stroke OR \"heart failure\" OR \"all-cause\") AND (cohort OR \"UK Biobank\" OR prospective)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"Picard M\" AND (mitochondria OR mitochondrial)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: (\"mitochondrial DNA copy number\" OR \"mtDNA copy number\" OR \"mitochondrial DNA\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "filings: \"mitochondrial DNA copy number\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"mtDNA copy number\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "regulator: the United States device clearance database (openFDA, 510(k)), device_name:mitochondrial",
+]
+search_short = "The web search tool's allowance, shared by every reader of this reading, had run out before this measure was reached, so it rests on the paper, registry, filings and device-clearance searches only."
+found = "No report dated 2026-12-06 to 2026-12-13 of the count predicting death or heart disease in a large group turned up, and nothing on a regulator's clearance or a health system using it. The dated paper searches returned laboratory studies and reviews on other questions, the nearest being a review of energy use in the cells of children with obesity, published on 2026-12-09; the registry and the filings searches returned nothing, and the United States device clearance database lists only older antibody tests under the word mitochondrial. No web search could be run for this measure, because the search tool's allowance had run out."
+
+[[item]]
+leaf = "a-blood-test-predicts-a-persons-death-and-disease-better-than-their-age"
+verdict = "noted"
+queries = [
+  "registry: (\"epigenetic clock\" OR \"biological age\" OR \"DNA methylation age\" OR GrimAge OR DunedinPACE) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"epigenetic clock\" OR \"biological age\" OR \"DNA methylation age\" OR GrimAge OR DunedinPACE) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"aging clock\" OR \"epigenetic age\" OR \"methylation\" AND aging) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"aging clock\" OR \"epigenetic age\" OR \"methylation\" AND aging) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (\"epigenetic clock\" OR GrimAge OR DunedinPACE OR \"DNA methylation age\" OR \"epigenetic age\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"biological age\" OR \"aging clock\" OR \"ageing clock\" OR \"methylation clock\" OR PhenoAge) AND (mortality OR death OR incident OR prediction OR cohort)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"epigenetic clock\"",
+  "filings: \"biological age\"",
+  "filings: \"aging clock\"",
+  "filings: \"DNA methylation\" test",
+  "filings: TruDiagnostic",
+  "filings: \"epigenetic age\"",
+  "newswire: site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com OR site:sec.gov epigenetic age test launch validation results December 2026",
+  "epigenetic clock predicts mortality validation cohort study December 2026",
+  "health system routine care biological age blood test FDA clearance clock December 2026",
+]
+found = "A paper in GeroScience on 2026-12-08, from a Johns Hopkins team, reports that a biological age worked out from routine blood tests predicted death within 30 days of an operation better than calendar age, in a national surgical register and again in a separate hospital's records, among 3,219,951 adults in all; it bears on the test but does not meet it, because the people were followed for a month, not for years. Two preprints of 2026-12-10 and 2026-12-11, not yet checked by other scientists, link blood-based ages to later death in older patients after a hospital stay and in the UK Biobank. No regulator's clearance or health system's routine use of a clock read from blood turned up; the filings searches returned a company merger on 2026-12-07 in which a longevity company speaks of research into reversing biological age, and the open web returned only consumer tests launched before the window."
+sources = [
+  "https://doi.org/10.1007/s11357-026-02692-z",
+  "https://europepmc.org/article/MED/43153171",
+  "https://doi.org/10.21203/rs.3.rs-11861782/v1",
+  "https://doi.org/10.21203/rs.3.rs-11526852/v1",
+]
+publications = [
+  "jillala-2026",
+]
+
+[[item]]
+leaf = "a-regulator-accepts-a-marker-of-ageing-as-proof-a-treatment-worked"
+verdict = "quiet"
+queries = [
+  "registry: (\"biological age\" OR \"aging biomarker\" OR \"intrinsic capacity\" OR geroscience OR gerotherapeutic) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"biological age\" OR \"aging biomarker\" OR \"intrinsic capacity\" OR geroscience OR gerotherapeutic) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: ((\"surrogate endpoint\" OR \"surrogate end point\" OR \"biomarker qualification\" OR \"regulatory\") AND (\"aging biomarker\" OR \"ageing biomarker\" OR \"biomarkers of aging\" OR \"biomarkers of ageing\" OR \"aging clock\" OR \"biological age\" OR geroscience OR gerotherapeutic*)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: Federal Register, every notice of the Food and Drug Administration published 2026-12-06 to 2026-12-13 (13 documents, titles read)",
+  "registry: the United States regulator's pages on marker qualification submissions, the table of stand-in measures, and the regulatory science focus areas report (dates of last update read)",
+  "filings: \"surrogate endpoint\" aging",
+  "filings: \"biomarker qualification\"",
+  "filings: gerotherapeutic",
+  "filings: \"Reagan-Udall\"",
+  "filings: ARPA-H aging",
+  "filings: BioAge",
+  "filings: longevity FDA",
+  "filings: \"intrinsic capacity\"",
+  "newswire: site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com OR site:sec.gov FDA agreement aging endpoint biomarker trial healthspan December 2026",
+  "FDA biomarker qualification aging surrogate endpoint December 2026",
+  "regulator longevity drugs ageing indication news week of 7 December 2026",
+]
+found = "No regulator's record dated 2026-12-06 to 2026-12-13 accepts a marker of ageing. The United States regulator's page on marker submissions still shows 2024-05-01 as its last update, its table of stand-in measures still shows 2026-10-29 and its report of science priorities 2025-01-31, and none of its 13 notices and rules in the Federal Register in the window concerns ageing. The paper and filings searches returned nothing on the question, and the open web returned only reports from May to October 2026 that the entry already holds."
+
+[[item]]
+leaf = "a-regulator-recognises-ageing-as-a-condition-a-drug-can-treat"
+verdict = "quiet"
+queries = [
+  "registry: (AREA[Condition]Aging OR AREA[Condition]Ageing OR AREA[Condition]\"Healthy Aging\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (AREA[Condition]Aging OR AREA[Condition]Ageing OR AREA[Condition]\"Healthy Aging\") AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"Targeting Aging with Metformin\" OR (metformin AND (aging OR ageing))) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"Targeting Aging with Metformin\" OR (metformin AND (aging OR ageing))) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (AREA[InterventionName]metformin OR AREA[InterventionName]semaglutide OR AREA[InterventionName]rapamycin OR AREA[InterventionName]dapagliflozin) AND (aging OR ageing OR healthspan OR \"older adults\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (AREA[InterventionName]metformin OR AREA[InterventionName]semaglutide OR AREA[InterventionName]rapamycin OR AREA[InterventionName]dapagliflozin) AND (aging OR ageing OR healthspan OR \"older adults\") AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: title search \"Targeting Aging with Metformin\" (no window)",
+  "registry: NCT07923630 and NCT07983781 (the trial of two approved drugs in older adults with ageing as its condition, and a trial first posted in the window with cognitive ageing as its condition, opened)",
+  "registry: Federal Register, every notice of the Food and Drug Administration published 2026-12-06 to 2026-12-13 (13 documents, titles read)",
+  "papers: (\"aging as a disease\" OR \"ageing as a disease\" OR \"aging indication\" OR \"ageing indication\" OR \"Targeting Aging with Metformin\" OR \"TAME trial\" OR \"gerotherapeutics\" OR \"geroprotector\" AND (regulat* OR FDA OR approval OR trial)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((metformin OR semaglutide OR rapamycin OR \"SGLT2\") AND (aging OR ageing OR healthspan OR longevity) AND (trial OR randomized OR randomised)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Targeting Aging with Metformin\"",
+  "filings: TAME metformin",
+  "filings: healthspan",
+  "filings: \"aging\" indication FDA",
+  "filings: gerotherapeutics",
+  "newswire: site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com aging indication trial first patient dosed results healthspan drug December 2026",
+  "TAME metformin aging trial launch funding enrolment news December 2026",
+  "FDA approval label \"aging\" indication drug regulator written agreement trial December 2026",
+]
+found = "No approval for ageing and no written agreement by a regulator turned up for 2026-12-06 to 2026-12-13, and the trial registry still has no entry for the metformin trial, whose sponsor's page refused to load. The government-funded trial of two approved drugs in 1,200 older adults, with ageing as its condition, has not been updated since 2026-11-06 and is still not recruiting, with its start planned for January 2027; of the seven studies first registered in the window with ageing as a condition, the only drug trial is a 20-person study of a weight-loss drug and exercise for thinking skills in older adults, with cognitive ageing as its condition and no regulator's agreement recorded. A preprint of 2026-12-10, not yet checked by other scientists, found no clear sign that metformin slows ageing in United States survey data once diabetes care is allowed for."
+
+[[item]]
+leaf = "a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"
+verdict = "quiet"
+queries = [
+  "registry: (\"epigenetic clock\" OR \"biological age\" OR \"DNA methylation age\" OR GrimAge OR DunedinPACE) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"epigenetic clock\" OR \"biological age\" OR \"DNA methylation age\" OR GrimAge OR DunedinPACE) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"aging clock\" OR \"epigenetic age\" OR \"methylation\" AND aging) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"aging clock\" OR \"epigenetic age\" OR \"methylation\" AND aging) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NCT06666660, NCT07888595, NCT07736040 and NCT07451496 (the four clock studies updated in the window, opened)",
+  "papers: ((\"epigenetic clock\" OR \"epigenetic age\" OR GrimAge OR DunedinPACE OR PhenoAge OR \"biological age\" OR \"aging clock\" OR \"proteomic clock\" OR \"methylation age\") AND (randomized OR randomised OR placebo OR \"controlled trial\" OR intervention)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"epigenetic clock\" OR GrimAge OR DunedinPACE OR \"DNA methylation age\" OR \"epigenetic age\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((semaglutide OR tirzepatide OR rentosertib OR multivitamin OR COSMOS OR \"omega-3\" OR \"vitamin D\" OR rapamycin OR metformin) AND (\"biological age\" OR \"epigenetic\" OR \"aging clock\" OR \"pace of aging\" OR \"proteomic age\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"pace of aging\" OR \"pace of ageing\" OR \"biological aging\" OR \"biological ageing\") AND (trial OR randomized OR randomised OR placebo)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: epigenetic",
+  "filings: rentosertib",
+  "filings: \"biological aging\"",
+  "filings: \"proteomic\" aging",
+  "filings: Insilico",
+  "filings: \"pace of aging\"",
+  "newswire: site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com placebo-controlled trial biological age clock results December 2026",
+  "peer-reviewed randomized controlled trial slowed epigenetic aging clock prespecified December 2026",
+  "drug or supplement reverses biological age in placebo trial news this week December 2026",
+]
+found = "No report of a controlled trial that moved an ageing clock appeared from 2026-12-06 to 2026-12-13, peer-reviewed or not; the paper searches returned studies linking clocks to diet, pollution and life events, and a preprint of 2026-12-10 that found no clear sign of slower ageing with metformin in United States survey data. In the trial registry, a randomized trial of a daily multivitamin in 400 healthy middle-aged adults in Singapore, with a DNA-based age reading as its main measure, was updated on 2026-12-07; it is no longer recruiting and expects its main results in April 2027. The open web returned only the multivitamin trial report of March 2026 that this entry already rests on."
+
+[[item]]
+leaf = "an-age-for-each-organ-is-read-from-blood-proteins"
+verdict = "noted"
+queries = [
+  "registry: (\"organ age\" OR \"organ aging\" OR \"proteomic age\" OR \"proteomic clock\" OR \"organ clock\" OR (proteomics AND aging)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"organ age\" OR \"organ aging\" OR \"proteomic age\" OR \"proteomic clock\" OR \"organ clock\" OR (proteomics AND aging)) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NCT07984028 (a study of a heart-specific ageing clock in 11,000 people with coronary artery disease, first posted in the window, opened)",
+  "papers: (\"organ age\" OR \"organ ages\" OR \"organ aging\" OR \"organ ageing\" OR \"organ clock\" OR \"organ clocks\" OR \"organ-specific aging\" OR \"organ-specific ageing\" OR \"proteomic age\" OR \"proteomic aging\" OR \"proteomic ageing\" OR \"proteomic clock\" OR \"ProtAge\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((proteomic OR proteomics OR Olink OR SomaScan OR \"plasma proteins\") AND (aging OR ageing) AND (organ OR clock) AND (mortality OR incident OR disease OR cohort)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: SomaScan",
+  "filings: Olink",
+  "filings: \"Teal Omics\"",
+  "filings: proteomics aging",
+  "filings: \"organ age\"",
+  "filings: Standard BioTools",
+  "filings: Quantum-Si",
+  "filings: Seer proteomics",
+  "newswire: site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com organ age proteomic blood test launch validation December 2026",
+  "organ ageing blood proteins study predicts disease peer-reviewed December 2026",
+  "clinic or health system offers organ age blood panel Teal Omics Vero Illumina protein prep 2026",
+]
+found = "A paper in eBioMedicine on 2026-12-09, from a Belgian group, read eleven organ ages from over 6,000 blood proteins in 951 middle-aged adults and linked lower oxygen levels during sleep to older pancreas, kidney and brain ages; it measures people at one point in time, so it uses the organ ages rather than testing whether they predict disease. A preprint of 2026-12-10, not yet checked by other scientists, reads ten organ ages from routine chest scans rather than blood and reports that they added to calendar age in predicting heart failure and death in one large United States hospital system. No regulator's clearance or health system's routine use of an organ-age blood panel turned up, and the newswire and open-web searches returned only product launches and reports from 2023 to August 2026."
+sources = [
+  "https://doi.org/10.1016/j.ebiom.2026.106600",
+  "https://europepmc.org/article/MED/43159806",
+  "https://doi.org/10.64898/2026.12.10.26369992",
+]
+publications = [
+  "neirynck-2026",
+]
+
+[[item]]
+claim = "altos-labs-2022-launch"
+verdict = "quiet"
+queries = [
+  "registry: Altos Labs AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: Altos Labs AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (partial reprogramming OR cellular rejuvenation OR epigenetic reprogramming) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (partial reprogramming OR cellular rejuvenation OR epigenetic reprogramming) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (\"Altos Labs\" OR AFF:\"Altos Labs\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"partial reprogramming\" OR \"cellular rejuvenation\" OR \"epigenetic reprogramming\") AND (aging OR ageing)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"Izpisua Belmonte JC\" OR AUTH:\"Yamanaka S\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Altos Labs\"",
+  "filings: \"cellular rejuvenation\"",
+  "filings: \"partial reprogramming\"",
+  "newswire: cellular rejuvenation reprogramming therapy first patient dosed OR results OR clearance December 2026 globenewswire.com businesswire.com prnewswire.com sec.gov",
+  "newswire: Altos Labs news December 2026",
+  "\"Altos Labs\" rejuvenation clinical trial OR paper OR hire this week",
+]
+found = "No release, filing or registered trial from Altos Labs dated 2026-12-06 to 2026-12-13 turned up, and the company's own list of featured items, opened, carries no dates and is still led by its appointment of a chief medical officer. In the window its scientists published a mouse study in Science on 2026-12-10 about a rare inherited form of epilepsy, which treats a disease and not ageing. The claim names no date and no treatment, so nothing here bears on it."
+
+[[item]]
+claim = "austad-olshansky-2000-bet-on-150"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Austad SN\" OR AUTH:\"Olshansky SJ\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((supercentenarian OR \"maximum lifespan\" OR \"human lifespan limit\" OR \"oldest person\" OR \"limit to human lifespan\") AND (human OR people)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Austad Olshansky bet 150 years lifespan news December 2026",
+  "world's oldest living person dies OR new supercentenarian record verified Gerontology Research Group December 2026",
+]
+found = "Guinness World Records reported on 2026-12-11 that Ethel Caterham of the United Kingdom, the oldest living person, died on 2026-12-10 aged 117 years and 111 days, and that Naomi Whitehead of the United States, born on 1910-09-26 and aged 116, now holds the title; both pages were opened. Neither is near the record of 122, let alone 150. The paper index returned nothing by either man in the window, and the bet is settled only in 2150."
+
+[[item]]
+claim = "barzilai-2022-tame-starts-this-year"
+verdict = "noted"
+queries = [
+  "registry: (metformin AND (aging OR ageing OR longevity OR healthspan)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (metformin AND (aging OR ageing OR longevity OR healthspan)) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"Targeting Aging with Metformin\" OR (TAME AND metformin)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"Targeting Aging with Metformin\" OR (TAME AND metformin)) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (Barzilai) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (Barzilai) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"Targeting Aging with Metformin\" (no date limit)",
+  "papers: (\"Targeting Aging with Metformin\" OR (TAME AND metformin) OR AUTH:\"Barzilai N\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (metformin AND (aging OR ageing OR longevity OR healthspan OR geroprotect*) AND TITLE:metformin) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Targeting Aging with Metformin\"",
+  "filings: metformin aging",
+  "newswire: trial of a drug against ageing itself launches OR funded OR first participant enrolled metformin December 2026 globenewswire.com businesswire.com prnewswire.com sec.gov",
+  "TAME trial Barzilai metformin funding start news",
+  "American Federation for Aging Research TAME metformin trial update December 2026",
+]
+found = "The trial registry still has no entry for the Targeting Aging with Metformin trial, no metformin-and-ageing study was first posted between 2026-12-06 and 2026-12-13, and the web searches returned no report newer than 2024 of the trial starting or being funded. A preprint posted on 2026-12-10, not yet reviewed by a journal, by Fotros, Sakhdari and Shin, compared about two thousand Americans with diabetes taking metformin or an older drug and found that metformin's apparent effects on survival and on measures of biological age largely vanished once the groups were made comparable; its authors say the findings do not support a robust anti-ageing effect of metformin in people. It counts against the drug the trial would test, not against the claim, which was already missed."
+sources = [
+  "https://doi.org/10.21203/rs.3.rs-11517952/v1",
+  "https://www.researchsquare.com/article/rs-11517952/v1",
+]
+publications = [
+  "fotros-2026",
+]
+
+[[item]]
+claim = "brenner-2022-age-reversal-an-old-grift"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Brenner C\" AND (NAD OR nicotinamide OR aging OR ageing OR \"age reversal\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"Brenner C\" AND (AFF:Helsinki OR AFF:\"City of Hope\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"age reversal\" OR \"age-reversal\" OR \"reverse aging\" OR \"reversing aging\") AND (critique OR hype OR claims OR evidence)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Charles Brenner age reversal claims critique December 2026",
+  "Brenner Helsinki NAD longevity hype Sinclair interview OR op-ed this week",
+]
+found = "The paper index returned nothing by Charles Brenner first published between 2026-12-06 and 2026-12-13, and its one hit on age-reversal claims in the window was a review of tendon-to-bone healing. The web searches returned only his older critiques and profiles, the newest from 2025. The review records a critique with no date or result, so nothing here bears on it."
+
+[[item]]
+claim = "calico-2013-launch"
+verdict = "quiet"
+queries = [
+  "registry: (Calico) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (Calico) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (fosigotifator OR ABBV-CLS-7262 OR ABBV-CLS-484 OR ABBV-CLS-579 OR ABBV-CLS-628) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (fosigotifator OR ABBV-CLS-7262 OR ABBV-CLS-484 OR ABBV-CLS-579 OR ABBV-CLS-628) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (vanishing white matter) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (vanishing white matter) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: every study with Calico as sponsor or collaborator (query.spons=Calico, no date limit), read for its last update",
+  "papers: (AFF:\"Calico Life Sciences\" OR AFF:\"Calico Labs\" OR \"Calico Life Sciences\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (fosigotifator OR \"ABBV-CLS-7262\" OR (\"vanishing white matter\" AND (trial OR treatment))) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Calico Life Sciences\"",
+  "filings: fosigotifator",
+  "filings: Calico AbbVie",
+  "filings: AbbVie's list of filings since 2026-11-18 (data.sec.gov submissions for CIK 1551152)",
+  "newswire: ageing biology company drug trial results OR discontinued OR designation OR approval December 2026 globenewswire.com businesswire.com prnewswire.com sec.gov",
+  "Calico Life Sciences news December 2026 fosigotifator OR layoffs OR trial",
+]
+found = "No release, filing or registry update from Calico dated 2026-12-06 to 2026-12-13 turned up: its news page, opened, still lists the breakthrough designation of 2026-06-23 as its newest dated item, AbbVie has filed nothing since 2026-11-18, and none of Calico's trials was updated in the window. Calico scientists are among the authors of a Nature paper of 2026-12-09 on genes that help tumors hide from the immune system, which is about cancer and not ageing. The claim names no date or result."
+
+[[item]]
+claim = "de-grey-2004-first-thousand-year-old"
+verdict = "quiet"
+queries = [
+  "papers: (\"longevity escape velocity\" OR \"robust mouse rejuvenation\" OR \"LEV Foundation\" OR \"Longevity Escape Velocity Foundation\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"de Grey AD\" OR AUTH:\"de Grey ADNJ\" OR AUTH:\"de Grey A\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Aubrey de Grey interview OR talk OR podcast longevity escape velocity December 2026",
+  "Aubrey de Grey \"1,000\" OR \"thousand years\" first person live prediction 2026",
+  "\"Aubrey de Grey\" news this week December 2026",
+]
+found = "The paper index returned nothing by Aubrey de Grey or his foundation first published between 2026-12-06 and 2026-12-13, and his foundation's list of posts, opened, has nothing newer than its end-of-year fundraising letter of 2026-12-01, which an earlier reading already covered. The web search on his thousand-year prediction returned only coverage from 2008 to 2025 of the same words. The claim could be checked only in about 2944."
+
+[[item]]
+claim = "de-grey-2004-humans-within-twenty-years"
+verdict = "quiet"
+queries = [
+  "papers: (\"longevity escape velocity\" OR \"robust mouse rejuvenation\" OR \"LEV Foundation\" OR \"Longevity Escape Velocity Foundation\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"de Grey AD\" OR AUTH:\"de Grey ADNJ\" OR AUTH:\"de Grey A\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((rejuvenation OR \"combination therapy\" OR \"combined interventions\") AND (mice OR mouse) AND (lifespan OR \"life span\") AND (aged OR \"late-life\" OR \"middle-aged\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"longevity escape velocity\"",
+  "Aubrey de Grey interview OR talk OR podcast longevity escape velocity December 2026",
+  "LEV Foundation Robust Mouse Rejuvenation study 2 results OR start update 2026",
+]
+found = "The paper index returned nothing by Aubrey de Grey or his foundation first published between 2026-12-06 and 2026-12-13, and his foundation's list of posts, opened, has nothing newer than its end-of-year fundraising letter of 2026-12-01, which an earlier reading already covered. His foundation's page on its second mouse study, opened, still says it is seeking money for the full group of animals and expects its trial runs to begin later in 2026; the mouse papers on combined treatments in the window were two reviews. The repairs he expected to work in mice by about 2014 are still not working in mice, so the verdict that the promise was missed stands."
+
+[[item]]
+claim = "de-grey-2005-fifty-fifty-fifteen-years"
+verdict = "quiet"
+queries = [
+  "papers: (\"longevity escape velocity\" OR \"robust mouse rejuvenation\" OR \"LEV Foundation\" OR \"Longevity Escape Velocity Foundation\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"de Grey AD\" OR AUTH:\"de Grey ADNJ\" OR AUTH:\"de Grey A\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((rejuvenation OR \"combination therapy\" OR \"combined interventions\") AND (mice OR mouse) AND (lifespan OR \"life span\") AND (aged OR \"late-life\" OR \"middle-aged\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"longevity escape velocity\"",
+  "Aubrey de Grey interview OR talk OR podcast longevity escape velocity December 2026",
+  "LEV Foundation Robust Mouse Rejuvenation study 2 results OR start update 2026",
+]
+found = "The paper index returned nothing by Aubrey de Grey or his foundation first published between 2026-12-06 and 2026-12-13, and his foundation's list of posts, opened, has nothing newer than its end-of-year fundraising letter of 2026-12-01, which an earlier reading already covered. His foundation's page on its second mouse study, opened, still says it is seeking money for the full group of animals and expects its trial runs to begin later in 2026, so robust mouse rejuvenation, which starts his fifteen-year clock, has not arrived. The verdict, that the claim cannot be settled as worded, is unchanged."
+
+[[item]]
+claim = "de-grey-2024-fifty-percent-twelve-to-fifteen-years"
+verdict = "quiet"
+queries = [
+  "papers: (\"longevity escape velocity\" OR \"robust mouse rejuvenation\" OR \"LEV Foundation\" OR \"Longevity Escape Velocity Foundation\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"de Grey AD\" OR AUTH:\"de Grey ADNJ\" OR AUTH:\"de Grey A\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Aubrey de Grey interview OR talk OR podcast longevity escape velocity December 2026",
+  "de Grey \"50%\" chance defeat ageing \"12 to 15 years\" OR 2040 latest",
+  "\"Aubrey de Grey\" news this week December 2026",
+]
+found = "The paper index returned nothing by Aubrey de Grey or his foundation first published between 2026-12-06 and 2026-12-13, and his foundation's list of posts, opened, has nothing newer than its end-of-year fundraising letter of 2026-12-01, which an earlier reading already covered. His own newsletter's feed, opened, shows nothing newer than 2025-10-22, and the web searches returned only his earlier statements of the twelve to fifteen years, none dated in the window. The verdict stays not yet due."
+
+[[item]]
+claim = "de-grey-2026-fifty-fifty-twelve-to-fifteen-years"
+verdict = "flagged"
+queries = [
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"de Grey AD\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"de Grey\" AND aging) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"rejuvenation\" AND \"damage repair\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: %22longevity%20escape%20velocity%22 (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Aubrey de Grey interview podcast December 2026 longevity escape velocity",
+  "\"de Grey\" LEV Foundation robust mouse rejuvenation results news December 2026",
+  "Aubrey de Grey says aging defeated odds years ahead, news this week",
+]
+found = "Aubrey de Grey gave the same odds again inside the window, on a panel at LivX, the longevity part of the GITEX Global technology fair in Dubai, which ran until 2026-12-10: two reports, by Gulf Tech News (about 2026-12-09) and the English edition of the Turkish paper Yeni Şafak (2026-12-11), both opened, say he put a 50 percent chance on treatments for most of the damage behind ageing arriving within 12 to 15 years, and quote him: \"Once society thinks about aging the way it thought about COVID seven years ago, we'll move 10 times faster.\" Counted from 2026, that is the same window as this claim, 2038 to 2041, so it supports the claim and changes nothing in it. No paper, filing or newswire release in the window names him or longevity escape velocity, and his own newsletter's feed shows nothing newer than 2025-10-22."
+sources = [
+  "https://en.yenisafak.com/technology/ai-drives-healthcare-shift-from-drug-discovery-to-early-diagnosis-3726593",
+  "https://gulftech-news.com/en/livx-gitex-longevity/",
+]
+for_john = "Correction: the entry for Aubrey de Grey's even odds of 2026 lacks a newer public occasion inside the window, a panel at LivX by GITEX in Dubai, where, by two reports of about 2026-12-09 (Gulf Tech News) and 2026-12-11 (Yeni Şafak's English edition), he again put a 50 percent chance on treatments for most age-related damage within 12 to 15 years. It is coverage that paraphrases him, not his own full words, and it gives the same window, so it would go in the notes as a further occasion and would not be a claim of its own; I opened both reports, and saw the event's own program in no source."
+
+[[item]]
+claim = "hayflick-2000-fifteen-year-limit"
+verdict = "quiet"
+queries = [
+  "papers: (Hayflick) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"life expectancy\" AND (aging OR ageing) AND (limit OR maximum OR \"lifespan\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"maximum lifespan\" OR \"limit to human lifespan\" OR \"radical life extension\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Hayflick \"ageing is not a disease\" curing diseases life expectancy limit essay debate December 2026",
+  "study limit to human life expectancy gains slowing new research published December 2026",
+]
+found = "The one paper of the week that names Hayflick, first published 2026-12-12, is a review of how worn-out cells change the way older people handle medicines, and the seventeen papers on life expectancy and ageing are about single diseases, vaccines or death records; none is about how far curing disease can lengthen life. The web searches returned his essays of 2000 and 2008, an interview of 2009 and coverage of Olshansky's paper of October 2024, nothing dated between 2026-12-06 and 2026-12-13; his position has no date that anything could settle."
+
+[[item]]
+claim = "hevolution-2023-up-to-a-billion-a-year"
+verdict = "quiet"
+queries = [
+  "papers: (Hevolution) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: Hevolution, by last update and by first posted, 2026-12-06 to 2026-12-13",
+  "filings: %22Hevolution%22 (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Hevolution Foundation funding grants announced December 2026",
+  "Saudi healthspan foundation Princess Haya new chief executive ageing research budget interview",
+]
+found = "The foundation's own press page, opened on 2026-12-13, lists nothing after its appointment of a chief executive on 2026-11-21, which the record already holds. The one paper of the week that names it, in Nature Aging on 2026-12-09, is a study of a cell clean-up process in arthritis of the joints and says nothing of its budget; the trial registry, the company filings and the wire services returned nothing naming it, and the web searches returned only releases and reports of 2022 to 2025."
+
+[[item]]
+claim = "johnson-2023-biological-age-stays-the-same"
+verdict = "quiet"
+queries = [
+  "papers: (\"Bryan Johnson\" OR AUTH:\"Johnson B\" AND Blueprint) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: \"Bryan Johnson\", and Blueprint AND \"biological age\", by last update and by first posted, 2026-12-06 to 2026-12-13",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Bryan Johnson Don't Die news this week December 2026",
+  "bryan_johnson x.com post December 2026 \"pace of aging\" OR \"biological age\" OR \"Don't Die\"",
+]
+found = "No paper, trial entry or wire release naming him appeared between 2026-12-06 and 2026-12-13. His company's blog, opened on 2026-12-13, has two posts in the window, on sharing a bed with a partner (2026-12-08) and a recipe (2026-12-10), and neither mentions his pace of ageing; the web searches returned Bloomberg's profile of a follower of his program (2026-11-30) and coverage of July 2026 and earlier, which the log already holds or which does not bear on the goal."
+
+[[item]]
+claim = "johnson-2024-pace-of-ageing-record"
+verdict = "quiet"
+queries = [
+  "papers: (DunedinPACE) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"pace of aging\" OR \"pace of ageing\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Bryan Johnson\" OR AUTH:\"Johnson B\" AND Blueprint) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "\"Bryan Johnson\" biological age pace of aging new test result OR immortality 2039 interview said",
+  "DunedinPACE individual reading meaning remaining lifespan study news December 2026",
+]
+found = "Six papers using the same ageing clock were first published between 2026-12-06 and 2026-12-13, three of them preprints, among them studies of ultra-processed food, of spicy food in Chinese twins and of parenthood and partnership; none is about him or about what one person's reading means for remaining life. The web searches returned no new reading from him, only his posts of 0.69 and 0.64 and coverage of them that the log already holds."
+
+[[item]]
+claim = "johnson-2025-immortality-by-2039"
+verdict = "quiet"
+queries = [
+  "papers: (\"Bryan Johnson\" OR AUTH:\"Johnson B\" AND Blueprint) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: \"Bryan Johnson\", and Blueprint AND \"biological age\", by last update and by first posted, 2026-12-06 to 2026-12-13",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "\"Bryan Johnson\" biological age pace of aging new test result OR immortality 2039 interview said",
+  "bryan_johnson x.com post December 2026 \"pace of aging\" OR \"biological age\" OR \"Don't Die\"",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 restated or changed his 2039 goal. The web searches returned Fortune's report of 2025-12-17 on the original post, Ynet's and LADbible's coverage of the same post and his doubts of July 2026; his company's blog, opened on 2026-12-13, has no post in the window on the goal, and his recent posts on X could not be listed (the public feed refused the request)."
+
+[[item]]
+claim = "kurzweil-2022-end-of-the-decade"
+verdict = "quiet"
+queries = [
+  "papers: (Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: %22Kurzweil%22 (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Kurzweil says \"end of this decade\" OR \"by 2030\" ageing cured talk keynote podcast this week",
+  "Ray Kurzweil interview December 2026 longevity escape velocity 2032",
+]
+found = "No paper first published between 2026-12-06 and 2026-12-13 names him or uses the phrase longevity escape velocity, and no company filing or wire release in the window names him. The web searches returned coverage of his 2030 wording from 2023 and 2024 and of his 2032 date from June 2026, nothing dated in the window, and nothing that bears on the end of this decade."
+
+[[item]]
+claim = "kurzweil-2025-escape-velocity-by-2032"
+verdict = "quiet"
+queries = [
+  "papers: (Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: %22Kurzweil%22 (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Ray Kurzweil interview December 2026 longevity escape velocity 2032",
+  "Kurzweil says \"end of this decade\" OR \"by 2030\" ageing cured talk keynote podcast this week",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 restated or changed his date of 2032. The web searches returned a summary of his talk with Peter Diamandis posted on 2026-06-11 (opened, outside the window), coverage of June 2026, MIT's report of the 2025 lecture already held, and a video of him on a channel that reposts interviews whose date could not be read."
+
+[[item]]
+claim = "kurzweil-2026-escape-velocity-by-2032"
+verdict = "flagged"
+queries = [
+  "papers: (Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: %22Kurzweil%22 (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: Hevolution OR \"LEV Foundation\" OR \"Bryan Johnson\" OR Kurzweil announcement December 2026 (limited to globenewswire.com, businesswire.com, prnewswire.com, sec.gov)",
+  "Ray Kurzweil interview December 2026 longevity escape velocity 2032",
+  "Kurzweil says \"end of this decade\" OR \"by 2030\" ageing cured talk keynote podcast this week",
+  "\"Kurzweil\" \"Cheat Death\" The Information interview 2032",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 restated or changed his date of 2032: the paper and filings searches returned nothing under his name, and the web searches returned coverage of June 2026 and earlier. The interview published by The Information on 2026-10-27, which the log still lacks, was opened again on 2026-12-13; its public summary says he has spent the past year thinking about death, and the interview itself is for subscribers."
+sources = [
+  "https://www.theinformation.com/articles/can-ai-help-ray-kurzweil-cheat-death",
+]
+for_john = "Correction, still open from the weekly reading of 2026-11-29: the log still lacks a later occasion of the 2032 date, an interview with Ray Kurzweil published by The Information on 2026-10-27 under the headline Can AI Help Ray Kurzweil Cheat Death?, which the publication summarized as his belief that medical advances could keep people alive indefinitely as soon as 2032. I opened the article's page again on 2026-12-13 (its date, 2026-10-27, and opening lines can be read; the interview is for subscribers), so his own words on 2032 were not seen, and it could go in the notes as coverage rather than as a claim of its own; nothing in this week's window adds to it."
+
+[[item]]
+claim = "kurzweil-2029-escape-velocity"
+verdict = "quiet"
+queries = [
+  "papers: (Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"escape velocity\" AND (aging OR ageing OR longevity)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Kurzweil\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"longevity escape velocity\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "Ray Kurzweil longevity escape velocity interview December 2026",
+  "Kurzweil ageing prediction 2029 2032 talk podcast this week",
+]
+found = "No new statement by Ray Kurzweil dated 2026-12-06 to 2026-12-13 turned up. The paper and company-filing searches for the window returned nothing naming him or longevity escape velocity. The web searches returned interviews and coverage from 2017 to 2026, the newest a Pakistani news report of 2026-06-18 repeating his date of 2032, none dated in the window."
+
+[[item]]
+claim = "kurzweil-grossman-2004-two-decades"
+verdict = "quiet"
+queries = [
+  "papers: (Grossman AND Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Fantastic Voyage\" AND (aging OR longevity)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(\"reverse aging\" OR \"reversing aging\" OR \"age reversal\" OR \"rejuvenation\") AND (human OR patients OR trial)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Terry Grossman\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "age reversal treatment in people results announced December 2026",
+  "\"Fantastic Voyage\" Kurzweil Grossman \"reverse aging\" two decades",
+]
+found = "Nothing dated 2026-12-06 to 2026-12-13 bears on this missed promise. The paper searches for the window returned one paper of 2026-12-07 on a cosmetic filler technique for the face, and no company filing names Terry Grossman. The web searches returned the book's publisher pages, an excerpt of 2004 and reports of the first person dosed in a cell-resetting trial in June 2026 and its early safety reading in October 2026, none dated in the window."
+
+[[item]]
+claim = "kurzweil-grossman-2009-bridge-two"
+verdict = "quiet"
+queries = [
+  "papers: (Grossman AND Kurzweil) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((\"partial reprogramming\" OR \"epigenetic reprogramming\" OR \"Yamanaka factors\") AND (human OR patients OR \"clinical trial\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(reprogramming OR \"OSK\" OR \"Yamanaka\") AND (aging OR ageing OR rejuvenation)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((nanorobot OR nanorobots OR nanobot) AND (blood OR medicine)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"partial reprogramming\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"epigenetic reprogramming\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "partial reprogramming first human trial news December 2026",
+  "Terry Grossman Kurzweil \"Transcend\" bridge two reprogram biology 2029",
+]
+found = "Nothing dated 2026-12-06 to 2026-12-13 bears on the promise of 2009. The paper searches for reprogramming in the window returned 35 titles, almost all on cancer and immune cells, plus a commentary of 2026-12-08 on a study in old and Alzheimer's-model mice and a preprint of 2026-12-10 that models reprogramming on a computer, neither a trial in people; the searches for nanorobots returned two laboratory and review papers. No company filing in the window mentions cell reprogramming, and the web searches returned reports from June 2026 of the first person dosed in a cell-resetting trial and background on the books."
+
+[[item]]
+claim = "life-biosciences-2024-first-human-study-second-half-2025"
+verdict = "quiet"
+queries = [
+  "registry: ER-100 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: ER-100 AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"Life Biosciences\" AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"Life Biosciences\" AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (reprogramming OR \"gene therapy\") AND (glaucoma OR NAION OR \"optic neuropathy\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (reprogramming OR \"gene therapy\") AND (glaucoma OR NAION OR \"optic neuropathy\") AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NCT07290244",
+  "papers: (\"ER-100\" OR \"Life Biosciences\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(glaucoma OR \"optic neuropathy\" OR NAION) AND (\"gene therapy\" OR reprogramming)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Life Biosciences\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"ER-100\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire.com OR businesswire.com OR prnewswire.com OR sec.gov reprogramming gene therapy first patient dosed OR results OR discontinued December 2026",
+  "Life Biosciences ER-100 news December 2026",
+  "ER-100 glaucoma NAION trial higher dose cohort update",
+]
+found = "No result dated 2026-12-06 to 2026-12-13 changes the account of the late start. The trial registry entry for the company's first human trial, read on 2026-12-13, was last updated on 2026-05-19 and still shows it recruiting, first participant enrolled on 2026-03-02 and no results posted, and the company's own list of news, read the same day, shows nothing after 2026-10-08. The paper searches returned only one laboratory paper on an immune disease and one on scarring after glaucoma surgery, neither about this trial."
+
+[[item]]
+claim = "loyal-2025-senior-dog-approval-by-end-of-2025"
+verdict = "quiet"
+queries = [
+  "registry: (dog OR canine) AND (lifespan OR longevity) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (dog OR canine) AND (lifespan OR longevity) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (LOY-002 OR LOY-001 OR LOY-003 OR (\"Loyal\" AND (dog OR canine) AND (lifespan OR longevity))) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(dog OR dogs OR canine) AND TITLE:(aging OR ageing OR lifespan OR longevity)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((dog OR canine) AND (lifespan OR longevity OR healthspan) AND (drug OR trial OR rapamycin)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"LOY-002\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Loyal\" dogs (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"lifespan extension\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"conditional approval\" dogs (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"canine longevity\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: globenewswire.com businesswire.com prnewswire.com veterinary drug conditional approval dogs longevity December 2026",
+  "Loyal LOY-002 senior dog longevity drug FDA news December 2026",
+  "FDA Center for Veterinary Medicine conditional approval dog lifespan drug manufacturing technical section accepted",
+]
+found = "No result dated 2026-12-06 to 2026-12-13 turned up. The United States veterinary regulator's list of updates, read on 2026-12-13, has one item in the window, on 2026-12-10, about antibiotic sales for farm animals, and no approval of a drug to lengthen dogs' lives; the company's blog, read the same day, shows nothing newer than its post on its third drug. The one paper on ageing dogs in the window, of 2026-12-08, links signs of mental decline to quality of life and euthanasia decisions in the Dog Aging Project and tests no drug."
+
+[[item]]
+claim = "methuselah-foundation-2013-ninety-the-new-fifty-by-2030"
+verdict = "quiet"
+queries = [
+  "papers: (\"Methuselah Foundation\" OR \"Methuselah Fund\" OR \"90 the new 50\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(\"organ manufacturing\" OR \"bioengineered organ\" OR \"lab-grown organ\" OR \"tissue-engineered\" OR \"bioengineered\") AND (patient OR patients OR \"first-in-human\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: (\"tissue engineered\" OR bioengineered) AND (organ OR kidney OR liver OR trachea) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (\"tissue engineered\" OR bioengineered) AND (organ OR kidney OR liver OR trachea) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "filings: \"Methuselah Foundation\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Methuselah Fund\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "Methuselah Foundation \"90 the new 50\" 2030 news",
+  "Methuselah Foundation grant prize organ tissue engineering announcement December 2026",
+]
+found = "Nothing dated 2026-12-06 to 2026-12-13 bears on the foundation's goal. Its own news page, read on 2026-12-13, has no post newer than 2023-10-26; the one paper in the window that names it, of 2026-12-08, thanks it among several funders of a study in mice that used engineered brain immune cells to deliver a growth factor, and the searches for grown organs returned one laboratory vessel-graft study in animals and one review. The web searches returned the foundation's page of 2022-08-30 on why it chose 2030 and reports of its prizes from 2010 to 2022."
+
+[[item]]
+claim = "olshansky-2024-implausible-this-century"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Olshansky\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"radical life extension\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(\"life expectancy\" OR \"lifespan\" OR \"longevity\" OR \"centenarian*\") AND (limit OR \"radical life extension\" OR \"maximum\" OR \"deceleration\" OR plateau OR projection)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(\"life expectancy\" OR centenarian OR centenarians OR supercentenarian*)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Olshansky\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "Olshansky life expectancy limits comment December 2026",
+  "new study life expectancy gains slowing maximum human lifespan demographers 2026",
+]
+found = "Nothing dated 2026-12-06 to 2026-12-13 bears on the claim. No paper by S. Jay Olshansky was published in the window (the one author of that surname is a chemist), and the papers with life expectancy, lifespan or centenarians in the title were on single diseases, centenarians' care and loneliness, diet, and a preprint of 2026-12-11 on the statistics of the first and last failures in a set of identical systems, none a projection of how long people will live. The web searches returned his own work from 1990 to 2024 and coverage of other demographers' papers from 2025 and April 2026, none dated in the window."
+
+[[item]]
+claim = "retro-biosciences-2022-clinic-next-year"
+verdict = "quiet"
+queries = [
+  "registry: \"Retro Biosciences\" AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"Retro Biosciences\" AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: RTR242 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: RTR242 AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: autophagy AND Alzheimer AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: autophagy AND Alzheimer AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: autophagy AND (\"healthy volunteers\" OR \"first-in-human\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: autophagy AND (\"healthy volunteers\" OR \"first-in-human\") AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: Australian New Zealand Clinical Trials Registry, ACTRN12625001274460 (its own page)",
+  "papers: (RTR242 OR \"Retro Biosciences\" OR \"Retro Bio\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:(autophagy) AND TITLE:(Alzheimer* OR neurodegenerat*)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (autophagy AND Alzheimer AND (\"phase 1\" OR \"first-in-human\" OR \"clinical trial\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Retro Biosciences\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Retro Bio\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"RTR242\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"autophagy\" \"Phase 1\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "Retro Biosciences RTR242 news December 2026 (refused: search allowance used up)",
+  "newswire: globenewswire.com businesswire.com prnewswire.com autophagy drug phase 1 first patient dosed OR results OR discontinued December 2026 (refused: search allowance used up)",
+]
+search_short = "The web search tool refused both searches for this record (its allowance for the run, shared by every reader, was used up), so neither the newswire search nor the open-web searches could be run; the registry, paper and filing searches, the Australian registry page and the company's own pages were read instead."
+found = "Nothing dated 2026-12-06 to 2026-12-13 turned up. The Australian trial registry's own page for the company's first human trial, read on 2026-12-13, was last updated on 2026-09-21 and still shows it recruiting, 24 of a planned 108 volunteers enrolled and no results posted, and the company's pipeline page, read the same day, still shows the drug for Alzheimer's disease at Phase 1. The paper searches returned two laboratory papers and two reviews on the cell's recycling in Alzheimer's disease, none naming the drug, and no company filing in the window names the company; the web searches could not be run this time."
+
+[[item]]
+claim = "retro-biosciences-2022-ten-years"
+verdict = "quiet"
+queries = [
+  "registry: (microglia OR \"hematopoietic stem cell\") AND (reprogrammed OR \"iPSC-derived\") AND (Alzheimer OR aging) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: (microglia OR \"hematopoietic stem cell\") AND (reprogrammed OR \"iPSC-derived\") AND (Alzheimer OR aging) AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"plasma\" AND (aging OR rejuvenation) AND (exchange OR \"young plasma\" OR \"plasma-derived\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: \"plasma\" AND (aging OR rejuvenation) AND (exchange OR \"young plasma\" OR \"plasma-derived\") AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (\"Betts-LaCroix\" OR (Retro AND Biosciences)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Betts-LaCroix\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"Retro Biosciences\" (forms 8-K and 6-K, 2026-12-06 to 2026-12-13)",
+  "Retro Biosciences RTR242 news December 2026 (refused: search allowance used up)",
+]
+search_short = "The web search tool refused the web searches for this record (its allowance for the run, shared by every reader, was used up), so neither the newswire search nor the open-web searches could be run; the registry, paper and filing searches, the Australian registry page and the company's own pages were read instead."
+found = "Nothing dated 2026-12-06 to 2026-12-13 bears on the company's aim. Its home page, read on 2026-12-13, still says it is adding ten years to healthy human lifespan, with no date, its pipeline page shows its two cell programs one step short of the clinic and its tissue-reprogramming work earlier still, and no registry entry for its cell or plasma programs was posted or updated in the window. The paper search returned four laboratory papers that do not concern the company, and no company filing in the window names it; the web searches could not be run this time."
+
+[[item]]
+claim = "salk-2016-up-to-ten-years-to-trials"
+verdict = "flagged"
+queries = [
+  "registry: ER-100 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: ER-100 AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: partial reprogramming AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: partial reprogramming AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: epigenetic reprogramming AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: epigenetic reprogramming AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: optic neuropathy AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: optic neuropathy AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NAION AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NAION AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NCT07290244 (the trial's own entry)",
+  "papers: (\"partial reprogramming\" OR \"epigenetic reprogramming\" OR \"OSK\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (reprogramming AND (aging OR ageing OR rejuvenation)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Life Biosciences\" OR \"ER-100\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"partial reprogramming\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Life Biosciences\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"epigenetic reprogramming\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: partial reprogramming gene therapy results OR \"first patient dosed\" OR clearance December 2026 globenewswire businesswire prnewswire sec.gov",
+  "newswire: Life Biosciences ER-100 December 2026",
+]
+found = "Nothing dated in the window bears on this forecast: the first human trial of a cell-resetting treatment that settled it, Life Biosciences' trial for optic nerve disease, is still recruiting in the trial registry, last updated on 2026-05-19, with no results posted, and the company's news page lists nothing after its first trial data of 2026-10-08. The registry searches for the window returned only unrelated eye and nerve studies, the paper searches 84 titles with none on resetting cells in people (the nearest a review of 2026-12-08 on resetting memory cells in the brain, an idea not yet tried in people), and the filings searches nothing. An older magazine report, opened this week, dates the first dose earlier than the record does, which is left for me to decide."
+sources = [
+  "https://www.nationalgeographic.com/health/article/end-of-aging-cellular-reprogramming-longevity",
+  "https://clinicaltrials.gov/study/NCT07290244",
+  "https://www.lifebiosciences.com/news/",
+]
+for_john = "Correction: the entry says no source gives the day of the first dose and so dates the delivery by the company's announcement of 2026-06-09, but National Geographic's feature by D.T. Max, published 2026-08-06, opens with David Sinclair watching an eye doctor in Glendale, California, inject the treatment into a man with advanced glaucoma 'this past April', and says that was the first time it was used in a person. The verdict, delivered, does not change, since April and June 2026 both fall inside the forecast; but the notes' line that no source gives the time of the dose could now carry the month, and the same fact bears on the date the treatment entry for a person receiving cell-resetting genes in a trial gives for its first human stage (2026-06-09) and on David Sinclair's prediction of 2023 (a miss of about eight months rather than ten). Against it, Axios on 2026-06-18 is reported to say the first person was treated the week before, which fits the company's June announcement; that page refused, so it is seen in a search result only, and the two accounts should be weighed before anything changes. I opened the magazine's page and read the passage and its publication date in the page itself; the registry entry and the company's news page were opened too and give no day of the first dose (the registry's study start is 2026-03-02)."
+
+[[item]]
+claim = "sinclair-2019-lifespan"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Sinclair DA\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"Sinclair David A\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "David Sinclair ageing news December 2026",
+  "Sinclair \"Lifespan\" book live to 150 claim interview podcast December 2026",
+]
+found = "The book's claim carries no date and nothing in the window could settle it. The paper searches for the window returned no paper by Sinclair, and the web searches returned only older interviews, a podcast episode of 2025-05-21 and a magazine feature of 2026-08-06, none dated in the window."
+
+[[item]]
+claim = "sinclair-2023-age-reversal-in-people"
+verdict = "flagged"
+queries = [
+  "registry: NCT07290244 (the trial's own entry)",
+  "registry: ER-100 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: ER-100 AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "papers: (\"Life Biosciences\" OR \"ER-100\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Life Biosciences\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: Life Biosciences ER-100 December 2026",
+  "Life Biosciences ER-100 glaucoma trial second dose cohort update",
+  "first age reversal trial in humans blindness Sinclair prediction news",
+]
+found = "Nothing dated in the window bears on the prediction: the trial it is scored by is still recruiting, last updated in the registry on 2026-05-19, the company's news page lists nothing after its first trial data of 2026-10-08, and a search for news of the trial's second, higher dose returned only coverage of that October data. An older magazine report, opened this week, puts the first dose in April 2026 rather than at the announcement of 2026-06-09, which would shorten the miss; that is left for me to decide."
+sources = [
+  "https://www.nationalgeographic.com/health/article/end-of-aging-cellular-reprogramming-longevity",
+  "https://clinicaltrials.gov/study/NCT07290244",
+  "https://www.lifebiosciences.com/news/",
+]
+for_john = "Correction: the verdict counts the miss from the company's announcement of the first dose on 2026-06-09, about ten months past the two-year outside of the prediction, but National Geographic's feature of 2026-08-06 by D.T. Max says Sinclair watched the first injection of the treatment into a person, a man with glaucoma in Glendale, California, 'this past April'. If that is right the miss is about eight months, and the verdict, missed, stands either way; Axios on 2026-06-18 is reported to say the first person was treated the week before its report, so the accounts differ. I opened the magazine page and read the passage and date there; the Axios page refused and is seen in a search result only; the registry entry and the company's news page were opened."
+
+[[item]]
+claim = "sinclair-2024-dog-supplement"
+verdict = "quiet"
+queries = [
+  "papers: ((dog OR dogs OR canine) AND (aging OR ageing OR senolytic OR NAD OR nicotinamide)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Animal Biosciences\" OR \"Leap Years\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"Animal Biosciences\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "registry: dog supplement aging AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: dog supplement aging AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "newswire: dog anti-aging supplement senolytic NAD study results December 2026 globenewswire businesswire prnewswire",
+  "Animal Biosciences Leap Years dog supplement Sinclair news 2026",
+]
+found = "The paper searches for the window returned 19 titles, none about the supplement; the nearest, a study of 2026-12-08 from the Dog Aging Project, links signs of mental decline in old dogs to their quality of life and to decisions to put them down, and tests no treatment. The filings and registry searches returned nothing, and the web searches returned only coverage from 2024 of the study and the corrected release the record already holds."
+
+[[item]]
+claim = "unity-2016-senolytic-medicines"
+verdict = "quiet"
+queries = [
+  "registry: senolytic AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: senolytic AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: dasatinib AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: dasatinib AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: fisetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: fisetin AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: quercetin AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: quercetin AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: navitoclax AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: navitoclax AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: UBX1325 AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: UBX1325 AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: foselutoclax AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: foselutoclax AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: senescent cells AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: senescent cells AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: NCT06011798 (the eye trial against the standard drug)",
+  "papers: (senolytic OR senolytics) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"Unity Biotechnology\" OR foselutoclax OR UBX1325) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"senolytic\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"senescent cells\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"Unity Biotechnology\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: senolytic drug trial results OR discontinued OR \"first patient dosed\" December 2026 globenewswire businesswire prnewswire sec.gov",
+  "newswire: Unity Biotechnology foselutoclax senolytic news December 2026",
+  "drugs that clear senescent cells human trial news this week",
+]
+found = "Nothing dated in the window bears on the aim of a company that dissolved in 2025. The paper search returned 20 titles, among them a one-page commentary of 2026-12-06 in the journal Aging by Sundeep Khosla of the Mayo Clinic on the full report of Unity's eye trial (already logged last week), whose text could not be opened, and animal and laboratory studies; the registry still shows that trial completed with results posted, last updated on 2025-08-05, and the filings searches returned nothing."
+
+[[item]]
+claim = "unutmaz-2026-escape-velocity-in-five-to-ten-years"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Unutmaz D\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"longevity escape velocity\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"life expectancy\" AND (forecast OR projection OR projections) AND (longevity OR ageing OR aging)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Derya Unutmaz longevity escape velocity prediction December 2026",
+  "\"longevity escape velocity\" forecast scientists debate news this week",
+]
+found = "The prediction is not due until 2036, and nothing in the window bears on it. The paper searches returned nothing by him and nothing on escape velocity, only five disease-burden studies, and the web searches returned his podcast interviews, a magazine piece on his forecasts last updated on 2026-11-21 and a report of 2026-11-26 on Ray Kurzweil's forecast and a demographer's criticism of the idea, both opened and both dated before the window."
+
+[[item]]
+claim = "vijg-2016-limit-to-human-lifespan"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Vijg J\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (\"maximum lifespan\" OR \"maximum life span\" OR \"limit to human lifespan\" OR supercentenarian OR supercentenarians) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (centenarian OR centenarians) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (TITLE:lifespan AND TITLE:human) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "world's oldest living person December 2026",
+  "study limit to human lifespan ceiling demographers new research December 2026",
+  "Ethel Caterham dies aged 117",
+  "Naomi Whitehead oldest living person after Ethel Caterham",
+]
+found = "Nothing dated in the window tests the claimed limit: the world's oldest person, Ethel Caterham of the United Kingdom, died on 2026-12-10 aged 117 years and 111 days, Guinness World Records reported on 2026-12-11, and the title passed to Naomi Whitehead of Pennsylvania, born on 1910-09-26, so the record of 122 is untouched and the claim stands. The paper searches returned nothing by Vijg and no new study of the oldest ages."
+
+[[item]]
+claim = "xprize-healthspan-2023-launch"
+verdict = "quiet"
+queries = [
+  "papers: (XPRIZE OR \"Healthspan XPRIZE\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (healthspan AND (intervention OR trial) AND (muscle OR cognition OR immune)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: XPRIZE AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: XPRIZE AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: Healthspan AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13]",
+  "registry: Healthspan AND AREA[StudyFirstPostDate]RANGE[2026-12-06,2026-12-13]",
+  "filings: \"XPRIZE\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "filings: \"healthspan\" 8-K,6-K 2026-12-06 to 2026-12-13",
+  "newswire: XPRIZE Healthspan finalist team trial announcement press release December 2026 globenewswire businesswire prnewswire",
+  "Healthspan XPRIZE news finalists trials December 2026",
+]
+found = "The promise falls due in 2030 and nothing in the window bears on it. The registry searches returned one entry updated on 2026-12-07, a 21-person trial of tailored lifestyle, supplement and drug plans for healthy ageing at the National University of Singapore with the XPRIZE Foundation as a collaborator, whose main data collection ended on 2026-02-23 and which posts no results; the prize's own page lists nothing newer than the final-stage rules of 2026-12-01 that the last reading already noted, and the paper searches returned nothing on the prize."
+
+[[item]]
+experiment = "bryan-johnson-blueprint"
+verdict = "quiet"
+queries = [
+  "papers: (\"Bryan Johnson\" OR \"Blueprint protocol\" OR \"Don't Die\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (DunedinPACE OR \"pace of aging\" OR \"pace of ageing\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Bryan Johnson Blueprint news December 2026",
+  "\"Bryan Johnson\" posts biological age results stem cells gastritis update this week",
+  "Bryan Johnson longevity biohacker latest announcement \"December 2026\"",
+]
+found = "No new measurement, procedure or claim of his own turned up dated between 2026-12-06 and 2026-12-13. His company's blog posted two articles in the window, a recipe on 2026-12-10 and a piece on 2026-12-08 about why he and his partner sleep in separate beds, and neither reports a result of his own program. The paper search returned six papers on pace-of-ageing clocks in other people and none about him, and the web searches returned coverage no newer than 2026-08."
+
+[[item]]
+experiment = "dave-pascoe"
+verdict = "quiet"
+queries = [
+  "Dave Pascoe biohacker pace of aging December 2026",
+  "\"Dave Pascoe\" longevity interview podcast epigenetic age",
+]
+found = "Nothing he published or that was published about him is dated between 2026-12-06 and 2026-12-13. His own site, opened on 2026-12-13, still gives a current clock age of 43, a best pace of ageing of 0.66 and a rank of 92nd on the leaderboard; the web searches returned coverage and podcast pages from 2024 to 2026, the newest opened being an episode of 2026-02-10."
+
+[[item]]
+experiment = "david-sinclair-own-regimen"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Sinclair DA\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (AUTH:\"Sinclair D\" AND (aging OR ageing OR NAD OR reprogramming)) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((NMN OR \"nicotinamide mononucleotide\" OR resveratrol) AND (aging OR ageing OR \"biological age\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "David Sinclair own biological age NMN regimen news December 2026",
+  "\"David Sinclair\" says interview podcast years younger this week",
+  "Sinclair Harvard ageing researcher news Life Biosciences Tally Health December 2026",
+]
+found = "Nothing dated between 2026-12-06 and 2026-12-13 reports a new figure for his own biological age or a change to his routine. The paper searches found no paper of his first published in the window, and fourteen on the supplements he takes in other settings, none about him; the web searches returned interviews and coverage from 2017 to 2026-11, none with a new figure of his own."
+
+[[item]]
+experiment = "elizabeth-parrish-bioviva"
+verdict = "flagged"
+queries = [
+  "registry: (BioViva) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (telomerase AND gene therapy) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (follistatin) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: (BioViva OR AUTH:\"Parrish E\" OR ((telomerase OR hTERT) AND \"gene therapy\" AND (aging OR ageing))) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "filings: \"telomerase gene therapy\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: BioViva (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "filings: \"follistatin\" (8-K, 6-K, 2026-12-06 to 2026-12-13)",
+  "newswire: BioViva (the news-release site's own search, newest first)",
+  "gene therapy ageing telomerase announces results first patient dosed December 2026 prnewswire globenewswire businesswire",
+  "Liz Parrish BioViva December 2026",
+  "\"Elizabeth Parrish\" gene therapy herself interview telomeres new article",
+]
+found = "No paper, registered trial, company filing or release about her or her company dated between 2026-12-06 and 2026-12-13 turned up; the registry returned only an unrelated heart-failure trial, and her company's newest release is still the one of 2026-10-27 announcing her book. The web searches returned older interviews and profiles, the newest a podcast episode of 2026-06-30 and the interview of 2026-11-26 that the last reading already reported."
+sources = [
+  "https://www.outlookindia.com/bio-age/can-gene-therapy-reverse-ageing-the-woman-who-made-herself-the-experiment",
+]
+for_john = "Correction, still open from the weekly reading of 2026-12-06: in an interview published by Outlook India on 2026-11-26 Elizabeth Parrish says she has had the therapy three times and gives telomere readings of 7.33 thousand base pairs in March 2016 and 8.94 in July 2021, where the entry counts two treatments and gives no figure after 2016; both are her own claims with no outside check. The interview was opened at the reading of 2026-12-06 and not again; nothing dated in this week's window adds to it."
+
+[[item]]
+experiment = "julie-gibson-clark"
+verdict = "quiet"
+queries = [
+  "Julie Gibson Clark pace of aging December 2026",
+  "\"Julie Gibson Clark\" slowest aging woman longevity academy interview",
+]
+found = "No new result or statement of hers dated between 2026-12-06 and 2026-12-13 turned up. The searches returned the Fortune pieces of 2023, the supplement company's customer story, the teaching company's release of 2026-07-27 and podcast pages from 2024 to 2026 that the record already draws on; her own website, opened on 2026-12-13, carries no dated post, and a shop's blog profile of her and a podcast page of 2024-04-13, both opened, carry nothing new."
+
+[[item]]
+experiment = "michael-lustgarten"
+verdict = "quiet"
+queries = [
+  "papers: (AUTH:\"Lustgarten MS\" OR AUTH:\"Lustgarten M\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Michael Lustgarten biological age blood test video December 2026",
+  "\"Lustgarten\" \"Conquer Aging or Die Trying\" years younger PhenoAge news",
+]
+found = "His video channel posted in the window 'Optimizing IGF-1: 5-Test Analysis' on 2026-12-06, three short clips on vitamin B12 on 2026-12-10 and 2026-12-11, and a clip on mitochondrial transplantation on 2026-12-13; no title or description gives a new biological age of his own, and the videos were not watched. No paper under his name was first published in the window, and the web searches returned his blood-test posts and podcast pages from 2020 to 2025, nothing newer."
+
+[[item]]
+experiment = "mikhail-blagosklonny-rapamycin"
+verdict = "quiet"
+queries = [
+  "papers: (Blagosklonny) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: ((rapamycin OR sirolimus OR rapalog OR everolimus) AND (aging OR ageing OR longevity OR lifespan OR healthspan OR \"older adults\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: ((rapamycin OR sirolimus OR everolimus) AND (aging OR ageing OR longevity OR \"older adults\" OR healthspan)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "Mikhail Blagosklonny rapamycin 2026",
+  "Blagosklonny own rapamycin use lung cancer case cited article December",
+]
+found = "The only paper first published between 2026-12-06 and 2026-12-13 that matched his name is a study in worms of 2026-12-08 on genes for clearing worn-out cell parts, which is not about his own case. The dated searches on rapamycin and ageing returned 28 papers and four updated trials, none a trial of the drug in ageing in people, and the web searches returned his paper of 2024-01, the tributes of 2024-10-22 and a review of his work of 2025-01, nothing newer."
+
+[[item]]
+experiment = "peter-attia-rapamycin"
+verdict = "quiet"
+queries = [
+  "papers: ((rapamycin OR sirolimus OR rapalog OR everolimus) AND (aging OR ageing OR longevity OR lifespan OR healthspan OR \"older adults\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "registry: ((rapamycin OR sirolimus OR everolimus) AND (aging OR ageing OR longevity OR \"older adults\" OR healthspan)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "Peter Attia rapamycin still taking stopped December 2026",
+  "\"Attia\" says he takes rapamycin dose interview podcast news",
+]
+reused = [
+  "papers: ((rapamycin OR sirolimus OR rapalog OR everolimus) AND (aging OR ageing OR longevity OR lifespan OR healthspan OR \"older adults\")) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13], first run for the self-experiment of Mikhail Blagosklonny with rapamycin; it asks for any paper on the drug and ageing in the window, which would show a paper by or about him on the drug",
+  "registry: ((rapamycin OR sirolimus OR everolimus) AND (aging OR ageing OR longevity OR \"older adults\" OR healthspan)) AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate, first run for the self-experiment of Mikhail Blagosklonny with rapamycin; it would show any trial of the drug in ageing that he might join or comment on",
+]
+found = "His own site published three items between 2026-12-06 and 2026-12-13, a podcast episode on arthritis on 2026-12-07, an article on dietary fibre on 2026-12-08 and one on radiation exposure when flying on 2026-12-12; none of the three public pages mentions rapamycin. The web searches returned older episodes and a magazine piece whose headline says he stopped taking the drug, which an earlier reading already found settles nothing."
+
+[[item]]
+experiment = "rejuvenation-olympics"
+verdict = "quiet"
+queries = [
+  "registry: (TruDiagnostic OR DunedinPACE OR \"pace of aging\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "registry: (\"epigenetic age\" OR \"biological age\" OR \"epigenetic clock\") AND AREA[LastUpdatePostDate]RANGE[2026-12-06,2026-12-13], and the same with StudyFirstPostDate",
+  "papers: (\"Rejuvenation Olympics\" OR TruDiagnostic) AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "papers: (DunedinPACE OR \"pace of aging\" OR \"pace of ageing\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13]",
+  "Rejuvenation Olympics leaderboard news December 2026",
+  "\"Rejuvenation Olympics\" competition closes 2027 slowest aging winner TruDiagnostic",
+]
+reused = [
+  "papers: (DunedinPACE OR \"pace of aging\" OR \"pace of ageing\") AND FIRST_PDATE:[2026-12-06 TO 2026-12-13], first run for the self-experiment of Bryan Johnson; the leaderboard ranks by that clock, so a paper on the board or on the clock's use in contests would show there",
+]
+found = "No paper, registered trial or news report about the leaderboard dated between 2026-12-06 and 2026-12-13 turned up; the dated searches returned six papers and eight updated trials using ageing clocks in other settings, none about the board. Its home page and rules, opened on 2026-12-13, read as the record describes them: Bryan Johnson first at 0.50, then 0.51, 0.52, 0.55 and 0.59, entries closed on 2026-10-30 and the competition ends on 2027-03-30. The web searches returned coverage from 2023 to 2026-07, nothing newer."

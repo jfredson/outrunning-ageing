@@ -3,13 +3,13 @@
 id = "michael-lustgarten"
 added_on = 2026-10-16
 who = "Michael Lustgarten"
-who_is = "a scientist at the Tufts University nutrition research centre on ageing, author of more than thirty papers listed on PubMed, who since about 2014 has published his own blood tests against his diet on a site and a video channel called Conquer Aging or Die Trying"
+who_is = "a scientist at the Tufts University nutrition research center on ageing, author of more than thirty papers listed on PubMed, who since about 2014 has published his own blood tests against his diet on a site and a video channel called Conquer Aging or Die Trying"
 started = "2014"
 status = "running"
 what = """
 He eats a weighed, logged diet, takes a changing set of supplements and exercises, and runs blood
 panels several times a year, then publishes the correlations between what he ate and what the
-blood showed, adjusting the diet to move the markers. The programme is unusual in being explicitly
+blood showed, adjusting the diet to move the markers. The program is unusual in being explicitly
 his own data analysis rather than a bought protocol."""
 measures = """
 Standard blood panels, a biological-age calculation from those panels (PhenoAge, which turns nine
@@ -26,7 +26,7 @@ analysis of fifty tests since 2018 (https://www.youtube.com/watch?v=OoxulC2j5rw)
 not watched, and the titles do not name the clock; and that the correlations in his own data show
 which foods move which markers for him."""
 public_record = """
-One person's commercial blood panels, analysed by himself, with no control and no independent
+One person's commercial blood panels, analyzed by himself, with no control and no independent
 check; his peer-reviewed papers are on cohorts and mice, and none that could be found publishes
 his own tracking data. The blood-panel age he reports is a calculation that was built to predict
 mortality across populations, not a measure validated for one person's change over time. His site

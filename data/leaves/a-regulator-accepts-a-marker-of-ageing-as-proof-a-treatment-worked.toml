@@ -11,12 +11,12 @@ Every treatment on this tree faces the same wall: to be approved for ageing, it 
 slow ageing, and the only accepted way to show that is to wait for people to get sick or die. A
 marker that a regulator accepted instead, a clock or a panel of blood proteins that a treatment
 had to move, would cut a decade off every trial. Regulators do this in other fields (blood
-pressure stands in for strokes, viral load for AIDS), through formal programmes that qualify a
+pressure stands in for strokes, viral load for AIDS), through formal programs that qualify a
 marker on evidence. No marker of ageing has been qualified by any regulator, and as of 2026 none
-had been submitted far enough through the United States programme to be listed. Several
+had been submitted far enough through the United States program to be listed. Several
 foundations and companies say they are working toward it."""
 test = """
-A regulator's formal programme qualifies a marker of ageing (a clock, a protein panel, a
+A regulator's formal program qualifies a marker of ageing (a clock, a protein panel, a
 functional measure) as a stand-in for the outcome a trial would otherwise wait for (what the
 regulators call a surrogate endpoint), so that a trial can be designed to move it and an
 approval can rest on that, in the regulator's own published record; that is the clinic rung for
@@ -29,24 +29,24 @@ status = "tracked"
 horizon = "mid"
 
 notes = """
-This entry and the one on a regulator recognising ageing as a treatable condition are the two
+This entry and the one on a regulator recognizing ageing as a treatable condition are the two
 regulatory acts the site's founding plan names; both are at idea only, and both are written with
-the rungs spelt out in the test because the ladder was built for treatments. The headline year
+the rungs spelled out in the test because the ladder was built for treatments. The headline year
 cannot arrive until this branch is counted, for the reason this entry states.
 Checked on 2026-10-17 against the United States regulator's own search of its drug development tools
 (https://force-dsc.my.site.com/ddt/s/, reached from
 https://www.fda.gov/drugs/biomarker-qualification-program/status-biomarker-qualification-submissions,
-which says the database is updated twice a year). Searching its biomarker programme for the
+which says the database is updated twice a year). Searching its biomarker program for the
 determination "qualified" returns twelve biomarkers (for example a stand-in for the risk of hip and
 other non-spine fractures, and a computer-read measure of fatty liver disease), and none is a marker
 of ageing. Read with no filter, the database listed 238 projects, 107 of them in the biomarker
-programme, and none names ageing, a biological-age clock or a protein panel for ageing. The only
+program, and none names ageing, a biological-age clock or a protein panel for ageing. The only
 entries that name ageing at all are three measures of muscle loss and physical function (a short
 physical performance test put forward by the Alliance for Aging Research, a physical-functioning
 question bank in sarcopenia, and a wearable belt in sarcopenia); the regulator accepted each for the
 next step, none is qualified, and none is a marker of ageing as such. The European regulator's own
 list was read on 2026-10-17 and has no ageing marker.
-Added 2026-11-27: three public records of 2026 say where the regulator stands, and none changes the stage. On 2026-05-18 a working group convened by ARPA-H, the United States government's health research agency, sent the regulator its recommendations for measuring a person's physical and mental capacity in five parts as an outcome in trials of treatments for ageing; the document says it does not claim that the measure is a validated stand-in for death or disability (https://arpa-h.gov/sites/default/files/2026-05/Consensus%20Statement%20to%20the%20FDA.pdf). On 2026-05-27 the Reagan-Udall Foundation for the FDA, with ARPA-H and XPRIZE Healthspan, held a public meeting called 'Affecting the Aging Trajectory' (https://www.reaganudall.org/news-and-events/events/affecting-aging-trajectory-regulatory-constructs-gerotherapeutic-drug). Its summary of July 2026 records that 'no aging biomarker has achieved validated or reasonably likely surrogate endpoint status', and that officials pointed companies to the existing routes, among them the programme for qualifying markers (https://reaganudall.org/sites/default/files/2026-07/073126_Affecting%20the%20Aging%20Trajectory%20Public%20Meeting%20Summary.pdf). On 2026-10-01, at a conference in Boston, the regulator's chief scientist said ageing and longevity will be one of the topics in its next list of research priorities, with a tentative release in its 2027 financial year (Lifespan.io, 2026-10-02, https://www.lifespan.io/news/fda-leaders-name-longevity-a-priority-at-ardd/).
+Added 2026-11-27: three public records of 2026 say where the regulator stands, and none changes the stage. On 2026-05-18 a working group convened by ARPA-H, the United States government's health research agency, sent the regulator its recommendations for measuring a person's physical and mental capacity in five parts as an outcome in trials of treatments for ageing; the document says it does not claim that the measure is a validated stand-in for death or disability (https://arpa-h.gov/sites/default/files/2026-05/Consensus%20Statement%20to%20the%20FDA.pdf). On 2026-05-27 the Reagan-Udall Foundation for the FDA, with ARPA-H and XPRIZE Healthspan, held a public meeting called 'Affecting the Aging Trajectory' (https://www.reaganudall.org/news-and-events/events/affecting-aging-trajectory-regulatory-constructs-gerotherapeutic-drug). Its summary of July 2026 records that 'no aging biomarker has achieved validated or reasonably likely surrogate endpoint status', and that officials pointed companies to the existing routes, among them the program for qualifying markers (https://reaganudall.org/sites/default/files/2026-07/073126_Affecting%20the%20Aging%20Trajectory%20Public%20Meeting%20Summary.pdf). On 2026-10-01, at a conference in Boston, the regulator's chief scientist said ageing and longevity will be one of the topics in its next list of research priorities, with a tentative release in its 2027 financial year (Lifespan.io, 2026-10-02, https://www.lifespan.io/news/fda-leaders-name-longevity-a-priority-at-ardd/).
 """
 
 [estimate]
@@ -94,3 +94,10 @@ old = "(nothing; text added at the end of the notes)"
 new = "Added 2026-11-27: three public records of 2026 say where the regulator stands, and none changes the stage. On 2026-05-18 a working group convened by ARPA-H, the United States government's health research agency, sent the regulator its recommendations for measuring a person's physical and mental capacity in five parts as an outcome in trials of treatments for ageing; the document says it does not claim that the measure is a validated stand-in for death or disability (https://arpa-h.gov/sites/default/files/2026-05/Consensus%20Statement%20to%20the%20FDA.pdf). On 2026-05-27 the Reagan-Udall Foundation for the FDA, with ARPA-H and XPRIZE Healthspan, held a public meeting called 'Affecting the Aging Trajectory' (https://www.reaganudall.org/news-and-events/events/affecting-aging-trajectory-regulatory-constructs-gerotherapeutic-drug). Its summary of July 2026 records that 'no aging biomarker has achieved validated or reasonably likely surrogate endpoint status', and that officials pointed companies to the existing routes, among them the programme for qualifying markers (https://reaganudall.org/sites/default/files/2026-07/073126_Affecting%20the%20Aging%20Trajectory%20Public%20Meeting%20Summary.pdf). On 2026-10-01, at a conference in Boston, the regulator's chief scientist said ageing and longevity will be one of the topics in its next list of research priorities, with a tentative release in its 2027 financial year (Lifespan.io, 2026-10-02, https://www.lifespan.io/news/fda-leaders-name-longevity-a-priority-at-ardd/)."
 why = "An older question from the weekly readings, checked against its sources on 2026-11-27: a working group's recommendations of 2026-05-18, a public meeting of 2026-05-27 and the regulator's statement of 2026-10-01 were missing from the notes. No stage or year changed."
 publication = "reagan-udall-foundation-2026"
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A regulator's formal programme qualifies a marker of ageing (a clock, a protein panel, a\nfunctional measure) as a stand-in for the outcome a trial would otherwise wait for (what the\nregulators call a surrogate endpoint), so that a trial can be designed to move it and an\napproval can rest on that, in the regulator's own published record; that is the clinic rung for\nthis leaf. The first-human rung is reached when a regulator agrees in writing, in a registered\ntrial's record, to a marker of ageing as the trial's main measure, before the trial runs.\nThere is no animal rung for a regulatory act, and the idea-only rung means neither has happened."
+new = "A regulator's formal program qualifies a marker of ageing (a clock, a protein panel, a\nfunctional measure) as a stand-in for the outcome a trial would otherwise wait for (what the\nregulators call a surrogate endpoint), so that a trial can be designed to move it and an\napproval can rest on that, in the regulator's own published record; that is the clinic rung for\nthis leaf. The first-human rung is reached when a regulator agrees in writing, in a registered\ntrial's record, to a marker of ageing as the trial's main measure, before the trial runs.\nThere is no animal rung for a regulatory act, and the idea-only rung means neither has happened."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

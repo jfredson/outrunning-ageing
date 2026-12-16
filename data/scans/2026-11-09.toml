@@ -16,7 +16,7 @@ claims_read = 31
 experiments_read = 9
 searches = 311
 summary = """
-The weekly reading run by the scheduled task on 2026-11-09, covering 2026-11-02 to 2026-11-09 and so overlapping the last reading by a week. Every one of the 45 treatments, 31 claims and 9 self-experiments was read. Nothing moved a rung. Five publications were logged: a Nature Aging mouse paper (2026-11-06) that adds a mineral compound as a second kind of aged-cell-clearing drug; a newly posted registry entry for a finished fisetin trial in 82 people (2026-11-05); a Cell Stem Cell paper (2026-11-05) on switching off one gene in human blood stem cells, in cells and mice only; the 48-month follow-up of the vutrisiran heart trial in Circulation (2026-11-03); and a newly posted registry entry for a planned gut-microbe capsule trial against biological ageing (2026-11-03). One item is flagged: the full results of the ZEUS trial of ziltivekimab, reported on 2026-11-07, found no benefit on heart attacks, strokes or cardiovascular deaths, which bears on that treatment's estimate towards later. The other 79 were quiet. Other news of the week that matched no record: the Alzheimer's meeting CTAD opened with previews of five-year lecanemab data and tau drugs (the data itself was not out), a free personal longevity assistant from Insilico built with David Sinclair, and a 500-person six-month biological-age contest.
+The weekly reading run by the scheduled task on 2026-11-09, covering 2026-11-02 to 2026-11-09 and so overlapping the last reading by a week. Every one of the 45 treatments, 31 claims and 9 self-experiments was read. Nothing moved a rung. Five publications were logged: a Nature Aging mouse paper (2026-11-06) that adds a mineral compound as a second kind of aged-cell-clearing drug; a newly posted registry entry for a finished fisetin trial in 82 people (2026-11-05); a Cell Stem Cell paper (2026-11-05) on switching off one gene in human blood stem cells, in cells and mice only; the 48-month follow-up of the vutrisiran heart trial in Circulation (2026-11-03); and a newly posted registry entry for a planned gut-microbe capsule trial against biological ageing (2026-11-03). One item is flagged: the full results of the ZEUS trial of ziltivekimab, reported on 2026-11-07, found no benefit on heart attacks, strokes or cardiovascular deaths, which bears on that treatment's estimate toward later. The other 79 were quiet. Other news of the week that matched no record: the Alzheimer's meeting CTAD opened with previews of five-year lecanemab data and tau drugs (the data itself was not out), a free personal longevity assistant from Insilico built with David Sinclair, and a 500-person six-month biological-age contest.
 """
 limits = """
 Several dozen pages were opened: trial-registry data pages, Europe PMC records, company and trade-press pages and a regulator's page. The newswire sites, the filings site and several company investor pages refused to load, so company results releases outside the trade press were not swept, and the journal page for the ZEUS paper refused too. Only the first 25 of 493 papers dated in the window were read in the field-wide sweep, one helper's paper searches returned nothing readable, the search tool cannot limit results by date, and ten helper readers did the work.
@@ -77,7 +77,7 @@ queries = [
   "Unity Biotechnology OR Rubedo Life Sciences OR Oisin senescent cell drug phase 2 news November 2026",
 ]
 found = """
-A new registry entry, first posted 2026-11-05 by the Steadman Philippon Research Institute, describes a finished randomised trial of fisetin (a plant compound some researchers use to clear aged cells) in 82 people, whose main measure is the change in aged immune cells in blood. It is marked completed (finished 2024-01-30) with no results posted, and it has no placebo group, so it does not meet the test; the results would bear on this entry if they are posted or published. The records held here do not mention it.
+A new registry entry, first posted 2026-11-05 by the Steadman Philippon Research Institute, describes a finished randomized trial of fisetin (a plant compound some researchers use to clear aged cells) in 82 people, whose main measure is the change in aged immune cells in blood. It is marked completed (finished 2024-01-30) with no results posted, and it has no placebo group, so it does not meet the test; the results would bear on this entry if they are posted or published. The records held here do not mention it.
 """
 sources = ["https://clinicaltrials.gov/study/NCT07918261", "https://clinicaltrials.gov/api/v2/studies/NCT07918261"]
 publications = ["steadman-philippon-2026"]
@@ -176,7 +176,7 @@ queries = [
   "chemical cocktail reverses ageing without gene therapy study published November 2026 Nature Aging OR Aging Cell OR Cell",
 ]
 found = """
-No animal report of a drug mix moving an age marker towards youth was dated in the window. The searches returned the 2023 cell-culture work from a Harvard-led team and mouse-cell work from 2024, both before the window and both already outside the animal rung.
+No animal report of a drug mix moving an age marker toward youth was dated in the window. The searches returned the 2023 cell-culture work from a Harvard-led team and mouse-cell work from 2024, both before the window and both already outside the animal rung.
 """
 
 [[item]]
@@ -273,7 +273,7 @@ queries = [
   "tafamidis OR acoramidis OR vutrisiran published trial hospitalisations mortality transthyretin cardiomyopathy journal November 2026",
 ]
 found = """
-A peer-reviewed paper dated 2026-11-03 in Circulation reports the 48-month open-label extension of the vutrisiran heart trial: those on vutrisiran throughout had 37 per cent lower risk of death or a heart event, and of death alone, than those who started it after placebo. It is a follow-up of a drug already approved (March 2025), so the stage does not change. No new approval or uptake figure was dated in the window.
+A peer-reviewed paper dated 2026-11-03 in Circulation reports the 48-month open-label extension of the vutrisiran heart trial: those on vutrisiran throughout had 37 percent lower risk of death or a heart event, and of death alone, than those who started it after placebo. It is a follow-up of a drug already approved (March 2025), so the stage does not change. No new approval or uptake figure was dated in the window.
 """
 sources = ["https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1161/circulationaha.126.080735"]
 publications = ["garcia-pavia-2026"]
@@ -291,7 +291,7 @@ queries = [
   "cataract reversal eye drops trial results news November 2026",
 ]
 found = """
-The searches returned the July 2026 first-patient announcement for the lanosterol-derived drop and trade coverage of it, and an unrelated new registry entry for an adalimumab eye-inflammation trial (2026-11-03). The registry entry for the drop's pilot study (the one the record names) still shows enrolment closed, last updated 2026-08-11, start 2026-02-10, with the drug listed only under its company code, as the record already says; no paper on the drop or on lanosterol in lenses is dated in the window.
+The searches returned the July 2026 first-patient announcement for the lanosterol-derived drop and trade coverage of it, and an unrelated new registry entry for an adalimumab eye-inflammation trial (2026-11-03). The registry entry for the drop's pilot study (the one the record names) still shows enrollment closed, last updated 2026-08-11, start 2026-02-10, with the drug listed only under its company code, as the record already says; no paper on the drop or on lanosterol in lenses is dated in the window.
 """
 
 [[item]]
@@ -323,7 +323,7 @@ queries = [
   "Loyal dog longevity drug STAY study news this week November 2026",
 ]
 found = """
-The United States veterinary regulator's list of announcements (opened 2026-11-10) runs to 2026-11-03 and shows no approval or conditional approval of a drug to extend dogs' lives; its newest items are an emergency authorisation for a screwworm drug in dogs (2026-11-03) and a skin-infection injection approval (2026-10-20). Searches also returned two aggregator pieces claiming a one-year lifespan gain or a conditional approval, neither backed by a regulator or company record, and the January 2026 company releases the record already holds.
+The United States veterinary regulator's list of announcements (opened 2026-11-10) runs to 2026-11-03 and shows no approval or conditional approval of a drug to extend dogs' lives; its newest items are an emergency authorization for a screwworm drug in dogs (2026-11-03) and a skin-infection injection approval (2026-10-20). Searches also returned two aggregator pieces claiming a one-year lifespan gain or a conditional approval, neither backed by a regulator or company record, and the January 2026 company releases the record already holds.
 """
 
 [[item]]
@@ -453,7 +453,7 @@ queries = [
   "blood stem cell ageing myeloid-biased HSC antibody depletion immune rejuvenation Nature OR Blood OR Cell Stem Cell 2026 new study",
 ]
 found = """
-Nothing dated in the window bears on rejuvenating an old animal's blood stem cells. The one paper the dated search returned, in Blood on 2026-11-04, is about expanding adult blood stem cells in a dish using a fetal programme, not about rejuvenating them in an old animal; the web searches returned only the 2024 antibody study already held.
+Nothing dated in the window bears on rejuvenating an old animal's blood stem cells. The one paper the dated search returned, in Blood on 2026-11-04, is about expanding adult blood stem cells in a dish using a fetal program, not about rejuvenating them in an old animal; the web searches returned only the 2024 antibody study already held.
 """
 
 [[item]]
@@ -530,7 +530,7 @@ The full results of the ZEUS trial of ziltivekimab, an antibody against the infl
 """
 sources = ["https://www.hcplive.com/view/ziltivekimab-fails-to-reduce-cardiovascular-events-in-ascvd-and-ckd-zeus", "https://www.healio.com/news/cardiology/20261107/ziltivekimab-cuts-inflammation-but-not-cv-events-in-atherosclerosis-kidney-disease", "https://www.tctmd.com/news/zeus-trial-ziltivekimab-fails-reduce-mace-ascvd-patients"]
 for_john = """
-Bears on the estimate, towards later: the largest test of a drug acting on inflammation alone since 2017 now has its full results reported in a leading journal, and it found no benefit on heart attacks, strokes or cardiovascular deaths. It confirms the second mark against that was recorded from the company announcement, beside the 2025 colchicine trial. The paper (reported as Ridker and colleagues, New England Journal of Medicine, 2026-11-07, DOI 10.1056/NEJMoa2612126) was seen in news reports and a search result only: the journal page refused to open and the Europe PMC database did not list it, so it is not logged yet; the next reading can log it once its page opens. Sources opened: the three news reports listed; not opened: the journal page.
+Bears on the estimate, toward later: the largest test of a drug acting on inflammation alone since 2017 now has its full results reported in a leading journal, and it found no benefit on heart attacks, strokes or cardiovascular deaths. It confirms the second mark against that was recorded from the company announcement, beside the 2025 colchicine trial. The paper (reported as Ridker and colleagues, New England Journal of Medicine, 2026-11-07, DOI 10.1056/NEJMoa2612126) was seen in news reports and a search result only: the journal page refused to open and the Europe PMC database did not list it, so it is not logged yet; the next reading can log it once its page opens. Sources opened: the three news reports listed; not opened: the journal page.
 """
 resolved_on = 2026-11-09
 resolved_by = "Applied in the change to the records on 2026-11-09: I moved the estimate for wide use later, from 2027, 2032 and 2050 to 2028, 2035 and 2055, because the full peer-reviewed report of the ZEUS trial (Ridker and colleagues, New England Journal of Medicine, 2026-11-07) found no benefit; the report is now in the publications log. The journal's page still did not open, so its figures were checked against the lead author's hospital's release and the American College of Cardiology's report. The headline was worked out again and did not move."
@@ -584,7 +584,7 @@ queries = [
   "newswire: fecal microbiota transplant ageing older adults trial November 2026 globenewswire.com businesswire.com prnewswire.com",
 ]
 found = """
-A trial of faecal microbiota capsules to slow biological ageing (LONGEVIBIOME, registry number NCT07912164, sponsor Human Biome S.A.) was first posted on the registry on 2026-11-03. It is a randomised, double-blind, placebo-controlled study of 68 adults aged 45 to 80, status not yet recruiting, estimated start December 2026 and estimated end December 2027, with the main measure a response on the DunedinPACE ageing-pace clock or on inflammation markers. It is a registration only, with no result, so it does not meet the test for the next step; the site's records do not hold it yet. No peer-reviewed report in the week bore on the test.
+A trial of fecal microbiota capsules to slow biological ageing (LONGEVIBIOME, registry number NCT07912164, sponsor Human Biome S.A.) was first posted on the registry on 2026-11-03. It is a randomized, double-blind, placebo-controlled study of 68 adults aged 45 to 80, status not yet recruiting, estimated start December 2026 and estimated end December 2027, with the main measure a response on the DunedinPACE ageing-pace clock or on inflammation markers. It is a registration only, with no result, so it does not meet the test for the next step; the site's records do not hold it yet. No peer-reviewed report in the week bore on the test.
 """
 sources = ["https://clinicaltrials.gov/api/v2/studies/NCT07912164", "https://clinicaltrials.gov/study/NCT07912164"]
 publications = ["human-biome-2026"]
@@ -649,7 +649,7 @@ queries = [
   "randomised placebo-controlled trial slows epigenetic age DunedinPACE results published November 2026",
 ]
 found = """
-No trial result on a clock appeared in the week. The registry's new entry for a faecal microbiota capsule trial (NCT07912164, first posted 2026-11-03, not yet recruiting) names the DunedinPACE clock as a main measure, and a medRxiv preprint (2026-11-04) on buckwheat sprout powder and cognition is not a clock trial report; neither settles anything. The wider search returned only the COSMOS multivitamin paper the record already holds.
+No trial result on a clock appeared in the week. The registry's new entry for a fecal microbiota capsule trial (NCT07912164, first posted 2026-11-03, not yet recruiting) names the DunedinPACE clock as a main measure, and a medRxiv preprint (2026-11-04) on buckwheat sprout powder and cognition is not a clock trial report; neither settles anything. The wider search returned only the COSMOS multivitamin paper the record already holds.
 """
 
 [[item]]
@@ -1091,7 +1091,7 @@ queries = [
   "Sinclair NMN resveratrol personal regimen biological age years younger podcast this week",
 ]
 found = """
-No interview, statement or paper by him about his own regimen dated in the window turned up. The newest item returned was a Modern Wisdom podcast episode summarised on 2026-08-24, outside the window.
+No interview, statement or paper by him about his own regimen dated in the window turned up. The newest item returned was a Modern Wisdom podcast episode summarized on 2026-08-24, outside the window.
 """
 
 [[item]]

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "xellsmart-2026"
+date = "2026-12-07"
+added_on = 2026-12-13
+authors = ["XellSmart Therapeutics"]
+title = "XellSmart's XS411 Receives FDA RMAT Designation, Marking a New Milestone in the Global Clinical Development of iPSC-Derived Cell Therapy for Parkinson's Disease"
+venue = "Company release, PR Newswire (2026-12-07)"
+link = "https://www.prnewswire.com/news-releases/xellsmarts-xs411-receives-fda-rmat-designation-marking-a-new-milestone-in-the-global-clinical-development-of-ipsc-derived-cell-therapy-for-parkinsons-disease-302958860.html"
+finding = """
+XellSmart of Shanghai says the United States regulator gave its dopamine-making cells grown from donor stem cells a designation that speeds review in November 2026. In its first trial, nine people with Parkinson's disease and no comparison group, it reports no serious side effects put down to the cells and an average gain of more than 30 points on the standard movement score; a 30-person second trial finished enrolling in July 2026. A further trial of 40 people with no comparison group was first posted on the trial registry on 2026-12-08. None of this is peer reviewed.
+"""
+leaves = ["cells-grown-from-stem-cells-restore-a-lost-organ-function"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the release on the newswire and the registry entry NCT07981090, read through the registry's data interface.
+"""

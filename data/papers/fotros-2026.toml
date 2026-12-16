@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "fotros-2026"
+date = "2026-12-10"
+added_on = 2026-12-13
+authors = ["D. Fotros", "H. Sakhdari", "A. C. Shin"]
+title = "Reassessing the Association of Metformin with Biological Aging and Survival: Evidence from US Population Data"
+venue = "Research Square (preprint, not peer reviewed)"
+link = "https://doi.org/10.21203/rs.3.rs-11517952/v1"
+finding = """
+Using United States national survey data from 1999 to 2018, the authors compared 1,343 people with diabetes taking metformin alone with 663 taking an older class of diabetes pill. The crude halving of the death rate on metformin (hazard ratio 0.50) shrank to 0.89, with a range of 0.68 to 1.17 that includes no effect, once the two groups were weighted to be comparable, and the younger measured biological age largely went away; telomere length and DNA-based age readings did not differ. The authors conclude that the findings do not support a robust anti-ageing effect of metformin itself in people.
+"""
+leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the abstract in the Europe PMC paper database and the Crossref record, which give the authors and the posting date; the preprint server's own page showed only its title.
+"""

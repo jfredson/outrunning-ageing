@@ -14,7 +14,7 @@ cell, but switched on for only two days in every seven so that cells reset part 
 losing their identity. In mice bred to age fast (the LAKI progeria model) the cycling treatment
 reduced the signs of ageing in several tissues and lengthened life; in normally aged mice it
 improved the repair of muscle and pancreas after injury. The first demonstration that partial
-reprogramming can be done in a living animal without killing it with tumours."""
+reprogramming can be done in a living animal without killing it with tumors."""
 leaves = ["partially-resetting-cells-reverses-ageing-in-an-animal"]
 branches = ["cell-settings"]
 moved_range = false

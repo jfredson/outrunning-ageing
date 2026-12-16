@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-13 under the weekly reading of 2026-12-13.
+
+id = "aspen-neuroscience-2026"
+date = "2026-12-10"
+added_on = 2026-12-13
+authors = ["Aspen Neuroscience"]
+title = "Aspen Neuroscience Reports Third Quarter 2026 Financial Results and Provides Business Update"
+venue = "Company release, filed with the United States Securities and Exchange Commission on form 8-K (2026-12-10)"
+link = "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm"
+finding = """
+Aspen Neuroscience, newly listed after raising about 146.7 million dollars, says 15 people with Parkinson's disease have had nerve cells grown from their own stem cells in an open trial with no comparison group, with no need for anti-rejection drugs and gains at 18 and 24 months by its own measures. It expects to treat the first patient in a late-stage trial that could support approval in the second half of 2027.
+"""
+leaves = ["cells-grown-from-stem-cells-restore-a-lost-organ-function"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-13 from the release as filed with the Securities and Exchange Commission; the newswire copy refused.
+"""

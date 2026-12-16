@@ -223,7 +223,7 @@ queries = [
   "Loyal LOY-002 FDA Center for Veterinary Medicine conditional approval dog lifespan press release November 2026",
   "dog longevity drug news this week Loyal STAY study",
 ]
-found = """No result turned up for the window. The searches returned Loyal's February 2025 release on the effectiveness section, trade coverage of the safety section, and older enrolment coverage of the large trial; none reports a conditional approval."""
+found = """No result turned up for the window. The searches returned Loyal's February 2025 release on the effectiveness section, trade coverage of the safety section, and older enrollment coverage of the large trial; none reports a conditional approval."""
 
 [[item]]
 leaf = "a-drug-renews-the-cells-power-plants-and-improves-muscle-in-older-people"
@@ -381,7 +381,7 @@ queries = [
   "therapeutic plasma exchange ageing randomized trial Aging Cell OR ClinicalTrials.gov Circulate OR Alkahest November 2026",
   "plasma exchange anti-ageing biological age study new results this week",
 ]
-found = """No result dated in the window turned up. The searches returned the 2025 Aging Cell trial from the Buck Institute and Circulate Health (already held) and a registry entry for a further randomised plasma-exchange trial whose status was not checked."""
+found = """No result dated in the window turned up. The searches returned the 2025 Aging Cell trial from the Buck Institute and Circulate Health (already held) and a registry entry for a further randomized plasma-exchange trial whose status was not checked."""
 
 [[item]]
 leaf = "young-blood-rejuvenates-an-old-animal"

@@ -1,6 +1,6 @@
 # Record schema and data format
 
-Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and **PROPOSED, not yet ruled**: Claude proposed the layout below with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", per the ground rule John set on 2026-09-08. Until John rules, this document is what `scripts/compute.py validate` enforces, and every choice in it is open to him. Three choices depart from the kickoff document and say why (decisions 2, 4 and 11). A change to the layout is a new proposal, made the same way.
+Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and proposed by Claude, with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", per the ground rule John set on 2026-09-08. **John accepted all of it on 2026-10-16**, and later additions are dated where they fall. This document is what `scripts/compute.py validate` enforces. Three choices depart from the kickoff document and say why (decisions 2, 4 and 11). A change to the layout is a new proposal, made the same way.
 
 The shape is The Quiet Galaxy's (`quiet-galaxy/docs/record-schema.md`, ruled by John 2026-10-16): one TOML file per record, ids that are also public addresses and are never renamed, world dates as text and project dates as TOML dates, top-level fields before tables, unknown fields refused, a retired-ids list, and a verify list on every record. The stage ladder is The Upgrade Tree's (`upgrade-tree/docs/upgrade-schema.md`), keys and all, so the two records can point at each other.
 
@@ -59,7 +59,7 @@ TOML, one file per record, read by Python's standard library (`tomllib`, present
 
 John ruled on 2026-10-18 that anything on the public site is a public version of the internal record: git keeps the raw text, and the site shows only what has passed through a presentation he has discussed. Most of a record's text is printed on a page as it stands, so the record's prose is written for the visitor from the start.
 
-**Who it is for.** Every line of prose the site prints is written for a visitor who has never seen the repository, the procedures or the conversations behind them. That covers every record's `notes`; a leaf's revision reasons (`why`) and its estimate's reasoning; a claim's `verdict_why`; a publication's `finding`; and a reading's `summary`, `limits`, later notes, and each item's `found`, `for_john`, `resolved_by`, `search_short` and `reused` lines. Plain words, UK spelling, no em dashes, absolute dates.
+**Who it is for.** Every line of prose the site prints is written for a visitor who has never seen the repository, the procedures or the conversations behind them. That covers every record's `notes`; a leaf's revision reasons (`why`) and its estimate's reasoning; a claim's `verdict_why`; a publication's `finding`; and a reading's `summary`, `limits`, later notes, and each item's `found`, `for_john`, `resolved_by`, `search_short` and `reused` lines. Plain words, American spelling (but "ageing"), no em dashes, absolute dates.
 
 **What it may not contain.** No internal names: not "leaf", "node", "trunk", "scan", "ledger", "schema", "settler", "session", "batch", "first pass" or "the master session". No file names or paths (`docs/…`, `data/…`, `CHANGELOG.md`), no field names (`stage_record`, `verify`, `for_john`, `estimate.rung…`), no record ids (`grifols-2026`, `hickson-2019`), no ladder keys (`in-clinical-use`; write "in clinical use"), no commit codes, no numbered references to a document the visitor cannot see ("item 13", "decision 19", "the rulings document"), and no all-capital markers ("FOR JOHN", "RULED").
 
@@ -72,7 +72,7 @@ John ruled on 2026-10-18 that anything on the public site is a public version of
 - A fact not yet checked: "not yet checked against a source", not "in the verify list".
 - A dated change to the records: "the change to the records on 2026-10-17", not a changelog entry or a commit.
 
-**What stays exactly as it is.** Every fact, date, number, name, quotation and source. A rewrite changes wording and never a fact. The search queries are printed as they were run, because logging every search is the family's transparency rule (tracker pattern, rule 5.4); a `reused` line still quotes its search exactly as written in `queries`, which the validator checks, and names the other record in words. A revision's `old` and `new` are the record of what a field held, and stay as written; the site prints them for a stage, a date, a link or a year, and for a changed paragraph says only that the paragraph changed, beside the reason. A `test` is never edited once published, so a ladder key written into one ("the first-human rung") is shown by the site in words; four tests written before this rule still say "leaf", and only John can rule on rewording a test.
+**What stays exactly as it is.** Every fact, date, number, name, quotation and source. A rewrite changes wording and never a fact. The search queries are printed as they were run, because logging every search is the family's transparency rule (tracker pattern, rule 5.4); a `reused` line still quotes its search exactly as written in `queries`, which the validator checks, and names the other record in words. A revision's `old` and `new` are the record of what a field held, and stay as written; the site prints them for a stage, a date, a link or a year, and for a changed paragraph says only that the paragraph changed, beside the reason. A `test` is never edited once published, so a ladder key written into one ("the first-human rung") is shown by the site in words; four tests written before this rule still say "leaf", and only John can rule on rewording a test. A change of spelling alone is not a rewording: on 2026-12-13 John approved respelling six tests from British to American, each with a dated revision saying no meaning changed, and any later spelling-only change follows the same route.
 
 The existing notes, reasons and reading lines were rewritten once in this voice on 2026-10-18, wording only, with git keeping the text as first written. That includes the two readings of 2026-10-17 and 2026-10-18, which are otherwise written once and never edited; the queries, verdicts, sources and counts in them did not change.
 
@@ -136,7 +136,7 @@ Eight `[[branch]]` tables, in order. The eight keys are fixed in the script; a f
 | `name` | yes | Plain-language name that says what happens, not what it is called: "A drug clears aged cells from a person", not "senolytic therapy". |
 | `branch` | yes | One of the eight branch keys. |
 | `description` | yes | Two to four sentences: what this is and why it is on the tree, for a reader who has never heard of it. |
-| `test` | yes | What would count as this having happened, written so that two readers agree. Swallowing the pill is not the leaf; the result is. The site calls this "what would count". Never edited once a stage or an estimate has been published against it; a leaf that needs a different test is retired and replaced (tracker pattern, rule 3.1). |
+| `test` | yes | What would count as this having happened, written so that two readers agree. Swallowing the pill is not the leaf; the result is. The site calls this "what would count". Never edited once a stage or an estimate has been published against it; a leaf that needs a different test is retired and replaced (tracker pattern, rule 3.1). The one exception is a change of spelling alone, with a dated `[[revision]]` (approved by John on 2026-12-13). |
 | `settler` | yes | Who or what settles the test: the peer-reviewed report, the regulator's approval record, the trial registry. "Common knowledge" and a press release are not settlers. |
 | `stage` | yes | One of the five ladder keys. |
 | `stage_reached_on` | unless idea-only | When the current stage was reached, as text: a year, year-month or full date. |
@@ -153,7 +153,7 @@ Eight `[[branch]]` tables, in order. The eight keys are fixed in the script; a f
 | `[[revision]]` | no | One per change to any field after the file's first commit, newest last. Fields: `date` (TOML date), `field`, `old`, `new`, `why` (all yes), `publication` (no; an id that must exist). A stage change and an estimate change always get one. |
 | `verify`, `notes`, `example` | no | As above. |
 
-### How a leaf's state feeds the headline (proposed)
+### How a leaf's state feeds the headline (ruled 2026-10-16)
 
 The computation needs one thing from every tracked leaf: the year it reaches `in-clinical-use`. The state supplies it two ways:
 
@@ -499,7 +499,7 @@ Raised by the session that built the story page's "what changed" section on 2026
 
 ## Known simplifications
 
-- **The headline's parameters are in `docs/method.md`**, proposed with confidence and alternatives and not yet ruled: the triangle draw, the lag from the clinic to ordinary people, the fixed dates 2050 and 2100, the number of runs, the seed, and the readiness rule for `run`.
+- **The headline's parameters are in `docs/method.md`**, proposed with confidence and alternatives and accepted by John on 2026-10-16: the triangle draw, the lag from the clinic to ordinary people, the fixed dates 2050 and 2100, the number of runs, the seed, and the readiness rule for `run`.
 - **The estimate is set by hand with a written reason**, not computed from the publications. That is deliberate: the reason is the arguable part.
 - **A reading covers what it covers.** The validator does not insist that every tracked leaf, claim or self-experiment was read, for the reason given under the scan record.
 - **The sibling check is a weekly-reading procedure**, not a validator rule, for the reason in decision 7; the validator checks only that the sibling's stage, when written, is a rung on the ladder.

@@ -32,11 +32,11 @@ notes = """
 This is a different thing from the mitochondrial replacement used in fertility clinics (a donor's
 mitochondria put into an egg), which is reproduction, not repair, and is not on this site. This
 entry's hard problem is that injected mitochondria do not last; whether they help by being taken
-up or by signalling is still argued.
+up or by signaling is still argued.
 Added 2026-10-17, after checking the trial registry and the journals: transplantation of mitochondria
 has been registered or reported in stroke (University of Washington, registry entry NCT04998357,
 recruiting), in people on heart-lung support after reduced blood flow (Boston Children's Hospital,
-registry entry NCT02851758, recruiting), in heart attack (a randomised, triple-blind trial of 30
+registry entry NCT02851758, recruiting), in heart attack (a randomized, triple-blind trial of 30
 people in Iran, reported in the International Journal of Cardiology on 2024-06-04,
 https://doi.org/10.1016/j.ijcard.2024.132227) and in a muscle disease, polymyositis and
 dermatomyositis (nine people in Korea, Annals of the Rheumatic Diseases, 2025-01-31,
@@ -57,11 +57,11 @@ set_on = 2026-10-16
 why = """
 Several early trials were running in 2026 with no controlled result; the likely year assumes
 one in heart surgery or stroke reports positive around 2033 and an approval for that setting
-follows in the mid 2040s. The earliest assumes a fast route through paediatric heart surgery,
+follows in the mid 2040s. The earliest assumes a fast route through pediatric heart surgery,
 where the procedure began; the latest allows for the transplanted organelles never being shown to
 do more than a signal, and the treatment resting at first human.
 [Note 2026-10-17, from checking the journals: the first sentence above is out of date. A small
-randomised trial in heart attack (30 people, Iran, reported 2024-06-04) has reported a controlled
+randomized trial in heart attack (30 people, Iran, reported 2024-06-04) has reported a controlled
 result, a slightly larger gain in the heart's pumping and a significant gain in exercise capacity
 within 40 days. It is small, from one country and not yet repeated. The years are unchanged; I may
 want to weigh whether it moves the earliest year (2033).]"""

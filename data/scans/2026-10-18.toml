@@ -33,7 +33,7 @@ queries = [
   "senolytic placebo-controlled trial results published October 2026",
   "Unity Biotechnology OR Rubedo OR Deciduous senolytic company announcement October 2026",
 ]
-found = """Nothing dated 2026-10-11 to 2026-10-18 bears on the test. The only controlled result found is the Amsterdam liver trial of 2026-10-01 (31 people, 47 per cent against 7 per cent), which the record already holds, and no 2026 news of the eye drug UBX1325, Unity Biotechnology, or any regulator's approval of a drug of this class turned up. The Nature Metabolism page itself would not open from here (it redirected to a sign-in), so the liver figures rest on the search summary, as before."""
+found = """Nothing dated 2026-10-11 to 2026-10-18 bears on the test. The only controlled result found is the Amsterdam liver trial of 2026-10-01 (31 people, 47 percent against 7 percent), which the record already holds, and no 2026 news of the eye drug UBX1325, Unity Biotechnology, or any regulator's approval of a drug of this class turned up. The Nature Metabolism page itself would not open from here (it redirected to a sign-in), so the liver figures rest on the search summary, as before."""
 
 [[item]]
 leaf = "aged-cell-clearing-drug-relieves-knee-arthritis"
@@ -42,13 +42,13 @@ queries = [
   "fisetin OR UBX0101 knee osteoarthritis senolytic trial results 2026",
   "senolytic knee osteoarthritis phase 2 news week of 2026-10-11",
 ]
-found = """Nothing in the window meets the test, but one older journal record the notes do not name came up. The journal Osteoarthritis and Cartilage carries a results paper from a randomised, placebo-controlled trial of the plant compound fisetin in knee osteoarthritis (74 people; registry number NCT04770064, the trial called ROPE), which by the search summary found no significant benefit on pain, function or cartilage health at the dose and schedule tried. I could not open the page (the publisher refused the request), so authors, date and exact wording are unchecked; the reading of 2026-10-17 saw the same trial only through a retailer's page and called it quiet. The Steadman Philippon fisetin-and-losartan trial (a phase 1 and 2 listing) shows no result."""
+found = """Nothing in the window meets the test, but one older journal record the notes do not name came up. The journal Osteoarthritis and Cartilage carries a results paper from a randomized, placebo-controlled trial of the plant compound fisetin in knee osteoarthritis (74 people; registry number NCT04770064, the trial called ROPE), which by the search summary found no significant benefit on pain, function or cartilage health at the dose and schedule tried. I could not open the page (the publisher refused the request), so authors, date and exact wording are unchecked; the reading of 2026-10-17 saw the same trial only through a retailer's page and called it quiet. The Steadman Philippon fisetin-and-losartan trial (a phase 1 and 2 listing) shows no result."""
 sources = [
   "https://www.oarsijournal.com/article/S1063-4584(25)00692-2/fulltext",
   "https://clinicaltrials.gov/study/NCT04770064",
   "https://www.withpower.com/trial/phase-2-osteoarthritis-knee-4-2021-54a91",
 ]
-for_john = """The change I would make: add a sentence to the notes that a second randomised placebo-controlled fisetin trial in knee osteoarthritis (registry number NCT04770064, 74 people, results in Osteoarthritis and Cartilage) found no benefit, so the only fisetin trial named there (safety as its main measure) is not the only one; the stage and years would not change, because a null result does not move the treatment, though it bears on the estimate's idea that an oral drug could report positive by 2028. Not mine to make because it is a record older than the window that the entry of 2026-10-16 missed, I could not open the journal page to confirm citation, date or result, and the notes and the publications log are the author's. First raised as a quiet aside on 2026-10-17; now seen as a journal record."""
+for_john = """The change I would make: add a sentence to the notes that a second randomized placebo-controlled fisetin trial in knee osteoarthritis (registry number NCT04770064, 74 people, results in Osteoarthritis and Cartilage) found no benefit, so the only fisetin trial named there (safety as its main measure) is not the only one; the stage and years would not change, because a null result does not move the treatment, though it bears on the estimate's idea that an oral drug could report positive by 2028. Not mine to make because it is a record older than the window that the entry of 2026-10-16 missed, I could not open the journal page to confirm citation, date or result, and the notes and the publications log are the author's. First raised as a quiet aside on 2026-10-17; now seen as a journal record."""
 resolved_on = 2026-10-18
 resolved_by = "Dealt with in the change to the records on 2026-10-18 and applied in corrected form: the registry's data interface shows the registry number NCT04770064 (ROPE) withdrawn with no one enrolled, so there is no second trial; the 74-person null result belongs to the trial the notes already name, whose posted results are now in the notes and logged in the publications log (the trial's registry entry with results posted, from the Steadman Philippon Research Institute, 2024)."
 
@@ -99,7 +99,7 @@ queries = [
   "Intellia nex-z HLA genotyping finding liver injury FDA enrolment 2026",
   "Intellia Therapeutics news October 2026 gene editing FDA lonvo-z BLA accepted OR nex-z",
 ]
-found = """Nothing dated in the window moves the treatment, but two things before the window are not in the record. First, I opened Intellia's own release of 2026-08-06 (second-quarter results): it says an analysis of more than 600 trial samples tied the highest liver-enzyme rises to patients carrying one particular immune-gene variant (an HLA allele, not named), that the company is discussing it with the regulator, and that it will give genotyping results to trial doctors and patients; enrolment in both late-stage trials has restarted. Second, by trade summaries not checked against a company release, the regulator accepted on 2026-09-08 (priority review, decision date 2027-03-10) the company's licence application for a different in-body editor, lonvo-z, for hereditary angioedema, which is neither an age-related disease nor a disease of DNA damage."""
+found = """Nothing dated in the window moves the treatment, but two things before the window are not in the record. First, I opened Intellia's own release of 2026-08-06 (second-quarter results): it says an analysis of more than 600 trial samples tied the highest liver-enzyme rises to patients carrying one particular immune-gene variant (an HLA allele, not named), that the company is discussing it with the regulator, and that it will give genotyping results to trial doctors and patients; enrollment in both late-stage trials has restarted. Second, by trade summaries not checked against a company release, the regulator accepted on 2026-09-08 (priority review, decision date 2027-03-10) the company's license application for a different in-body editor, lonvo-z, for hereditary angioedema, which is neither an age-related disease nor a disease of DNA damage."""
 sources = [
   "https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-second-quarter-2026-financial",
   "https://www.cgtlive.com/view/lonvo-z-advances-toward-approval-first-in-vivo-crispr-therapy-hereditary-angioedema",
@@ -135,7 +135,7 @@ queries = [
   "Hutchinson-Gilford progeria gene editing news October 2026",
   "progeria base editor clinical trial IND first child dosed 2026 Progeria Research Foundation",
 ]
-found = """Nothing in the window meets the test. A Duke paper in Science Advances (published 2026-10-07, four days before the window; page read through a news write-up dated 2026-10-12) corrected the progeria mutation in about 90 per cent of cells in human lab-grown blood vessels and restored several but not all features, which is a laboratory model and not a living animal or a person. No report of a first child treated or a regulator filing for a progeria base editor was found; the Progeria Research Foundation announced a manufacturing partnership on 2026-03-03 and says only that a therapy is being advanced."""
+found = """Nothing in the window meets the test. A Duke paper in Science Advances (published 2026-10-07, four days before the window; page read through a news write-up dated 2026-10-12) corrected the progeria mutation in about 90 percent of cells in human lab-grown blood vessels and restored several but not all features, which is a laboratory model and not a living animal or a person. No report of a first child treated or a regulator filing for a progeria base editor was found; the Progeria Research Foundation announced a manufacturing partnership on 2026-03-03 and says only that a therapy is being advanced."""
 
 [[item]]
 leaf = "a-cells-settings-are-rewritten-at-one-gene-in-a-person"
@@ -218,7 +218,7 @@ queries = [
   "transthyretin amyloid cardiomyopathy FDA OR EMA approval OR trial results October 2026",
   "ATTR-CM patients treated tafamidis Vyndamax sales Pfizer OR acoramidis Attruby BridgeBio uptake 2026"
 ]
-found = """Nothing in the window. Sales and prescription-share figures seen (Pfizer's claim of about 75 per cent of prescriptions, BridgeBio's second-quarter 2026 figures via conference summaries) are company-reported, undated to the window and not a count of eligible people treated, so they do not meet the wide-use test."""
+found = """Nothing in the window. Sales and prescription-share figures seen (Pfizer's claim of about 75 percent of prescriptions, BridgeBio's second-quarter 2026 figures via conference summaries) are company-reported, undated to the window and not a count of eligible people treated, so they do not meet the wide-use test."""
 
 [[item]]
 leaf = "eye-drops-dissolve-the-clouded-protein-of-a-cataract"
@@ -230,7 +230,7 @@ found = """Nothing dated 2026-10-11 to 2026-10-18 bears on the test: no animal r
 leaf = "a-drug-adds-healthy-years-to-a-life"
 verdict = "quiet"
 queries = ["TAME trial metformin aging launch first participants announced", "VITAL-H healthspan trial NIA dapagliflozin rapamycin older adults launch"]
-found = """Nothing in the window: no trial reporting longer life or longer disease-free life in people, and no regulator's step. Searches returned only older planning material: the 2024 design coverage of the metformin trial, and the spring 2026 reports that the three-drug healthspan trial led from San Antonio (funded by the United States ARPA-H agency, 726 adults in their 60s) was still awaiting ethics approval, with enrolment not confirmed."""
+found = """Nothing in the window: no trial reporting longer life or longer disease-free life in people, and no regulator's step. Searches returned only older planning material: the 2024 design coverage of the metformin trial, and the spring 2026 reports that the three-drug healthspan trial led from San Antonio (funded by the United States ARPA-H agency, 726 adults in their 60s) was still awaiting ethics approval, with enrollment not confirmed."""
 sibling_stage = "shown-in-animals"
 sibling_agrees = true
 
@@ -280,7 +280,7 @@ found = """Nothing in the window: no new controlled trial of an mTOR drug at an 
 leaf = "a-human-organ-is-grown-inside-an-animal"
 verdict = "quiet"
 queries = ["human organ grown in pig chimera born animal peer-reviewed 2026", "pig embryos human cells kidney liver chimera news week of October 12 2026", "Nature OR Science OR Cell chimeric pig human cells organ 2026 Izpisua Belmonte OR Nakauchi OR Wu human-pig chimera"]
-found = """Nothing in the window. The searches returned only the 2023 Guangzhou humanised-kidney embryos (stopped at 25 to 28 days), the 2017 Salk chimera paper and the 2025 conference report of beating part-human hearts in pig embryos at 21 days, all already known to the record or below the animal rung (no animal born with a working mostly-human organ)."""
+found = """Nothing in the window. The searches returned only the 2023 Guangzhou humanized-kidney embryos (stopped at 25 to 28 days), the 2017 Salk chimera paper and the 2025 conference report of beating part-human hearts in pig embryos at 21 days, all already known to the record or below the animal rung (no animal born with a working mostly-human organ)."""
 
 [[item]]
 leaf = "a-persons-own-cells-are-grown-to-rebuild-a-worn-joint-surface"
@@ -304,7 +304,7 @@ found = """Nothing in the window. No filing for approval of zimislecel has been 
 leaf = "heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart"
 verdict = "flagged"
 queries = ["engineered heart muscle patch Zimmermann Göttingen Repairon New England Journal of Medicine heart failure", "stem cell derived heart cells transplanted patients heart failure Japan OR China OR US trial news October 2026"]
-found = """Nothing new in the window. But the record gives the New England Journal of Medicine report (Zimmermann and colleagues, Stem-Cell-Derived Biologic Ventricular Assist Tissue in Heart Failure, volume 394, issue 20, pages 1991-2001) as 2026-05-27, while search results (and the 2026-10-17 reading) give 2026-05-28, and the Göttingen centre's release is dated 2026-05-29. The same results say the first 16 people given the highest dose were analysed, where the record says 12 who had reached the three-month check. I could not open the journal page (access refused), so I cannot say which is right."""
+found = """Nothing new in the window. But the record gives the New England Journal of Medicine report (Zimmermann and colleagues, Stem-Cell-Derived Biologic Ventricular Assist Tissue in Heart Failure, volume 394, issue 20, pages 1991-2001) as 2026-05-27, while search results (and the 2026-10-17 reading) give 2026-05-28, and the Göttingen center's release is dated 2026-05-29. The same results say the first 16 people given the highest dose were analyzed, where the record says 12 who had reached the three-month check. I could not open the journal page (access refused), so I cannot say which is right."""
 sources = ["https://dzhk.de/en/newsroom/news/latest-news/article/new-hope-for-severe-heart-failure-heart-patch-shows-clinical-efficacy", "https://hospimedica.com/surgical-techniques/articles/294810975/bioengineered-heart-patch-improves-cardiac-function-in-advanced-heart-failure.html"]
 for_john = """Check the record's description against the journal page (doi 10.1056/NEJMoa2513525): the date it gives (2026-05-27 against 2026-05-28 elsewhere), and whether the highest-dose group at the three-month check was 12 or 16 people. I would correct the description once someone has read the paper itself; not mine to change from press and abstract-level sources. Neither affects the stage or the years."""
 resolved_on = 2026-10-18
@@ -330,11 +330,11 @@ sibling_agrees = true
 leaf = "an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"
 verdict = "flagged"
 queries = ["colchicine cardiovascular prevention guideline OR uptake OR trial news October 2026", "ziltivekimab ZEUS full results presentation OR publication ESC OR AHA 2026"]
-found = """Nothing dated in the window. But a record older than the window bears on the wide-use rung and the record does not carry it: Germany's Federal Joint Committee resolved on 2026-08-20 that low-dose colchicine, after a recent heart attack, has a hint of a minor added benefit over optimised standard therapy; the notice gives the marketing authorisation as 2025-08-02 and press says it has been on the German market since 2026-03-01. Separately, the full ZEUS results are still unpublished (company says 'later in 2026')."""
+found = """Nothing dated in the window. But a record older than the window bears on the wide-use rung and the record does not carry it: Germany's Federal Joint Committee resolved on 2026-08-20 that low-dose colchicine, after a recent heart attack, has a hint of a minor added benefit over optimized standard therapy; the notice gives the marketing authorization as 2025-08-02 and press says it has been on the German market since 2026-03-01. Separately, the full ZEUS results are still unpublished (company says 'later in 2026')."""
 sources = ["https://www.g-ba.de/downloads/39-1464-7968/2026-08-20_AM-RL-XII_Colchicin_D-1302_EN.pdf", "https://www.healio.com/news/cardiology/20260731/ziltivekimab-reduces-inflammation-not-mace-risk-in-patients-with-atherosclerosis-ckd"]
-for_john = """Consider a dated note that colchicine for the heart is authorised and sold in Germany (authorisation 2025-08-02, benefit assessment 2026-08-20), which bears on the wide-use rung's 'several countries'; I opened the Committee's notice (courtesy translation) but the authorisation itself and uptake figures were not seen. No stage change proposed; the treatment stays in clinical use. Not mine to enter."""
+for_john = """Consider a dated note that colchicine for the heart is authorized and sold in Germany (authorization 2025-08-02, benefit assessment 2026-08-20), which bears on the wide-use rung's 'several countries'; I opened the Committee's notice (courtesy translation) but the authorization itself and uptake figures were not seen. No stage change proposed; the treatment stays in clinical use. Not mine to enter."""
 resolved_on = 2026-10-18
-resolved_by = "Dealt with in the change to the records on 2026-10-18 and applied: the notes carry the Federal Joint Committee's resolution of 2026-08-20 (now in the publications log) as an authorisation and benefit assessment, not as uptake; the unsourced market date was left out."
+resolved_by = "Dealt with in the change to the records on 2026-10-18 and applied: the notes carry the Federal Joint Committee's resolution of 2026-08-20 (now in the publications log) as an authorization and benefit assessment, not as uptake; the unsourced market date was left out."
 
 [[item]]
 leaf = "blocking-one-messenger-protein-makes-old-animals-live-longer"
@@ -414,9 +414,9 @@ found = """Nothing in the window; the bet is due in 2150. Results were older cov
 claim = "barzilai-2022-tame-starts-this-year"
 verdict = "flagged"
 queries = ["TAME trial metformin ClinicalTrials.gov 2026", "Nir Barzilai metformin aging trial funding October 2026"]
-found = """Nothing dated in the window. A review on fightaging.org (2026-08) says no results have been published and, citing a 2025 interview with Barzilai, that the trial is now handled by ARPA-H (the United States government's health research agency); a blog post of 2026 says enrolment is ongoing. Both are secondary, neither page was opened, and the registry was not reached."""
+found = """Nothing dated in the window. A review on fightaging.org (2026-08) says no results have been published and, citing a 2025 interview with Barzilai, that the trial is now handled by ARPA-H (the United States government's health research agency); a blog post of 2026 says enrollment is ongoing. Both are secondary, neither page was opened, and the registry was not reached."""
 sources = ["https://www.fightaging.org/archives/2026/08/a-review-of-the-present-state-of-data-for-metformin-as-a-geroprotective-drug/", "https://www.stackingyears.com/blog/tame-trial-metformin-2026-status-update"]
-for_john = """Lead only, not in the window: two secondary 2026 pages disagree about whether the trial has started (one says enrolment is ongoing, one says on hold, now with ARPA-H). If a primary page (the registry, the American Federation for Aging Research, or the 2025 interview) confirms either, the missed verdict's reasoning in the record of Nir Barzilai's 2022 claim that the trial would start that year would need a note. I would not change the record on press alone; the call on what counts is yours."""
+for_john = """Lead only, not in the window: two secondary 2026 pages disagree about whether the trial has started (one says enrollment is ongoing, one says on hold, now with ARPA-H). If a primary page (the registry, the American Federation for Aging Research, or the 2025 interview) confirms either, the missed verdict's reasoning in the record of Nir Barzilai's 2022 claim that the trial would start that year would need a note. I would not change the record on press alone; the call on what counts is yours."""
 resolved_on = 2026-10-18
 resolved_by = "Declined in the change to the records on 2026-10-18: both pages are secondary and disagree, and the record's primary check of 2026-10-16 stands."
 
@@ -430,7 +430,7 @@ found = """Nothing in the window: no new statement or paper by him was found. Re
 claim = "calico-2013-launch"
 verdict = "flagged"
 queries = ["Calico Life Sciences October 2026", "Calico AbbVie collaboration ended announcement"]
-found = """Nothing dated in the window. Outside it, Endpoints News (via the search summary, page not opened) says a Calico spokesperson confirmed the eleven-year AbbVie partnership had ended and that five assets reached clinical development with more than twenty early programmes remaining; the record says neither company's word on the ending was found. Fierce Biotech and BioSpace repeat the STAT report of 2025-11-12."""
+found = """Nothing dated in the window. Outside it, Endpoints News (via the search summary, page not opened) says a Calico spokesperson confirmed the eleven-year AbbVie partnership had ended and that five assets reached clinical development with more than twenty early programs remaining; the record says neither company's word on the ending was found. Fierce Biotech and BioSpace repeat the STAT report of 2025-11-12."""
 sources = ["https://endpoints.news/?p=549107", "https://www.fiercebiotech.com/biotech/abbvie-cuts-ties-calico-100-scientists-after-11-year-partnership", "https://www.biospace.com/business/abbvie-ends-11-year-relationship-with-calico-lays-off-100"]
 for_john = """Calico's own confirmation (through a spokesperson, to Endpoints News) would be the first word from either company beyond AbbVie's annual report; if the page opens and says so, the notes on the claim made at Calico's launch in 2013 could add it. Press only until opened; the verdict (unfalsifiable) would not change. First flagged 2026-10-17 for the ending itself; the spokesperson line is new material."""
 resolved_on = 2026-10-18
@@ -580,7 +580,7 @@ resolved_by = "Declined in the change to the records on 2026-10-18: the same fin
 claim = "sinclair-2024-dog-supplement"
 verdict = "flagged"
 queries = ["Animal Biosciences dog supplement Sinclair 2026", "NAD senolytic dog ageing study peer-reviewed published NC State Leap Years", "Simon Russell Mondino Olby randomized controlled clinical trial senolytic NAD+ precursor senior dogs Scientific Reports 2024"]
-found = """A peer-reviewed version of the dog study exists, older than the window: Simon and colleagues, Scientific Reports 14:12399, published 2024-05-29 (DOI 10.1038/s41598-024-63031-w), funded by Animal Bioscience. Of 70 dogs (59 analysed at three months), only owner-rated cognition differed between groups (p = 0.02); activity monitors, in-clinic tests, frailty (p = 0.32) and happiness (p = 0.34) did not, the gain was not kept to six months, and all groups improved. The reading of 2026-10-17 said no peer-reviewed version had been seen."""
+found = """A peer-reviewed version of the dog study exists, older than the window: Simon and colleagues, Scientific Reports 14:12399, published 2024-05-29 (DOI 10.1038/s41598-024-63031-w), funded by Animal Bioscience. Of 70 dogs (59 analyzed at three months), only owner-rated cognition differed between groups (p = 0.02); activity monitors, in-clinic tests, frailty (p = 0.32) and happiness (p = 0.34) did not, the gain was not kept to six months, and all groups improved. The reading of 2026-10-17 said no peer-reviewed version had been seen."""
 sources = ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11137034", "https://doi.org/10.1038/s41598-024-63031-w"]
 for_john = """A record older than the window that the earlier reading missed. The verdict missed stands, and the paper supports it: only one of the company's measures (owner-rated cognition) differed, which is narrower than the claim of proven reversal of ageing. Proposed change: replace the record's reference to the study as an unreviewed online posting with this paper and its numbers (and add it to the publications log if it fits). Not mine to decide since it edits the record and the verdict's reasoning."""
 resolved_on = 2026-10-18
@@ -609,12 +609,12 @@ experiment = "bryan-johnson-blueprint"
 verdict = "flagged"
 queries = ["Bryan Johnson Blueprint protocol update blog", "Bryan Johnson news this week October 2026 biological age Don't Die"]
 found = """
-Nothing dated 2026-10-11 to 2026-10-18 was found. But the record does not mention that Bryan Johnson announced on 2026-06-30 (in a post on X, as cited by Wikipedia, which also cites The Independent of 2026-07-06 and the New Zealand Herald of 2026-07-07) that he has an autoimmune disease, which the encyclopaedia page names as autoimmune gastritis. Wikipedia reports he said he would not stop his experiment and that he rejects any link to his regimen; a New York Times piece dated 2026-08-21 is cited for that. Only the encyclopaedia page was opened, not the post or the newspapers."""
+Nothing dated 2026-10-11 to 2026-10-18 was found. But the record does not mention that Bryan Johnson announced on 2026-06-30 (in a post on X, as cited by Wikipedia, which also cites The Independent of 2026-07-06 and the New Zealand Herald of 2026-07-07) that he has an autoimmune disease, which the encyclopedia page names as autoimmune gastritis. Wikipedia reports he said he would not stop his experiment and that he rejects any link to his regimen; a New York Times piece dated 2026-08-21 is cited for that. Only the encyclopedia page was opened, not the post or the newspapers."""
 sources = ["https://en.wikipedia.org/wiki/Bryan_Johnson", "https://biztoc.com/x/38033a278c2d1428"]
 for_john = """
 A record older than the window that the entry missed, seen through press and a secondary page only. I would add a dated line to the paragraph of the Bryan Johnson record that describes what he does, saying that on 2026-06-30 he said in a post that he has an autoimmune disease, once his post or the Independent piece is opened and read; the self-experiment record is for public self-experiments, and this is his own public statement. Not mine to add because it is a statement about a person's health and the page is a secondary source."""
 resolved_on = 2026-10-18
-resolved_by = "Dealt with in the change to the records on 2026-10-18 and applied: the self-experiment's text carries the diagnosis he announced, sourced to the NZ Herald piece published on 2026-07-06 at 22:00 universal time (2026-07-07 in New Zealand, the date the encyclopaedia page gives), which was opened and read."
+resolved_by = "Dealt with in the change to the records on 2026-10-18 and applied: the self-experiment's text carries the diagnosis he announced, sourced to the NZ Herald piece published on 2026-07-06 at 22:00 universal time (2026-07-07 in New Zealand, the date the encyclopedia page gives), which was opened and read."
 
 [[item]]
 experiment = "dave-pascoe"

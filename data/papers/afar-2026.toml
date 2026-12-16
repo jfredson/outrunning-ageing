@@ -12,14 +12,14 @@ link = "https://web.archive.org/web/20260704152538/https://www.afar.org/tame-tri
 finding = """
 Ten years after its design paper, the sponsor's own page still describes TAME in the future tense:
 a six-year trial at 14 US institutions that "will engage" over 3,000 people aged 65 to 79, with Wake
-Forest as coordinating centre, under the heading "Raising Funds to Launch" and a call for donors.
+Forest as coordinating center, under the heading "Raising Funds to Launch" and a call for donors.
 The published funding history runs: planning money from AFAR (2016); nearly half of a stated 75
 million dollar budget pledged through AFAR by the philanthropist Paul Glenn, two refusals by the
 National Institute on Aging, and a reported anonymous pledge for the remaining 40 million in
 September 2019 that no later source confirms; a claim in April 2022 that the Hevolution Foundation
 would fund a third, which the foundation did not confirm; about 5 million dollars set aside by the
 National Institute on Aging and cost estimates of 45 to 70 million dollars in April 2024. No
-primary source says enrolment has begun, and no registration for the trial was found on
+primary source says enrollment has begun, and no registration for the trial was found on
 ClinicalTrials.gov on 2026-10-16."""
 leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
 branches = ["energy-and-fuel"]

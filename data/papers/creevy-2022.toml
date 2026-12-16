@@ -13,7 +13,7 @@ The Dog Aging Project's description of itself as of its first data release: more
 dogs and their owners enrolled, more than 100 staff at more than 20 institutions, genome
 sequencing planned for at least 10,000 dogs, a closely studied group of 1,000, and a
 placebo-controlled trial of rapamycin in 350 middle-aged large dogs (TRIAD, the Test of Rapamycin
-In Ageing Dogs) at seven US veterinary teaching hospitals, into which enrolment began in June
+In Ageing Dogs) at seven US veterinary teaching hospitals, into which enrollment began in June
 2021. The largest study of ageing in any animal that lives with people; the rapamycin result is
 still to come."""
 leaves = ["a-drug-adds-healthy-years-to-a-life"]
@@ -23,5 +23,5 @@ settled_stage = false
 notes = """
 Logged for the treatment "A drug makes people live longer in good health" (rapamycin), on the
 energy and fuel sensing branch. Nature prints the author as the consortium with a member list
-that begins with the four names given; indexes list those four and the consortium. The enrolment
+that begins with the four names given; indexes list those four and the consortium. The enrollment
 figures are as of December 2020. Online 2022-02-02; the print issue is February 2022."""

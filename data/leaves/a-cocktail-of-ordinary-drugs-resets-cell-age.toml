@@ -15,7 +15,7 @@ that a chemical mix could fully reset human cells. In 2025 peer-reviewed reports
 test = """
 A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a
 measured marker of biological age (a clock read from the chemical marks on its DNA, a restored
-tissue function) moved towards youth compared with untreated controls, in a peer-reviewed report;
+tissue function) moved toward youth compared with untreated controls, in a peer-reviewed report;
 that is the animal rung. The first-human rung needs the same in a person; the clinic rung a
 regulator's approval of such a mix for any condition."""
 settler = "Peer-reviewed reports; the trial registry and report for the first person treated; the regulator's approval record for the clinic rung"
@@ -36,7 +36,7 @@ skeletal health, with some adverse changes in liver and brain; in the younger gr
 significantly but the longest lifespan was greater (p = 0.039). The 2026 mouse report (Mitchell and colleagues, Aging Cell,
 2026-01-27, https://doi.org/10.1111/acel.70390) found no effect on the transcriptomic age of kidney or liver at lower doses and a drastic loss of body weight,
 needing euthanasia, at higher doses. Whether the 2025 mouse report meets the test's animal rung (a marker of biological age or a
-restored tissue function moved towards youth against untreated controls) is not settled: it measured behaviour, appearance and
+restored tissue function moved toward youth against untreated controls) is not settled: it measured behavior, appearance and
 lifespan, not a clock of cell age, and it also reports tissue changes. It is not counted, the stage stays at idea only, and the
 question is left for me to rule. The earlier sentence that no peer-reviewed report existed was replaced on 2026-10-17 by the
 description above, because these reports do exist.
@@ -51,7 +51,7 @@ so the animal rung is probably close; the likely year for it is 2029. The first 
 step that needs a safety case for a drug that reaches every cell, which is why it sits in the mid
 2030s, and the clinic rung, an approval for some condition, around 2050. The earliest is a fast
 path through a single organ (skin or eye); the latest allows for the whole approach stalling on
-the tumour risk that hangs over every version of cell resetting."""
+the tumor risk that hangs over every version of cell resetting."""
 
 [[estimate.rung]]
 rung = "shown-in-animals"
@@ -84,3 +84,10 @@ field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
 why = "An outside review of the ranges of years ran on 2026-10-17 (by Google's Gemini 3.1 Pro, an AI model, in its preview version, sent the records in four parts) and left this range as it is, with a line saying why. Every point the outside review of 2026-10-17 raised has been answered, so the estimate moves from a first estimate, not yet reviewed, to reviewed, as the rules for the records and for the review say; no year changed."
+
+[[revision]]
+date = 2026-12-13
+field = "test"
+old = "A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a\nmeasured marker of biological age (a clock read from the chemical marks on its DNA, a restored\ntissue function) moved towards youth compared with untreated controls, in a peer-reviewed report;\nthat is the animal rung. The first-human rung needs the same in a person; the clinic rung a\nregulator's approval of such a mix for any condition."
+new = "A living animal given a mix of small-molecule drugs, with no genes delivered, afterwards has a\nmeasured marker of biological age (a clock read from the chemical marks on its DNA, a restored\ntissue function) moved toward youth compared with untreated controls, in a peer-reviewed report;\nthat is the animal rung. The first-human rung needs the same in a person; the clinic rung a\nregulator's approval of such a mix for any condition."
+why = "Spelling changed from British to American on 2026-12-13, when the site switched to American spelling (except \"ageing\", which is in the site's name). No word of the test changed its meaning, and nothing measured against it moved."

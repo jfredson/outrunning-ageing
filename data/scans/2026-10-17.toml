@@ -48,9 +48,9 @@ Nothing dated in the window bears on the test, and nothing new was found on Unit
 its eye drug UBX1325 (the company wound down in 2025 and the search returned no 2026 partner or
 asset sale). Just before the window, on 2026-10-01 by the search summary, Nature Metabolism
 published a phase 2, double-blind, placebo-controlled trial of dasatinib plus quercetin in 31 people
-with scarred liver from fatty liver disease (MASH), in which 47 per cent of treated people met the
+with scarred liver from fatty liver disease (MASH), in which 47 percent of treated people met the
 pre-stated main measure (one stage less scarring on paired liver biopsies without the disease
-worsening) against 7 per cent on placebo, P = 0.02; the record, written 2026-10-16, does not know
+worsening) against 7 percent on placebo, P = 0.02; the record, written 2026-10-16, does not know
 it. Rubedo Life Sciences' topical drug RLS-1496 reported a vehicle-controlled phase 1 in skin
 conditions in 2026-03 and an uncontrolled lesion-count result in 2026-05, neither of which meets the
 test and neither of which is in the window."""
@@ -112,7 +112,7 @@ reused = [
 ]
 found = """
 Nothing in the window. Both searches returned only the 2016 engineered-mouse result and the 2018
-dasatinib-plus-quercetin result (36 per cent longer remaining life in old mice) that the record
+dasatinib-plus-quercetin result (36 percent longer remaining life in old mice) that the record
 already holds, and no human trial with a lifespan or healthy-years measure was found proposed or
 started. The reading's search budget ran out before a third query could be run for this treatment."""
 
@@ -135,7 +135,7 @@ found = """
 Nothing dated in the window meets or moves the test; the treatment stays at first human on the 2019
 kidney-disease measurement. Two things the record does not know, both dated before the window: the
 Nature Metabolism phase 2 placebo-controlled trial of dasatinib plus quercetin in 31 people with
-scarred fatty liver (published 2026-10-01 by the search summary; 47 per cent against 7 per cent on
+scarred fatty liver (published 2026-10-01 by the search summary; 47 percent against 7 percent on
 the main biopsy measure), and a Cell Metabolism paper from Cedars-Sinai (press release 2026-09-10,
 re-reported by ScienceDaily on 2026-10-13) reporting that a soluble form of the protein PD-L2 rises
 in blood with age and fell in people after drugs that clear aged cells (senolytic drugs), which the
@@ -183,7 +183,7 @@ news piece dated 2026-10-14 reviews CAR T cells engineered to kill aged cells (s
 cells) and says they remain preclinical with no approved therapy, which is press and confirms the
 stage rather than moving it. The same group's 2026 Cell paper (Zhang, Filliol, Sadelain, Lowe and
 colleagues, published 2026-03 by the repository address) turns uPAR-directed CAR T cells on solid
-tumours in mice, not on aged cells in a person, and is outside the window. The Cedars-Sinai PD-L2
+tumors in mice, not on aged cells in a person, and is outside the window. The Cedars-Sinai PD-L2
 paper (press release 2026-09-10) is about how aged cells hide from the immune system in mice and
 human samples, not about engineered cells."""
 sources = [
@@ -207,7 +207,7 @@ found = """
 Nothing in the window 2026-10-10 to 2026-10-17. The nearest things seen were all older and all short
 of the test's clinic rung, which needs a regulator's approval: the National Institutes of Health
 low-dose danazol study in telomere disease (registry number NCT03312400) was last changed on
-2026-05-29 and is listed as running to 2027-10-29 with no result posted, and a French multicentre
+2026-05-29 and is listed as running to 2027-10-29 with no result posted, and a French multicenter
 trial of danazol in people carrying telomere-gene faults with lung scarring or marrow failure (the
 ANDROTELO study) was published in 2025 in ERJ Open Research, which the entry does not name but which
 does not change the rung either way. The peer-reviewed Blood Advances version of the 2024 long-term
@@ -329,7 +329,7 @@ Nothing in the window 2026-10-10 to 2026-10-17 was seen, and nothing bearing on 
 first human rung, which needs the mutation behind a premature-ageing disease corrected and measured
 in a person. This verdict is weaker than the others and should not be relied on: the reading's
 shared web-search budget ran out before any search aimed at this treatment could be run, so it rests
-on two borrowed searches, which the reading's instructions say do not count towards the minimum of
+on two borrowed searches, which the reading's instructions say do not count toward the minimum of
 two. No search was run for a progeria base-editing trial, for the single-patient route the
 treatment's estimate turns on, or for the group that published the 2021 mouse result."""
 
@@ -365,7 +365,7 @@ queries = [
 ]
 found = """
 Nothing in the window. No peer-reviewed report appeared of a small-molecule cocktail, with no genes
-delivered, moving an age marker towards youth in a living mammal. Searches surfaced only older work
+delivered, moving an age marker toward youth in a living mammal. Searches surfaced only older work
 the record already knows or that falls short: the 2023 Harvard cell-culture study (journal Aging), a
 2022 worm preprint, and a 2024 Frontiers in Aging mouse study that combined small molecules with the
 Yamanaka genes rather than using a cocktail alone. The treatment stays at idea only."""
@@ -445,7 +445,7 @@ found = """
 On 2026-10-08, two days before the window, Life Biosciences announced interim first-in-human data
 from the ER-100 trial (the eye-delivered reprogramming therapy this treatment tracks): preliminary
 visual-field improvement in two of three open-angle glaucoma participants, with greater than 4
-decibel gains at at least 28 per cent of tested points, and safety through Day 56. This is a company
+decibel gains at at least 28 percent of tested points, and safety through Day 56. This is a company
 press release, not the peer-reviewed report the first human rung requires, the signal is preliminary
 and uncontrolled, and it reports visual function rather than a biological-age marker, so it does not
 meet the test and does not move the treatment. It is flagged because the record, written 2026-10-16,
@@ -486,7 +486,7 @@ found = """
 Nothing dated 2026-10-10 to 2026-10-17 bears on the wide-use test: no new regulator's record, no
 peer-reviewed trial report and no published uptake figure was found in the window, and the only
 uptake material seen was company sales guidance (Eisai's fiscal 2026 Leqembi revenue target of about
-143.5 billion yen, from its 2026-05-15 earnings presentation) and a post-authorisation registry
+143.5 billion yen, from its 2026-05-15 earnings presentation) and a post-authorization registry
 study of lecanemab-treated patients that began recruiting in mid 2026 (ClinicalTrials.gov
 NCT07762092), neither of which counts people treated or eligible. Two records older than the window
 are not in the entry: on 2026-07-13 Eisai and Biogen announced that the United States regulator
@@ -572,7 +572,7 @@ queries = [
 found = """
 Nothing in the window bears on the wide-use test: no uptake figure, no new approval and no new trial
 report dated 2026-10-10 to 2026-10-17 was found. The only patient-scale figure seen is Pfizer's 2019
-estimate of about 100,000 people with the disease in the United States with one to two per cent
+estimate of about 100,000 people with the disease in the United States with one to two percent
 diagnosed, which is too old to count. Two things older than the window are not in the entry and do
 not change the rung: a gene silencer, eplontersen, missed its main measure of cardiovascular deaths
 and events against placebo in the CARDIO-TTRansform trial (reported at the European cardiology
@@ -600,15 +600,15 @@ queries = [
   "ZOC2017217 Ocusun lanosterol cataract trial NCT07395986",
 ]
 found = """
-Nothing dated in the window. A record older than the window contradicts the entry: a randomised,
+Nothing dated in the window. A record older than the window contradicts the entry: a randomized,
 double-masked, placebo-controlled pilot trial of a lanosterol-derived eye drop (the investigational
 drop ZOC2017217, from Ocusun with Lexitas Pharma Services) in about 40 people aged 50 and over with
 age-related cataract is registered at ClinicalTrials.gov as NCT07395986, with an actual start date
 of 2026-02-10, status active and not recruiting, and an estimated primary completion of 2027-02; the
 companies announced the first patient enrolled on 2026-07-14 at a site in Petaluma, California, and
-said the pilot is to shape a later Phase 3 programme. The entry's description says no human trial
+said the pilot is to shape a later Phase 3 program. The entry's description says no human trial
 has been published, which is still true, but its estimate says no human trial is registered, which
-is not. The companies also cite an exploratory study in China in which 50.0 to 86.4 per cent of
+is not. The companies also cite an exploratory study in China in which 50.0 to 86.4 percent of
 participants reached 20/40 vision twelve to twenty-four weeks after treatment; that is a company
 claim with no paper found, so it is press-only. No result from the pilot, no replication of the 2015
 dog result and no regulator's record appeared, so the stage does not move."""
@@ -703,7 +703,7 @@ Nothing in the window: no controlled trial of a mitochondria-renewing or mitocho
 drug on muscle in people was found dated 2026-10-10 to 2026-10-17, and no regulator's approval. The
 searches returned the trials the record already holds (the 2022 JAMA Network Open trial of 66 older
 adults with a gain in muscle endurance, and the 2022 Cell Reports Medicine trial in middle-aged
-adults with a strength gain of about 12 per cent), company material from 2020 to 2022, and a bioRxiv
+adults with a strength gain of about 12 percent), company material from 2020 to 2022, and a bioRxiv
 preprint posted 2025-10-30 on the uncoupler BAM15 in animal models of sarcopenia, which is a
 preprint and an animal result, so it bears on no rung above the one already reached."""
 sources = [
@@ -729,8 +729,8 @@ was found, and the company's newsroom could not be opened from this reading. One
 on the wide-use test and the record does not name it: a study by Scannell and colleagues published
 in The American Journal of Managed Care on 2026-07-09, using IQVIA prescription data from September
 2023 to September 2024, found that the heart-prevention approval of 2024-03-08 and the Medicare
-coverage that followed were associated with about 592,624 extra Wegovy fills, a 136 per cent rise,
-yet six months after the Medicare announcement fewer than one per cent of the roughly 3.6 million
+coverage that followed were associated with about 592,624 extra Wegovy fills, a 136 percent rise,
+yet six months after the Medicare announcement fewer than one percent of the roughly 3.6 million
 Medicare beneficiaries estimated to be eligible on weight and heart grounds had filled a Wegovy
 prescription. Five searches were run for this treatment, one over the reading's cap, because the
 first four found nothing on uptake; all five are listed."""
@@ -744,7 +744,7 @@ for_john = """
 The kind of record that settles the wide-use rung is published uptake figures, and the notes say the
 rung stays at clinical use until uptake figures for the heart-prevention purpose are in hand. This
 2026-07-09 study is such a figure, and it points the other way from the estimate's earliest year of
-2027: under one per cent of eligible Medicare beneficiaries in the first six months, in one country
+2027: under one percent of eligible Medicare beneficiaries in the first six months, in one country
 and one payer, with data ending September 2024. I would add it to the publications log, cite it in
 the treatment's notes as the first uptake figure on record, and consider whether the earliest year
 for wide use should move later. It is dated before the window and bears on the estimate rather than
@@ -793,7 +793,7 @@ reused = [
 found = """
 Nothing in the window: no trial report, registry change, funding announcement or regulator's step on
 metformin for ageing dated 2026-10-10 to 2026-10-17 was found. That question, not yet checked
-against a source, stays open: the 2026 web pages still disagree (one explainer says enrolment is
+against a source, stays open: the 2026 web pages still disagree (one explainer says enrollment is
 ongoing; one page updated 2026-06-14 says no one has been enrolled and the trial is stalled for lack
 of money), both are secondary, and the registry entry could not be opened because this reading's
 network refused clinicaltrials.gov; the registry number NCT04370067 came from a search summary and
@@ -820,9 +820,9 @@ found = """
 Nothing in the window: no peer-reviewed report of a person's tissue function improving after a
 mitochondrial transplant, and no regulator's approval, dated 2026-10-10 to 2026-10-17 was found.
 Older items seen and falling short: an Iranian registry entry dated 2026-06-03 for a planned
-randomised, blinded phase I study of platelet-derived mitochondria in about ten stroke patients (a
+randomized, blinded phase I study of platelet-derived mitochondria in about ten stroke patients (a
 protocol, safety outcomes only); a phase 1 study of the product MNV-201 in low-risk myelodysplastic
-syndrome reported at the December 2025 haematology meeting with five patients and no control group;
+syndrome reported at the December 2025 hematology meeting with five patients and no control group;
 and a 2026 Nature paper on cell-type-targeted mitochondrial transplantation whose functional
 evidence is from cells and mice. Nothing was found on the Taiwan trial that the entry lists as not
 yet checked against a source."""
@@ -867,7 +867,7 @@ queries = [
   "human cells pig embryo organ grown news 2026",
 ]
 found = """
-Nothing in the window. The searches returned only the 2023 Guangzhou humanised-kidney embryos (Cell
+Nothing in the window. The searches returned only the 2023 Guangzhou humanized-kidney embryos (Cell
 Stem Cell, 2023-09-07), the 2017 Wu and Izpisua Belmonte chimera paper, and a 2025-06 report of
 beating part-human hearts in pig embryos carried for 21 days, all of which the record already knows
 or which fall below the animal rung (no animal born with a working mostly-human organ)."""
@@ -937,7 +937,7 @@ queries = [
 found = """
 Nothing dated in the window, but the record is behind: the Göttingen trial it describes as under way
 (BioVAT-HF-DZHK20) was reported in the New England Journal of Medicine on 2026-05-28, per the
-University Medical Centre Göttingen, the German Centre for Cardiovascular Research and the sponsor
+University Medical Center Göttingen, the German Centre for Cardiovascular Research and the sponsor
 Repairon's releases seen in search results. Twenty patients with advanced heart failure were
 enrolled, sixteen got the full dose, and among those the left ventricle's ejection fraction rose by
 3.9 percentage points and the treated wall thickened by 4.5 mm, with three deaths during the trial
@@ -973,7 +973,7 @@ queries = [
 ]
 found = """
 Nothing in the window. The searches returned older trachea follow-ups (the 2008 case's five-year
-report, a 2012 paediatric case), a 2022 oesophagus study in piglets, a 2025-11 report of a
+report, a 2012 pediatric case), a 2022 esophagus study in piglets, a 2025-11 report of a
 3D-printed corneal implant in a phase 1 trial at Rambam in Haifa (cornea is a tissue and left out by
 the test), and a 2026-01 ARPA-H grant of 28.5 million dollars to a Carnegie Mellon team to develop a
 printed liver, which is funding, not an organ in a person."""
@@ -1020,7 +1020,7 @@ untouched. One older record the entry does not mention bears on its test: on 202
 announced that its ZEUS trial of ziltivekimab, an antibody against the inflammatory messenger
 interleukin-6, in more than 6,300 people with atherosclerotic disease, chronic kidney disease and
 raised inflammation, did not lower heart attacks, strokes or cardiovascular deaths against placebo
-(hazard ratio 0.99, 95 per cent confidence interval 0.88 to 1.11), while lowering inflammatory
+(hazard ratio 0.99, 95 percent confidence interval 0.88 to 1.11), while lowering inflammatory
 markers and raising serious infections. The company said full results would be presented at a
 scientific meeting later in 2026; no peer-reviewed report was found, and the company's own page
 could not be opened from this reading."""
@@ -1071,7 +1071,7 @@ found = """
 Nothing in the window: no new controlled trial, regulator's record or published clinical practice
 dated 2026-10-10 to 2026-10-17 was found. Two older items the entry does not mention bear on the
 clinic rung. On 2026-03-12 Grifols announced that it and Ace Alzheimer Center Barcelona had renewed
-their agreement to run the AMBAR programme at that centre, that AMBAR Clinic centres were being
+their agreement to run the AMBAR program at that center, that AMBAR Clinic centers were being
 added in Madrid, Mallorca and Alicante, that more than 5,000 plasma exchanges with albumin had been
 performed, and that the protocol is included in the guidelines of the American Society for
 Apheresis. In 2026-06 Circulate Health announced a partnership under which Reborne would become the
@@ -1084,22 +1084,22 @@ sources = [
 ]
 for_john = """
 The clinic rung's test is met by "a named clinical setting gives it for that purpose in routine care
-and publishes that practice". The 2026-03-12 Grifols release says a named centre in Barcelona gives
-plasma exchange with albumin to people with Alzheimer's disease as a clinical programme, with more
-than 5,000 exchanges done and new centres opening, and that an apheresis society's guideline lists
+and publishes that practice". The 2026-03-12 Grifols release says a named center in Barcelona gives
+plasma exchange with albumin to people with Alzheimer's disease as a clinical program, with more
+than 5,000 exchanges done and new centers opening, and that an apheresis society's guideline lists
 the protocol. On a plain reading that could be the clinic rung, which would move the treatment from
 first human to in clinical use with 2026-03-12 or an earlier date, and would bring the estimate's
 earliest year of 2030 forward. I would not move it myself: it is a company release and not a
 publication of the practice by the clinical setting itself, I could not open the release to check
 its wording, the apheresis guideline's category for Alzheimer's disease was not seen, and the date
-is before the window. Whether a company-run clinic programme counts as routine care for the test,
+is before the window. Whether a company-run clinic program counts as routine care for the test,
 and whether the kind of record that settles it needs widening to say so, is the author's call. To
 log in the publications log once its page has been read, as the reading's rule asks: Grifols and Ace
-Alzheimer Center Barcelona renew their collaboration to drive the AMBAR programme and add new
-centres (Company press release, 2026-03-12;
+Alzheimer Center Barcelona renew their collaboration to drive the AMBAR program and add new
+centers (Company press release, 2026-03-12;
 https://www.grifols.com/en/view-news/-/news/grifols-y-ace-alzheimer-center-barcelona-renuevan-su-colaboracion-para-impulsar-el-programa-ambar-e-incorporar-nuevos-centros)."""
 resolved_on = 2026-10-17
-resolved_by = "An outside review of 2026-10-17 argued that the Barcelona centre's own announcement met the test, and the announcement (Ace Alzheimer Center Barcelona, 2026-04-27) counts as a named clinical setting publishing its practice, so the treatment moved to in clinical use dated 2026-04-27 and its estimate was rewritten for the wide-use rung; the supplier's release (Grifols, 2026-03-12) was logged in the change to the records on 2026-10-17."
+resolved_by = "An outside review of 2026-10-17 argued that the Barcelona center's own announcement met the test, and the announcement (Ace Alzheimer Center Barcelona, 2026-04-27) counts as a named clinical setting publishing its practice, so the treatment moved to in clinical use dated 2026-04-27 and its estimate was rewritten for the wide-use rung; the supplier's release (Grifols, 2026-03-12) was logged in the change to the records on 2026-10-17."
 
 [[item]]
 leaf = "young-blood-rejuvenates-an-old-animal"
@@ -1114,7 +1114,7 @@ Nothing in the window: no controlled trial of young plasma or a defined factor f
 people, and no new animal report, dated 2026-10-10 to 2026-10-17 was found, and nothing new on the
 plasma-fraction product GRF6019 or a TIMP2 drug. One older record the entry does not mention bears
 on the first human test: a double-blind, placebo-controlled trial published in the Journal of
-Translational Medicine in 2025-02 randomised 38 older patients having major joint replacement to
+Translational Medicine in 2025-02 randomized 38 older patients having major joint replacement to
 four infusions of a young-donor plasma protein fraction or placebo, and reported a changed immune
 and inflammatory response to the surgery. Its measure is the response to tissue injury, not an
 age-related function, and it is described as a proof of principle, so it does not meet the test on a
@@ -1221,7 +1221,7 @@ metformin trial has not started. Trade reports of 2026-09-26 (Technology Org and
 titled 'TAME: the aging trial that never enrolled a patient') say the trial is still awaiting
 funding with no one enrolled, which is the same September 2026 coverage the record already rests on
 for a fact not yet checked against a source, and which still could not be opened; a few consumer
-pages claiming enrolment is complete or on schedule were again judged unreliable. Coverage of the
+pages claiming enrollment is complete or on schedule were again judged unreliable. Coverage of the
 ARDD 2026 meeting (about 2026-10-03, before the window) says the United States regulator will name
 ageing and longevity among the topics of a forthcoming regulatory-science focus-areas document,
 which is a stated intention and not a rule, an approval or a written agreement."""
@@ -1457,7 +1457,7 @@ queries = [
 found = """
 Nothing in the window. No statement of the two-step form (fifteen years from robust mouse
 rejuvenation) was found at all in 2026; his recent statements, where found, are given as a flat
-horizon of about fifteen years, which is the matter of his claim of 2024 (a fifty per cent chance
+horizon of about fifteen years, which is the matter of his claim of 2024 (a fifty percent chance
 within about twelve to fifteen years). The mouse milestone the clock starts from has not been
 reported met."""
 
@@ -1532,7 +1532,7 @@ Nothing dated inside the window. Two days before it, on 2026-10-08, Axios publis
 which he frames his goal as making 300 the new 70, and earlier coverage (laRegione and Blue News of
 2026-07-16 reporting a Tages-Anzeiger interview; Livemint of 2026-07-30; the Honolulu
 Star-Advertiser of 2026-08-23) reports him saying he belongs to the first generation that will not
-die, and separately that he is questioning whether his programme has gone too far after a diagnosis
+die, and separately that he is questioning whether his program has gone too far after a diagnosis
 of autoimmune gastritis. None of these is in the window and none was opened; they are reported
 because the record's notes do not know them and they are new statements of the goal by the speaker."""
 sources = [
@@ -1545,7 +1545,7 @@ sources = [
 for_john = """
 I would add a line to the notes saying that by 2026-07 he had restated the goal in a different form
 (the first generation that will not die; 300 the new 70 on 2026-10-08) and had said after an
-autoimmune gastritis diagnosis that the programme may have gone too far, all in coverage of
+autoimmune gastritis diagnosis that the program may have gone too far, all in coverage of
 interviews, with the Axios piece of 2026-10-08 as the nearest primary source. The verdict,
 unfalsifiable, is unchanged by any of it. It is not mine because the pieces could not be opened from
 this reading, so the exact words and dates are unchecked, and because a change in what he claims
@@ -1747,10 +1747,10 @@ reused = [
 found = """
 Nothing in the window. The searches returned the 2022 launch coverage of the ten-year aim (BioSpace,
 Freethink, the company's own feed) and secondary profiles; one aggregator (wewillcure.com) says the
-company plans a first human trial of its reprogramming programme in 2027, which is consistent with
+company plans a first human trial of its reprogramming program in 2027, which is consistent with
 the record's note that the 2026-05-22 blog post planned first-in-human milestones for 2026 and 2027
 and is not a new statement by the company. No new statement, withdrawal or date was seen; the
-verdict unfalsifiable stands. Nothing of the plasma programme entering people was seen."""
+verdict unfalsifiable stands. Nothing of the plasma program entering people was seen."""
 sources = [
   "https://www.freethink.com/biotech/joe-betts-lacroix-retro-biosciences",
   "https://www.biospace.com/article/retro-biosciences-launches-with-180-million-to-increase-healthy-human-lifespan-by-10-years-/",
@@ -1769,7 +1769,7 @@ reused = [
   "lifebiosciences.com press release ER-100 2026, first run for David Sinclair's claim of 2023 of an age-reversal trial in people; the same company's releases are what this claim's verdict delivered rests on.",
 ]
 found = """
-Nothing in the window. The company's press release index, as summarised in search results, lists
+Nothing in the window. The company's press release index, as summarized in search results, lists
 five 2026 items, the newest a board appointment of 2026-08-10, after the regulator's clearance of
 2026-01-28 (trial NCT07290244), the 80 million dollar financing of 2026-04-08 and the first
 participant dosed on 2026-06-09; all are in the record. Nothing from the Salk Institute or Izpisua
@@ -1923,7 +1923,7 @@ ran out before a second search aimed at this record could be run."""
 found = """
 Only one search could be run on 2026-10-17 and his site could not be opened, so his October posts
 were not seen. The search returned 2023 and 2025 podcast listings (one placing him at the Tufts
-nutrition research centre, which bears on the second of the record's points not yet checked against
+nutrition research center, which bears on the second of the record's points not yet checked against
 a source but is a podcast biography, not a Tufts page) and a Lifespan.io piece on his
 microbial-burden book; nothing dated in the window. Neither point is settled."""
 
@@ -1940,7 +1940,7 @@ journal Aging (volume 17, issue 1, pages 1 to 15, listed on PubMed as 39808121 a
 PMC11810056, dated 2025-01 on the snippet) on his hyperfunction theory and rapamycin, the journal's
 call for papers for a commemorative collection, and his 2023 Oncotarget perspective; all before the
 window, and none gives his birth date or a start date for his own use, so neither of the record's
-points not yet checked against a source is settled. The programme ended with his death in 2024-10
+points not yet checked against a source is settled. The program ended with his death in 2024-10
 and nothing seen changes that."""
 sources = [
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11810056/",

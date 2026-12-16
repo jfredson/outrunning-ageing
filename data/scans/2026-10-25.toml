@@ -94,7 +94,7 @@ queries = [
   "Intellia Therapeutics press release October 2026 nex-z MAGNITUDE FDA",
   "in vivo CRISPR gene editing inside body approval transthyretin news week of October 19 2026",
 ]
-found = """No Intellia release or regulator notice dated in the window turned up. The searches returned the January 2026 lifting of the regulator's hold on the nerve-disease trial, the October 2025 hold, and the plan to finish enrolment in the second half of 2026, all already known to the record. No approval of an in-body gene editor for an age-related disease appeared."""
+found = """No Intellia release or regulator notice dated in the window turned up. The searches returned the January 2026 lifting of the regulator's hold on the nerve-disease trial, the October 2025 hold, and the plan to finish enrollment in the second half of 2026, all already known to the record. No approval of an in-body gene editor for an age-related disease appeared."""
 
 [[item]]
 leaf = "gene-therapy-lengthens-chromosome-ends-in-an-old-animal"
@@ -168,7 +168,7 @@ queries = [
   "FDA OR EMA OR NICE lecanemab donanemab remternetug decision October 2026",
   "Alzheimer's amyloid antibody Eisai Biogen Lilly news this week October 2026 patients treated",
 ]
-found = """No regulator decision, trial report or count of people treated dated in the window turned up. The results were background: the European authorisations of lecanemab (2025-04-15) and donanemab (2025-09-24), remternetug still in late-stage trials with no filing seen, and older trial and coverage-policy items."""
+found = """No regulator decision, trial report or count of people treated dated in the window turned up. The results were background: the European authorizations of lecanemab (2025-04-15) and donanemab (2025-09-24), remternetug still in late-stage trials with no filing seen, and older trial and coverage-policy items."""
 
 [[item]]
 leaf = "drug-boosts-the-cells-recycling-of-worn-parts"
@@ -645,7 +645,7 @@ queries = [
   "Methuselah Foundation announcement October 2026",
   "\"90 is the new 50\" regenerative medicine tissue engineering 2026 news",
 ]
-found = """No result turned up in a news-style search for the window. The searches returned the foundation's own older news pages, a Lifeboat summary from 2017 and a Lifespan.io organisation page; no 2026 announcement. The due year is 2030, so the claim is not yet due."""
+found = """No result turned up in a news-style search for the window. The searches returned the foundation's own older news pages, a Lifeboat summary from 2017 and a Lifespan.io organization page; no 2026 announcement. The due year is 2030, so the claim is not yet due."""
 
 [[item]]
 claim = "olshansky-2024-implausible-this-century"

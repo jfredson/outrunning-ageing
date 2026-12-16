@@ -8,7 +8,7 @@ title = "Trends and Variations in Prescribing FDA-approved Medications for Alzhe
 venue = "medRxiv (preprint, not peer reviewed)"
 link = "https://doi.org/10.64898/2026.12.01.26369402"
 finding = """
-In the health records of two United States systems, 191,579 adults had Alzheimer's disease and 118,650 had a prescription for an approved Alzheimer's drug. At Mass General Brigham, the share of those prescriptions that were for one of the new antibody treatments rose from 0.4 per cent in 2023 to 20.7 per cent in 2025, after the public insurer Medicare agreed to pay for lecanemab; people aged 85 or over had the lowest rates.
+In the health records of two United States systems, 191,579 adults had Alzheimer's disease and 118,650 had a prescription for an approved Alzheimer's drug. At Mass General Brigham, the share of those prescriptions that were for one of the new antibody treatments rose from 0.4 percent in 2023 to 20.7 percent in 2025, after the public insurer Medicare agreed to pay for lecanemab; people aged 85 or over had the lowest rates.
 """
 leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
 branches = ["broken-proteins"]

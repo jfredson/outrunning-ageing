@@ -346,7 +346,7 @@ Send John one short message, a numbered list and nothing else: first what he nee
 
 ### Standing rules
 
-- Plain language, UK spelling, absolute dates, commas rather than dashes, and no bare ids. In the reading record's printed lines (everything but `queries`) there are no ids at all: a treatment, a claim, a self-experiment and a publication are named in words, as "Writing for visitors" in `docs/record-schema.md` says (ruled by John 2026-10-18). In the report to John, the id goes beside the words.
+- Plain language, American spelling (but "ageing"), absolute dates, commas rather than dashes, and no bare ids. In the reading record's printed lines (everything but `queries`) there are no ids at all: a treatment, a claim, a self-experiment and a publication are named in words, as "Writing for visitors" in `docs/record-schema.md` says (ruled by John 2026-10-18). In the report to John, the id goes beside the words.
 - Read, do not infer: a rung moves on a record about its test, not on mood about the field. A self-experiment moves no leaf. A claim is judged by John.
 - One reading, one commit, made by the publish command. Never force-push, never rebase, never touch a branch other than main and the one fallback branch.
 - If anything in this file cannot be followed as written, do the parts that can, flag the rest for John in the report, and never improvise an edit outside the limits above.
