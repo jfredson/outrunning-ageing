@@ -195,3 +195,77 @@ build.
 
 Added to `records`: the pig organ entry (dated changes 2026-11-27), the amyloid antibody entry (2026-11-21)
 and the in-body gene editing entry (2026-11-27). Each shows a dated change in 2026, as the kind requires.
+
+## Update of 2026-12-16
+
+`origin/main` merged in (the switch to American spelling of 2026-12-13, and the weekly reading of that
+date). The date stays 2026-12-29. Still **not published**; John approves it first.
+
+### The figures, read again
+
+`data/headline.json` as it is on `origin/main` (computed 2026-11-27, and the same file the live site
+serves): 2058; 4.31 percent before 2050 (2.66 at the first run of 2026-10-16); 7 of 45 treatments in
+clinical use; ends at 2035 and 2095; damaged DNA and the cell's settings at 2044; replacing parts, and
+inflammation and the body's messaging, at 2026. Most-likely years changed since launch, from the
+revisions in `data/leaves/`: six, five later and one earlier. `compute.py validate`: 0 claims marked to
+verify.
+
+### Every source opened again, and what changed in the post
+
+Every link in the post answers. The New England Journal of Medicine and the securities regulator refuse
+scripts but open in a browser. Each fact was read against its source on 2026-12-16. Changes:
+
+- **The liver trial of dasatinib and quercetin** (full text read on the journal's page). The main result
+  (47 against 7 percent, P = 0.021) already counts the four people with no second biopsy as not improved.
+  The figure that is not clear of chance (P = 0.068) is the least favorable case: the three missing on
+  the drugs counted as not improved and the one missing on placebo as improved. The post had said the
+  result failed once the four were "counted as failures", which is the main analysis. Reworded to match
+  the treatment's own page.
+- **The metformin frailty preprint** (abstract). No difference on the main frailty score without the
+  weight-loss item, but the frailty index improved (P = 0.022) and two clocks ran slower. The post had
+  said "no benefit on frailty"; it now gives both halves. "Most often named as an ageing drug" had no
+  source for "most" and is now "often named". "Large" dropped from TAME, since the archived page linked
+  gives no size.
+- **STAREE.** The European Society of Cardiology's release says the 9,971 people had no history of
+  heart disease, diabetes or dementia; it does not call them healthy. The second measure is death,
+  dementia or lasting disability (12.8 against 13.6 percent, P = 0.25), not time lived free of them.
+- **The Lancet Healthy Longevity count** (full text read on the journal's page). The authors say the
+  pattern "likely reflect[s] regulatory and market approval constraints and the absence of alternative
+  endpoints"; "largely" was the post's word and is gone. "No agents targeted genomic instability,
+  telomere attrition"; two trials for epigenetic alterations. The trials are those running on 2026-01-01.
+- **The pig kidney bridge.** Mass General Brigham's page: 271 days without dialysis on the pig kidney,
+  and a human kidney in January 2026. The post had said he "lived 271 days ... before moving to a human
+  one" "earlier in the year"; most of the 271 days were in 2025, so the sentence now dates only the human
+  kidney. "The longest such a kidney has worked" is the company's and hospital's claim and is said as theirs.
+- **The pig kidney trial of early 2027** is eGenesis's own. The post called it "the first formal trial of
+  a pig kidney", which the site's own post of 2026-11-27 contradicts (another company's trials are
+  running).
+- **ER-100.** The company's release is dated 2026-06-09 and does not give the day of the dose, and the
+  register gives a study start of 2026-03-02. The post now says what the company said on June 9th, and no
+  longer says the genes were "until now tried only in animals". Its register date of May 2027 is when the
+  main safety data finish being collected, not when results appear.
+- **ARTEMIS.** "The last trial" is now "the one large trial still running", with the report of the two
+  stopped trials (pharmaphorum, 2026-09-07) and the company's "first half of 2027" (2026-07-31) linked.
+- **Lecanemab under the skin.** The Alzheimer's Association says the full course can be given under the
+  skin, at home, with a provider guiding at least the first two doses; the post now says that.
+- **The earlier heart-sheet product.** The three regulator documents are linked directly: the review
+  report on RiHEART (8 patients, "open-label, uncontrolled"), the list of approved products (HeartSheet,
+  2015-09-18) and the decision of 2024-07-24 ("efficacy ... was not demonstrated").
+- **Wording.** American spelling ("percent", "program", "favorable"), keeping "ageing". The title ends
+  "and what to watch in 2027", and the heading is "What I found", so that the site is not written as if
+  it watches or finds things itself; the preview card was redrawn for the new title. Novo Nordisk, the
+  Food and Drug Administration and quercetin are linked at first mention. The in-body gene editing entry
+  was taken out of `records`, because the post no longer says anything about it.
+
+### Open points the post does not lean on
+
+The post says nothing about the uptake preprint for the Alzheimer's antibodies, gives no wide-use year
+for them, names none of the three stories found by the missed-story check of 2026-12-13, and states no
+stage for any treatment whose stage is in question. The count of 7 of 45 in clinical use holds whichever
+way those questions go, because none of the seven is among them.
+
+### Checks
+
+`export.py --check`, `test_compute.py` (119 tests), `check_news.py` (9 posts), a full build with
+`NEWS_BUILD_DATE=2026-12-29` and `check_site.py`: all pass. Every internal link in the post exists in
+the build.
