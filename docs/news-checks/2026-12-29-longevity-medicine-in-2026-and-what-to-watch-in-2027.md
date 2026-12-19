@@ -269,3 +269,37 @@ way those questions go, because none of the seven is among them.
 `export.py --check`, `test_compute.py` (119 tests), `check_news.py` (9 posts), a full build with
 `NEWS_BUILD_DATE=2026-12-29` and `check_site.py`: all pass. Every internal link in the post exists in
 the build.
+
+## Made ready for John's read (2026-12-19)
+
+Revised against the cold reader's report of 2026-12-16
+(`timeassembler/docs/drafts/year-end-2026-share-kits/outrunning-ageing-cold-read.md`), the way The Quiet
+Galaxy's year in review was before it was published. No source was added or dropped, and no record changed.
+
+- **Title.** Now "The year in review: longevity medicine in 2026, and what to watch in 2027", under title
+  rule 8 (John, 2026-12-17: a year-in-review post opens its title by saying so). Read beside the site's
+  ten most recent titles, none of which opens the same way. The file name and address already fit the new
+  title, so they keep their wording; the date in them still becomes the publishing day. The preview card
+  was redrawn (`node scripts/social-image.mjs --posts ...`).
+- **Summary.** Rewritten to name the three things the body leads on (the heart sheets, the pig kidney, the
+  two heart drugs) and to say "what it did to my estimate" in place of "what moved on this site".
+- **Sentences the cold reader could not follow, rewritten:** the site is named and its purpose said in a
+  second paragraph; the five stages are defined, with "in use with patients" as "doctors can give it
+  outside a trial"; all eight groups are listed; the post says why the two groups dealt with in 2026 did
+  not move the year; a clock of biological age is defined, and the clock test is stated; the liver trial
+  gives its group sizes (8 of 17 against 1 of 14, worked from the paper's 47 and 7 percent and its 17 and
+  14 people) and says which way the four missing people were counted; STAREE says which figure is the
+  statin's (12.8 percent on the statin, 13.6 on placebo, from the European Society of Cardiology's release,
+  opened 2026-12-19) and that follow-up was about six years (median 5.9); the way the year is worked out
+  is said in four plain sentences; "back earlier" is "earlier again"; "the claims log" is "my record of
+  companies' promises"; the San Antonio trial says why "Aging" as its condition matters.
+- **Cut:** the sentence "Of the six most likely years I changed for a treatment's next stage, five moved
+  later", which the cold reader read as contradicting the rise in the chance before 2050; and, as the
+  cold reader advised, the paragraph on the lecanemab injection under the skin and the wide-use rule for
+  the antibodies. The antibodies' record stays in the post's list of records.
+- **Late news, searched 2026-12-19:** no results yet from ARTEMIS (still due in the first half of 2027); no
+  new Loyal filing; eGenesis's trial still expected to start in the first quarter of 2027. United
+  Therapeutics' first trial transplant of a pig kidney was on 2025-11-03, so it is not a 2026 event.
+- **Length:** about 1,970 words of prose, up from about 1,600, mostly the definitions the cold reader asked for.
+- **Checks:** `npm run build` exited 0 (export, news check, build); `scripts/check_site.py` passed; the three
+  test scripts passed; `compute.py validate` passed.
