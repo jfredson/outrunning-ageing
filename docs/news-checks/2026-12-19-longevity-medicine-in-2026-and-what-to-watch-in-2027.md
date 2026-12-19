@@ -1,6 +1,6 @@
 # The year-end post for 2026: sources and checks
 
-The post: `site/src/content/news/2026-12-29-longevity-medicine-in-2026-and-what-to-watch-in-2027.md`,
+The post: `site/src/content/news/2026-12-19-longevity-medicine-in-2026-and-what-to-watch-in-2027.md`,
 a "year in review" post (the kind John ruled on 2026-11-15, `docs/news.md`), drafted
 2026-11-15 and dated for the publishing week John set (2026-12-28 to 2026-12-31). **Not published.**
 It sits on its own branch and pull request, and John approves it first (tracker pattern, rule
@@ -303,3 +303,9 @@ Galaxy's year in review was before it was published. No source was added or drop
 - **Length:** about 1,970 words of prose, up from about 1,600, mostly the definitions the cold reader asked for.
 - **Checks:** `npm run build` exited 0 (export, news check, build); `scripts/check_site.py` passed; the three
   test scripts passed; `compute.py validate` passed.
+
+## Published (2026-12-19)
+
+John gave the go on 2026-12-19 ("Publish it today"). The post was held on a placeholder date of
+2026-12-29; its date, file name, address and preview card now carry 2026-12-19, and this file was
+renamed with it. Nothing had linked or shared the placeholder address.

@@ -1,6 +1,6 @@
 ---
 title: "The year in review: longevity medicine in 2026, and what to watch in 2027"
-date: 2026-12-29
+date: 2026-12-19
 kind: year-in-review
 summary: Japan approved two treatments grown from reprogrammed stem cells, and by September one of them, sheets of heart muscle, was being given to patients as ordinary care. A gene-edited pig kidney kept a woman off dialysis for a full year, and two heart drugs did not prevent heart attacks, one of them after cutting a fat particle in the blood by 78 percent. Here is the rest of 2026 in longevity medicine, what it did to my estimate of when medicine could start to outrun ageing, and the dated results to watch in 2027.
 records: [cells-grown-from-stem-cells-restore-a-lost-organ-function, heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart, organ-from-a-gene-edited-pig-keeps-a-person-alive, replacing-a-persons-plasma-slows-an-age-related-disease, a-person-receives-cell-resetting-genes-in-a-trial, a-treatment-slows-a-biological-age-clock-in-a-controlled-trial, aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial, an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks, antibody-clears-amyloid-from-the-brain-and-slows-decline, metformin-delays-age-related-disease-in-people-without-diabetes, a-regulator-recognises-ageing-as-a-condition-a-drug-can-treat, a-drug-is-approved-to-make-dogs-live-longer, a-cells-settings-are-rewritten-at-one-gene-in-a-person]
