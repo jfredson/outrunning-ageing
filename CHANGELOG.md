@@ -2,6 +2,10 @@
 
 Every change to the records or the site, dated year-month-day, newest first. Plain language; a reader outside the project should be able to follow it.
 
+## 2026-12-19
+
+- **The year in review for 2026 is published:** "The year in review: longevity medicine in 2026, and what to watch in 2027". It had been held with a placeholder date of 2026-12-29, and now carries the day it went up. The same day its three sentences about what the year means were brought in line with the sentence under the year as changed on 2026-12-13: the year is a milestone on the way (two treatments in ordinary use for each kind of ageing damage), not the year medicine starts adding more than a year of healthy life for every year that passes. No number, record or count changed.
+
 ## 2026-12-13
 
 - **The sentence under the year now says it is a milestone, not the answer** (first Drift Review sitting, with John, 2026-12-13). It used to say "I treat that as the year medicine could start adding more than a year of healthy life for every year that passes"; nothing in the method supports that reading, because a branch counts at its two fastest treatments of any scope. The working documents say the same: the README and the method no longer call the year the year escape velocity arrives, and the method has a new section, "What the year counts", with the finding. Stale status lines corrected: the README's "where it stands" paragraph (dated 2026-10-17, now 2026-12-13 with current counts), and the method and the record layout, which still said "proposed, not yet ruled" though John accepted both on 2026-10-16. No number, record or count changed. The counting rule goes to the yearly review.

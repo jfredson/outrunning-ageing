@@ -2,7 +2,7 @@
 title: "The year in review: longevity medicine in 2026, and what to watch in 2027"
 date: 2026-12-19
 kind: year-in-review
-summary: Japan approved two treatments grown from reprogrammed stem cells, and by September one of them, sheets of heart muscle, was being given to patients as ordinary care. A gene-edited pig kidney kept a woman off dialysis for a full year, and two heart drugs did not prevent heart attacks, one of them after cutting a fat particle in the blood by 78 percent. Here is the rest of 2026 in longevity medicine, what it did to my estimate of when medicine could start to outrun ageing, and the dated results to watch in 2027.
+summary: Japan approved two treatments grown from reprogrammed stem cells, and by September one of them, sheets of heart muscle, was being given to patients as ordinary care. A gene-edited pig kidney kept a woman off dialysis for a full year, and two heart drugs did not prevent heart attacks, one of them after cutting a fat particle in the blood by 78 percent. Here is the rest of 2026 in longevity medicine, what it did to the year I estimate for a milestone on the way to outrunning ageing, and the dated results to watch in 2027.
 records: [cells-grown-from-stem-cells-restore-a-lost-organ-function, heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart, organ-from-a-gene-edited-pig-keeps-a-person-alive, replacing-a-persons-plasma-slows-an-age-related-disease, a-person-receives-cell-resetting-genes-in-a-trial, a-treatment-slows-a-biological-age-clock-in-a-controlled-trial, aged-cell-clearing-drug-beats-a-sham-in-a-controlled-trial, an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks, antibody-clears-amyloid-from-the-brain-and-slows-decline, metformin-delays-age-related-disease-in-people-without-diabetes, a-regulator-recognises-ageing-as-a-condition-a-drug-can-treat, a-drug-is-approved-to-make-dogs-live-longer, a-cells-settings-are-rewritten-at-one-gene-in-a-person]
 sources:
   - label: Sumitomo Pharma, its announcement of Japan's approval of its Parkinson's cells, March 6th, 2026
@@ -47,7 +47,7 @@ sources:
 
 On March 6th, 2026, Japan approved two treatments made from reprogrammed stem cells: dopamine-making nerve cells for [Parkinson's disease](https://www.sumitomo-pharma.com/news/20260306.html), and sheets of heart muscle for [hearts failing after a heart attack](https://cuorips.co.jp/news-en/20260306). Each maker says no treatment like its own had been approved anywhere before. If medicine is ever to outrun ageing, it will need to replace parts of the body that wear out. By September the heart sheets were being paid for by Japan's public health insurance and given to patients as ordinary care, outside any trial.
 
-This is the year in review on [Outrunning Ageing](https://outrunningageing.com/), where I follow 45 treatments and tools that might one day slow or repair ageing, and work out from them a year when medicine could start to outrun it. Below are the year's main results, what they did to that year, and the dated results to watch in 2027.
+This is the year in review on [Outrunning Ageing](https://outrunningageing.com/), where I follow 45 treatments and tools that might one day slow or repair ageing, and work out from them the year when two treatments will be in ordinary use for each kind of ageing damage, a milestone on the way to outrunning it. Below are the year's main results, what they did to that year, and the dated results to watch in 2027.
 
 ## Replacement parts, approved in Japan
 
@@ -85,7 +85,7 @@ The [Reagan-Udall Foundation](https://reaganudall.org/), which Congress set up t
 
 ## What I found
 
-Outrunning Ageing went live on October 16th, 2026. Its main figure is a year: [my estimate](/about/#method) of when the treatments I follow will be in use and reaching ordinary people, which I take as the year medicine could start adding more than a year of healthy life for every year that passes.
+Outrunning Ageing went live on October 16th, 2026. Its main figure is a year: [my estimate](/about/#method) of when two treatments will be in ordinary use for each kind of ageing damage I follow, along with tools to measure whether they work. That is a milestone on the way, not the year medicine starts adding more than a year of healthy life for every year that passes, because the year counts treatments arriving, not the healthy life each one adds.
 
 Here is how I work it out. Every treatment not yet in use has a range of years in which I think it could reach patients. I play out the future many thousands of times, each time picking a year for every treatment from its range. In each run, the answer is the year the last of the eight groups is dealt with, plus 3 to 15 years for the treatments to spread from the first clinics to ordinary people. The middle answer across all the runs has been 2058 every time I have worked it out. The share of runs that end before 2050 has risen from 2.7 to 4.3 percent ([the numbers as they stand](https://outrunningageing.com/data/headline.json)). Seven of the 45 treatments are now in use with patients ([what changed, day by day](/about/#what-changed)).
 
