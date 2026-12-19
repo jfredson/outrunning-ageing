@@ -552,6 +552,28 @@ const withoutFileRefs = (text: string): string => {
     .trim();
 };
 
+// Some records write a date day first, the British way ("16 June 2023"). The family's public
+// pages use American order ("June 16th, 2023"), ruled by John 2026-12-13, and he asked on
+// 2026-12-19 for these dates to read that way too. The records themselves keep what was written,
+// because weekly readings are written once and never edited; only the page turns the date round.
+// Only the order changes, written the way the site writes every other date ("June 16th, 2023").
+// Titles and quotations are not prose fields, so they keep their own order.
+const DAY_FIRST = new RegExp(
+  `\\b(\\d{1,2})(?:st|nd|rd|th)?(?:\\s+to\\s+(\\d{1,2})(?:st|nd|rd|th)?)?\\s+(${MONTHS.join('|')})(?:\\s+(\\d{4}))?\\b`,
+  'g',
+);
+const americanDates = (text: string): string =>
+  text.replace(
+    DAY_FIRST,
+    (whole: string, day: string, toDay: string | undefined, month: string, year: string | undefined) => {
+      const d = Number(day);
+      const d2 = toDay ? Number(toDay) : null;
+      if (d < 1 || d > 31 || (d2 !== null && (d2 < 1 || d2 > 31))) return whole;
+      const said = `${month} ${ordinal(d)}${d2 !== null ? ` to ${ordinal(d2)}` : ''}`;
+      return year ? `${said}, ${year}` : said;
+    },
+  );
+
 /**
  * Record prose as a reader sees it: every year-month-day date spelled out ("checked 2026-10-17"
  * becomes "checked October 17th, 2026"), and pointers to the project's own files dropped. A date
@@ -559,7 +581,7 @@ const withoutFileRefs = (text: string): string => {
  */
 export function prose(text: string | null | undefined): string {
   if (!text) return '';
-  return withoutFileRefs(text).replace(
+  return americanDates(withoutFileRefs(text)).replace(
     /(^|[^\w/.-])(\d{4}-\d{2}-\d{2})(?![\w/-]|\.[A-Za-z])/g,
     (_m, before: string, iso: string) => before + longDate(iso),
   );
