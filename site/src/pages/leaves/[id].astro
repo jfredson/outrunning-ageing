@@ -11,7 +11,7 @@
 // 2026-10-17 (the `record` layout, the side rail, the ladder) and widened with the estimate.
 import Base from '../../layouts/Base.astro';
 import StageBadge from '../../components/StageBadge.astro';
-import { records, longDate, worldDate, hostOf, issueUrl, recordUrl, yearWords, type Leaf } from '../../lib/records';
+import { records, longDate, worldDate, hostOf, issueUrl, yearWords, type Leaf } from '../../lib/records';
 import { postsAbout, postPath } from '../../lib/news';
 
 export function getStaticPaths() {
@@ -67,7 +67,7 @@ const firstSentence = (s: string) => s.split('. ')[0];
       <p>
         <strong>{l.stage_label}.</strong>{' '}
         {l.stage_reached_on
-          ? <>Reached {worldDate(l.stage_reached_on)}, on the record of {l.stage_publication ? <a href={l.stage_publication.path}>{l.stage_publication.authors_short}, {worldDate(l.stage_publication.date)}</a> : null}{l.stage_publication && l.stage_record ? ' (' : ''}{l.stage_record && <a href={l.stage_record} rel="noopener">{hostOf(l.stage_record)}</a>}{l.stage_publication && l.stage_record ? ')' : ''}.</>
+          ? <>Reached {worldDate(l.stage_reached_on)}, on the record of {l.stage_publication ? <a href={l.stage_publication.path}>{l.stage_publication.authors_short}{l.stage_publication.date !== l.stage_reached_on ? `, ${worldDate(l.stage_publication.date)}` : ''}</a> : null}{l.stage_publication && l.stage_record ? ' (' : ''}{l.stage_record && <a href={l.stage_record} rel="noopener">{hostOf(l.stage_record)}</a>}{l.stage_publication && l.stage_record ? ')' : ''}.</>
           : 'Not yet shown to work in any living animal, so there is no record to point at.'}
         {' '}{l.horizon_label.charAt(0) + l.horizon_label.slice(1).toLowerCase()}.
         {l.clinic_year !== null && <> The year the model uses for it is {l.clinic_year}, the year it reached the clinic; a year that has already happened is not guessed at.</>}
@@ -113,7 +113,7 @@ const firstSentence = (s: string) => s.split('. ')[0];
 
       <h2>Changes to this record</h2>
       {l.revisions.length === 0 ? (
-        <p class="dim" style="font-size: 15px;">None since it was written{l.estimate ? ` on ${longDate(l.estimate.set_on)}` : ''}. Every change to the stage or the estimate lands here with its date, the old value, the new one and the reason, and a change to the estimate never happens because a number looked wrong: it needs a dated reason and a source.</p>
+        <p class="dim" style="font-size: 15px;">None since it was written{l.estimate ? ` on ${longDate(l.estimate.set_on)}` : ''}.</p>
       ) : (
         <ul class="rev">
           {l.revisions.map((r) => (
@@ -146,11 +146,12 @@ const firstSentence = (s: string) => s.split('. ')[0];
       {l.claims.length > 0 && (
         <>
           <p class="kicker">Promised, in public</p>
+          <p class="dim" style="font-size: 15px;">A promise moves nothing here; the stage above is what has been shown.</p>
           <ul class="rlist">
             {l.claims.map((cl) => (
               <li>
                 <span class="rwhen">{worldDate(cl.said_on)}</span><a href={cl.path}>{cl.who}</a>: {cl.commits_to}
-                <span class="rmeta">Verdict: {cl.verdict_label.toLowerCase()}{cl.due && cl.verdict === 'not-yet-due' ? `, due ${cl.due}` : ''}. A promise moves nothing here; the stage above is what has been shown.</span>
+                <span class="rmeta">Verdict: {cl.verdict_label.toLowerCase()}{cl.due && cl.verdict === 'not-yet-due' ? `, due ${cl.due}` : ''}.</span>
               </li>
             ))}
           </ul>
@@ -159,9 +160,10 @@ const firstSentence = (s: string) => s.split('. ')[0];
       {l.experiments.length > 0 && (
         <>
           <p class="kicker">Tried on themselves, in public</p>
+          <p class="dim" style="font-size: 15px;">A claim about one person is a story, not a record, and it moves nothing on this page.</p>
           <ul class="rlist">
             {l.experiments.map((e) => (
-              <li><span class="rwhen">{worldDate(e.started)}</span><a href={e.path}>{e.who}</a>{e.name ? `, ${e.name}` : ''}<span class="rmeta">A claim about one person is a story, not a record, and it moves nothing on this page.</span></li>
+              <li><span class="rwhen">{worldDate(e.started)}</span><a href={e.path}>{e.who}</a>{e.name ? `, ${e.name}` : ''}</li>
             ))}
           </ul>
         </>
@@ -229,10 +231,6 @@ const firstSentence = (s: string) => s.split('. ')[0];
         <p>The range, the test, who settles it, the stage, or something this record leaves out. Here's how to tell me: say what you would change and why. A range moves on a source, not on a feeling.</p>
         <p><a class="btn ghost" href={argueRange} rel="noopener">Argue the range</a></p>
         <p><a class="btn ghost" href={questionTest} rel="noopener">Question the test</a></p>
-      </div>
-      <div class="side-card">
-        <h3>The record itself</h3>
-        <p class="sources">This page is built from <a href={recordUrl(l.file)} rel="noopener">its record</a> in the public repository. Its address never changes once published.</p>
       </div>
     </aside>
   </div>

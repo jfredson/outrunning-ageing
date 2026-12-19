@@ -35,7 +35,7 @@ const whatCameOfIt = (r: Reading) => {
   return parts.join(', ');
 };
 const description = latest
-  ? `Outrunning Ageing's weekly reading: ${whatWasRead(latest)} on ${longDate(latest.read_on)}; ${whatCameOfIt(latest)}. What was searched, what was found, and the verdict on every record.`
+  ? `Outrunning Ageing's weekly reading: ${whatWasRead(latest)} on ${longDate(latest.read_on)}; ${whatCameOfIt(latest)}. What was found, and the verdict on every record.`
   : "Outrunning Ageing's weekly reading of the treatments, claims and self-experiments against the news. The first reading has not run yet.";
 ---
 
@@ -45,7 +45,7 @@ const description = latest
     <h1>Every record, read against the news each week</h1>
     {latest && <p class="reading-count-line">Latest reading, <a href={`#${latest.id}`}>{longDate(latest.read_on)}</a>: {readingCountLine(latest, verdicts)}</p>}
     <p class="lede">
-      Each treatment and tool on the tree carries a test that says exactly what would count, and a line saying what kind of public record settles it. Each claim carries a date it can be judged by, and each self-experiment a line on what its subject has made public. Once a week Claude, the AI assistant this project is built with, searches the web against every one of them, writes down what it searched and what it found, and gives each a verdict, whether or not anything moved.
+      Each treatment and tool on the tree carries a test that says exactly what would count, and a line saying what kind of public record settles it. Each claim carries a date it can be judged by, and each self-experiment a line on what its subject has made public. Once a week Claude, the AI assistant this project is built with, searches the web against every one of them, writes down what it found, and gives each a verdict, whether or not anything moved.
     </p>
     <p class="dim" style="font-size: 14px;">
       The reading proposes; it moves a treatment up one rung only when a record of the kind the treatment itself names shows the next rung reached, and then the move is a dated revision on that treatment's page. It may not move anything on press coverage alone, change a test, touch an estimate, clear a fact still to be checked, or judge a claim; all of that it leaves for the author, in a line that stays on this page until he has ruled. Each reading is a file in the public repository, written once and never edited, and the site checks that its counts add up before it publishes. For the {c.siblings} treatments shared with The Upgrade Tree, the reading also checks that the two sites show the same rung.
@@ -65,14 +65,14 @@ const description = latest
     <section class="section" id={latest.id}>
       <div class="shead">
         <h2>The latest reading</h2>
-        <span>{longDate(latest.read_on)}, covering the news from {longDate(latest.covers_from)}{latest.run_by === 'hand' ? ', run by hand' : ', the scheduled run'}</span>
+        <span>{longDate(latest.read_on)}, covering the news from {longDate(latest.covers_from)}</span>
       </div>
       <p class="prose" style="font-size: 17px;">{latest.summary}</p>
       {latest.later_notes.map((n) => (
         <p class="prose" style="font-size: 16px;"><strong>Note added {longDate(n.date)}:</strong> {n.text}</p>
       ))}
       {latest.limits && <p class="prose" style="font-size: 16px;"><strong>What this reading could not see:</strong> {latest.limits}</p>}
-      <p class="reading-tally">{whatWasRead(latest)}, {plural(latest.searches, 'search', 'searches')}. Quiet entries are closed; open one to see its full note and its searches.</p>
+      <p class="reading-tally">{whatWasRead(latest)}. Quiet entries are closed; open one to see its full note and its sources.</p>
 
       <ReadingEntries reading={latest} />
     </section>

@@ -1,7 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import { records } from '../lib/records';
-const retired = records.retired;
 ---
 
 <Base title="Not found · Outrunning Ageing" description="This page does not exist, or does not exist yet." noindex>
@@ -14,12 +12,5 @@ const retired = records.retired;
     <p>
       Try the <a href="/">home page</a>, <a href="/branches/">the tree</a>, <a href="/claims/">the claims log</a> or <a href="/about/#story">the story so far</a>.
     </p>
-    {retired.length > 0 && (
-      <p class="dim" style="font-size: 14.5px;">
-        Pages that once existed and were retired: {retired.map((r, i) => (
-          <>{r.id}{r.replaced_by ? <> (replaced by {r.replaced_by})</> : ''}{i < retired.length - 1 ? ', ' : '.'}</>
-        ))}
-      </p>
-    )}
   </section>
 </Base>
