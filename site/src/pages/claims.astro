@@ -11,7 +11,7 @@
 // Upgrade Tree's claims page (2026-10-16), the family's first claims log.
 import Base from '../layouts/Base.astro';
 import StageBadge from '../components/StageBadge.astro';
-import { records, longDate, worldDate, hostOf, recordUrl, percent, yearWords, spreadWords, plural, lowerFirst } from '../lib/records';
+import { records, longDate, worldDate, hostOf, percent, yearWords, spreadWords, plural, lowerFirst } from '../lib/records';
 
 const list = records.claims;
 const k = records.claims_counts;
@@ -31,7 +31,7 @@ const fixed = records.fixed_dates;
 
   <section class="section explain narrow">
     <p>
-      A <em>claim</em>, here, is one named person or organization saying one thing in public about when: when a treatment will reach people, when a trial will start, when ageing itself will be outrun. It is dated by when it was said, and it needs a primary source: the book and page, the recording and its minute, the company's own release, or an interview printed in question-and-answer form in the speaker's own words. News coverage of a remark is coverage, not a source; where a remark exists only as a reporter's version, the entry is shown anyway and marked as known only from news coverage, because the repeated versions are what this log exists to check. Each entry says in plain words what the claim commits to and by when, so that it can be judged: <strong>delivered</strong>, <strong>missed</strong>, <strong>not yet due</strong>, or <strong>cannot be settled</strong> because it names no date and no result that could ever decide it. A claim its maker later withdrew stays missed. A standing claim with no date is judged against this site's fixed date of {fixed.before}, and says so.
+      A <em>claim</em>, here, is one named person or organization saying one thing in public about when: when a treatment will reach people, when a trial will start, when ageing itself will be outrun. It is dated by when it was said, and it needs a primary source: the book and page, the recording and its minute, the company's own release, or an interview printed in question-and-answer form in the speaker's own words. News coverage of a remark is coverage, not a source; where a remark exists only as a reporter's version, the entry is shown anyway and marked as known only from news coverage, because the repeated versions are what this log exists to check. Each entry says in plain words what the claim commits to and by when, so that it can be judged: <strong>delivered</strong>, <strong>missed</strong>, <strong>not yet due</strong>, or <strong>cannot be settled</strong> because it names no date and no result that could ever decide it. A claim its maker later withdrew stays missed. A standing claim with no date is judged against this site's fixed date of {fixed.before}, and says so. A claim marked <em>about the whole question</em> rests on whether, by the year it names, the best available care adds more than a year of remaining life per year lived, which the year at the top of this site is built to say.
     </p>
   </section>
 
@@ -70,10 +70,10 @@ const fixed = records.fixed_dates;
               <p class="claim-ruling">Cannot be settled: it names no date and no result that could ever decide it, so it is recorded and never scored.</p>
             )}
 
-            {(cl.leaves.length > 0 || cl.branches.length > 0 || cl.about_the_headline) && (
+            {(cl.leaves.length > 0 || cl.branches.length > 0) && (
               <div class="claim-bears">
                 <span class="k">Rests on</span>
-                {cl.about_the_headline && <span>the whole question: whether, by the year it names, the best available care adds more than a year of remaining life per year lived, which the year at the top of this site is built to say{cl.leaves.length + cl.branches.length > 0 ? '; and' : '.'}</span>}
+                {cl.about_the_headline && <span>the whole question; and</span>}
                 <ul class="rests">
                   {cl.leaves.map((lf) => (
                     <li><a href={lf.path}>{lf.name}</a> <StageBadge stage_rank={lf.stage_rank} stage_label={lf.stage_label} /></li>
@@ -86,14 +86,14 @@ const fixed = records.fixed_dates;
               </div>
             )}
 
-            <details class="claim-more">
-              <summary>The source in full, and the notes</summary>
-              <p><span class="k">Primary source</span> {cl.where}{cl.link && <>. <a href={cl.link} rel="noopener">{hostOf(cl.link)}</a></>}</p>
-              {cl.is_paraphrase && <p><span class="k">Seen in</span> {cl.paraphrase_seen_in}</p>}
-              {cl.notes && <p><span class="k">Notes</span> {cl.notes}</p>}
-              {cl.verify.length > 0 && <p><span class="k">Not yet verified</span> {cl.verify.join(' ')}</p>}
-              <p class="dim">This entry's <a href={recordUrl(cl.file)} rel="noopener">record</a> is in the public repository.</p>
-            </details>
+            {(cl.link || cl.notes || cl.verify.length > 0) && (
+              <details class="claim-more">
+                <summary>The source, and the notes</summary>
+                {cl.link && <p><span class="k">Primary source</span> <a href={cl.link} rel="noopener">{hostOf(cl.link)}</a></p>}
+                {cl.notes && <p><span class="k">Notes</span> {cl.notes}</p>}
+                {cl.verify.length > 0 && <p><span class="k">Not yet verified</span> {cl.verify.join(' ')}</p>}
+              </details>
+            )}
           </li>
         ))}
       </ol>
@@ -137,7 +137,7 @@ const fixed = records.fixed_dates;
       {records.verdicts.map((v) => <li><strong>{v.label}.</strong> {v.meaning}</li>)}
     </ul>
     <p class="dim" style="font-size: 14px; margin-top: 24px;">
-      The record itself is one file per claim, <a href={`https://github.com/jfredson/outrunning-ageing/tree/main/data/claims`} rel="noopener">in the public repository</a>; the rules for an entry are in <a href="/about/#method">how the numbers are worked out</a>. {k.to_verify === 0 ? 'No fact in these entries is still waiting to be checked against a source.' : `${plural(k.to_verify, 'fact in these entries is', 'facts in these entries are')} still to be checked against a source, and each entry says which.`}
+      The rules for an entry are in <a href="/about/#method">how the numbers are worked out</a>. {k.to_verify === 0 ? 'No fact in these entries is still waiting to be checked against a source.' : `${plural(k.to_verify, 'fact in these entries is', 'facts in these entries are')} still to be checked against a source, and each entry says which.`}
     </p>
   </section>
 </Base>

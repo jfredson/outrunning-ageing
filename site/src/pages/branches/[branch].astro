@@ -9,7 +9,7 @@
 // it). Copied from The Upgrade Tree's branch page on 2026-10-17 and widened.
 import Base from '../../layouts/Base.astro';
 import StageBadge from '../../components/StageBadge.astro';
-import { records, longDate, worldDate, plural, yearWords, lowerFirst, type Branch } from '../../lib/records';
+import { records, worldDate, plural, yearWords, lowerFirst, type Branch } from '../../lib/records';
 
 export function getStaticPaths() {
   return records.branches.map((b) => ({ params: { branch: b.key }, props: { branch: b } }));
@@ -61,7 +61,7 @@ const description = `${branch.meaning} What has been recorded under this branch 
         : inClinic.length > 0
           ? <>{inClinic.length === 1 ? 'One treatment' : `${inClinic.length} treatments`} under this branch {inClinic.length === 1 ? 'is' : 'are'} in the clinic already ({inClinic.map((l, i) => <>{lowerFirst(l.name)}, {l.clinic_year}{i < inClinic.length - 1 ? '; ' : ''}</>)}); the branch is counted when {branch.handled_when - inClinic.length === 1 ? 'one more' : `${branch.handled_when - inClinic.length} more`} {branch.handled_when - inClinic.length === 1 ? 'reaches' : 'reach'} it, and in each run of the model that year is drawn from the ranges below.</>
           : <>Nothing under this branch is in the clinic yet. In each run of the model a year is drawn for every treatment from its range, and the branch is counted when the {branch.handled_when === 1 ? 'first' : branch.handled_when === 2 ? 'second' : `${branch.handled_when}th`} of those years arrives.</>}
-      {hb && <> Across all the runs, the middle year this branch has two in the clinic is {yearWords(hb.median_handled_year)}.</>}
+      {hb && <> Across all the runs, the middle year this branch has two in the clinic is {yearWords(hb.median_handled_year)}{hb.leaves.some((l) => !l.known && l.estimate_status === 'first-pass') ? '; some ranges under it that the year draws from are still a first pass' : '; every range under it that the year draws from has been through the outside review'}.</>}
     </p>
     {branch.notes && <p class="dim" style="font-size: 14.5px; max-width: 760px;">{branch.notes}</p>}
   </section>
@@ -104,21 +104,13 @@ const description = `${branch.meaning} What has been recorded under this branch 
           <li>
             <span class="move-name"><a href={l.path}>{l.name}</a></span>
             <span class="move-what">
-              Next rung: {nr ? nr.label.toLowerCase() : 'none'}. {nr ? nr.meaning : ''} Settled by {l.settler.charAt(0).toLowerCase() + l.settler.slice(1)}.
+              Next rung: {nr ? nr.label.toLowerCase() : 'none'}. Settled by {l.settler.charAt(0).toLowerCase() + l.settler.slice(1)}.
             </span>
           </li>
         );
       })}
     </ul>
-  </section>
-
-  <section class="section narrow">
-    <div class="shead"><h2>Its history</h2><span>the year it has two in the clinic, as last computed</span></div>
-    <p class="prose" style="font-size: 15.5px;">
-      {h.available
-        ? <>The year was last computed on {longDate(h.computed_on)}, with this branch's middle estimate for having two in the clinic at {hb ? yearWords(hb.median_handled_year) : 'a year not yet known'}. {hb && hb.leaves.some((l) => !l.known && l.estimate_status === 'first-pass') ? 'Some ranges under it that the year draws from are still a first pass. ' : 'Every range under it that the year draws from has been through the outside review. '}</>
-        : <>The year has not been computed yet, so this branch has no history.</>}
-    </p>
+    <p class="dim" style="font-size: 14px; margin-top: 12px;">What each rung means is on <a href="/branches/#stages">the tree</a>.</p>
   </section>
 
   <section class="section narrow">
@@ -139,9 +131,10 @@ const description = `${branch.meaning} What has been recorded under this branch 
     {branch.experiments.length > 0 && (
       <>
         <p class="kicker">Tried on themselves, in public</p>
+        <p class="dim" style="font-size: 15px;">A claim about one person is a story, not a record, and it moves nothing on this branch.</p>
         <ul class="rlist">
           {branch.experiments.map((e) => (
-            <li><span class="rwhen">{worldDate(e.started)}</span><a href={e.path}>{e.who}</a>{e.name ? `, ${e.name}` : ''}<span class="rmeta">{e.status === 'running' ? 'Running' : 'Ended'}. A claim about one person is a story, not a record, and it moves nothing on this branch.</span></li>
+            <li><span class="rwhen">{worldDate(e.started)}</span><a href={e.path}>{e.who}</a>{e.name ? `, ${e.name}` : ''}<span class="rmeta">{e.status === 'running' ? 'Running' : 'Ended'}.</span></li>
           ))}
         </ul>
       </>

@@ -506,7 +506,102 @@ export interface Records {
   retired: { id: string; kind: string; date: string; why: string; replaced_by?: string }[];
 }
 
-export const records = data as unknown as Records;
+// Dates written out for the pages: "October 16th, 2026" from "2026-10-16". The family's rule for
+// prose a stranger reads (sentient-horizons/editorial/dates-in-prose.md, John 2026-10-21) writes a
+// date the way it is said: month name, day with its ending, comma, year. The site used the British
+// order ("16 October 2026") until 2026-12-19; it switched with the reader cleanup, as The Belt
+// Equation had. Formatted from the date's own digits, so a date never shifts with the time zone.
+// Defined before `records` below, because the display copy of the records uses them as it loads.
+const MONTHS = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
+const ordinal = (d: number): string => {
+  const rem100 = d % 100;
+  if (rem100 >= 11 && rem100 <= 13) return `${d}th`;
+  switch (d % 10) {
+    case 1: return `${d}st`;
+    case 2: return `${d}nd`;
+    case 3: return `${d}rd`;
+    default: return `${d}th`;
+  }
+};
+
+/** "October 16th, 2026" for every date a reader sees; data files keep year-month-day. */
+export function longDate(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  if (!y || !m || !d || m < 1 || m > 12) return iso;
+  return `${MONTHS[m - 1]} ${ordinal(d)}, ${y}`;
+}
+
+// A pointer to one of the project's own files (docs/method.md, data/scans/2026-12-13.toml) means
+// nothing to a reader and leads nowhere they can use. Added 2026-12-19, when John asked for the
+// sibling site to carry information for the reader rather than the project's working notes, and
+// the same cut was made here: a bracketed pointer is dropped, and a sentence that rests on one is
+// dropped whole. A path inside a web address (sec.gov/Archives/edgar/data/...) is not a pointer to
+// the project's files and is left alone; so is a bare ".md" name, which in these records is a
+// website (media-azi.md), not a file. The record files keep everything.
+const FILE_REF = /(?<![\w/.:-])(?:docs|data|scripts)\/[\w./-]+|(?<![\w/.:-])[\w-]+\.(?:toml|py)\b/;
+const withoutFileRefs = (text: string): string => {
+  if (!FILE_REF.test(text)) return text;
+  const unbracketed = text.replace(new RegExp(`\\s*\\([^()]*(?:${FILE_REF.source})[^()]*\\)`, 'g'), '');
+  return unbracketed
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/)
+    .filter((sentence) => !FILE_REF.test(sentence))
+    .join(' ')
+    .trim();
+};
+
+/**
+ * Record prose as a reader sees it: every year-month-day date spelled out ("checked 2026-10-17"
+ * becomes "checked October 17th, 2026"), and pointers to the project's own files dropped. A date
+ * that is part of something else is left alone: a file path or web address, an id, a longer number.
+ */
+export function prose(text: string | null | undefined): string {
+  if (!text) return '';
+  return withoutFileRefs(text).replace(
+    /(^|[^\w/.-])(\d{4}-\d{2}-\d{2})(?![\w/-]|\.[A-Za-z])/g,
+    (_m, before: string, iso: string) => before + longDate(iso),
+  );
+}
+
+// A weekly reading's note on one record sometimes says that no web search could be run for it,
+// because the reading's shared allowance of searches had run out. The reading says that once, in
+// "What this reading could not see"; repeated on every record it is the project's working note, so
+// the record-level line is dropped here (2026-12-19). A sentence that says something else as well
+// keeps the rest of what it says.
+const SEARCH_TOOL_SENTENCE = /^(?:No web search could be run|The open web could not be searched)\b/;
+const SEARCH_TOOL_CLAUSE = /;\s*(?:the open web could not be searched|no web search could be run)\b[^.;]*/g;
+const withoutSearchToolNotes = (text: string): string => text
+  .replace(SEARCH_TOOL_CLAUSE, '')
+  .split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/)
+  .filter((sentence) => !SEARCH_TOOL_SENTENCE.test(sentence.trim()))
+  .join(' ')
+  .trim();
+
+// The record fields that are prose a reader sees. Ids, paths, links, titles, quotations, the
+// searches as run and every date field are not in the list, so they reach the page as written.
+const PROSE_FIELDS = new Set([
+  'description', 'test', 'settler', 'mechanism', 'breaking_point', 'why', 'notes', 'found',
+  'for_john', 'resolved_by', 'summary', 'limits', 'text', 'commits_to', 'where', 'verdict_why',
+  'paraphrase_seen_in', 'who_is', 'what', 'measures', 'claims', 'public_record', 'finding', 'venue',
+  'old_words', 'new_words', 'meaning', 'verify', 'what_would_move_this', 'name',
+]);
+const forReaders = (value: unknown, key?: string): unknown => {
+  if (typeof value === 'string') {
+    if (!key || !PROSE_FIELDS.has(key)) return value;
+    const out = prose(value);
+    return key === 'found' ? withoutSearchToolNotes(out) : out;
+  }
+  if (Array.isArray(value)) return value.map((v) => forReaders(v, key));
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, forReaders(v, k)]));
+  }
+  return value;
+};
+
+/** The records as the pages show them: the export, with its prose passed through `prose`. */
+export const records = forReaders(data) as unknown as Records;
 export const REPO = 'https://github.com/jfredson/outrunning-ageing';
 export const SITE_NAME = 'Outrunning Ageing';
 export const SIBLING_SITE = 'https://theupgradetree.com';
@@ -515,22 +610,16 @@ export const branchByKey = (key: string) => records.branches.find((b) => b.key =
 export const leafById = (id: string) => records.leaves.find((l) => l.id === id);
 export const publicationById = (id: string) => records.publications.find((p) => p.id === id);
 
-/** "16 October 2026" for the footer and the strip; the design standard writes dates out there. */
-export function longDate(iso: string): string {
-  const [y, m, d] = iso.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-  });
-}
 
 /** A world date as the record gives it: "2004" stays "2004", "2019-09" becomes "September 2019",
- *  "2019-09-18" becomes "18 September 2019". */
+ *  "2019-09-18" becomes "September 18th, 2019". */
 export function worldDate(text: string | null | undefined): string {
   if (!text) return '';
   const parts = text.split('-').map(Number);
   if (parts.length === 1) return text;
   if (parts.length === 2) {
-    return new Date(Date.UTC(parts[0], parts[1] - 1, 1)).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    if (!parts[1] || parts[1] < 1 || parts[1] > 12) return text;
+    return `${MONTHS[parts[1] - 1]} ${parts[0]}`;
   }
   return longDate(text);
 }
@@ -562,7 +651,7 @@ export function percentWords(share: number): string {
 
 /** "200,000" for a run count. */
 export function plainNumber(n: number): string {
-  return n.toLocaleString('en-GB');
+  return n.toLocaleString('en-US');
 }
 
 /** A year past the century's end is said as "not this century" (docs/method.md, parameter 10). */

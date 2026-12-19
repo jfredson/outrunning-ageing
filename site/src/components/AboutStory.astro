@@ -37,7 +37,7 @@ const name = (t: string, first: boolean) => (first ? t : lowerFirst(t));
       Everything that bears on the year at the top of the site is logged here with the date it was read, which treatments and branches it touches, and one plain question answered: did it settle a stage or move an estimate? Most do neither, and saying so is the point.
     </p>
     <p class="dim" style="font-size: 14px;">
-      The log is only ever added to. An entry is never edited except to fix an error, with a line in the changelog saying so. The founding papers were logged on 16 October 2026; from the site's launch, each new paper is logged as it is read, and the weekly reading of the treatments against the news adds its moves here. {h.available ? `The year was last computed on ${longDate(h.computed_on)}.` : ''}
+      The log is only ever added to. An entry is never edited except to fix an error, with a line in the changelog saying so. The founding papers were logged on October 16th, 2026; from the site's launch, each new paper is logged as it is read, and the weekly reading of the treatments against the news adds its moves here. {h.available ? `The year was last computed on ${longDate(h.computed_on)}.` : ''}
     </p>
   </section>
 
@@ -124,9 +124,6 @@ const name = (t: string, first: boolean) => (first ? t : lowerFirst(t));
                     )}
                     {p.moved_range && p.moved.length > 0 && (
                       <p style="font-size: 15px;"><strong>What it moved:</strong> {p.moved.map((m, i) => <>{m.field_words} for <a href={m.path}>{m.name}</a>{m.paragraph ? ' changed' : `, ${m.old_words} to ${m.new_words}`}, on {longDate(m.date)}: {m.why}{i < p.moved.length - 1 ? '; ' : ''}</>)}</p>
-                    )}
-                    {p.kind === 'held' && (
-                      <p style="font-size: 15px;"><strong>What it moved:</strong> nothing. It was read against the treatments it bears on and no stage or estimate changed. Logging it anyway is how the record shows what has been considered.</p>
                     )}
                     {p.notes && <p class="dim" style="font-size: 14px;">{p.notes}</p>}
                     {p.verify.length > 0 && <p class="dim" style="font-size: 14px;">Not yet verified against a source: {p.verify.join(' ')}</p>}

@@ -7,7 +7,7 @@
 // on the page was cut on his ruling of 2026-10-18.
 // Every entry comes from data/experiments/ through scripts/export.py.
 import Base from '../layouts/Base.astro';
-import { records, worldDate, hostOf, recordUrl, plural, lowerFirst, ONE_PERSON_LINE } from '../lib/records';
+import { records, worldDate, hostOf, plural, lowerFirst, ONE_PERSON_LINE } from '../lib/records';
 
 const list = records.experiments;
 const running = list.filter((e) => e.status === 'running').length;
@@ -51,18 +51,18 @@ const running = list.filter((e) => e.status === 'running').length;
               {e.branches.map((b, i) => <><a href={b.path}>the {lowerFirst(b.name)} branch</a>{i < e.branches.length - 1 ? '; ' : '.'}</>)}
             </p>
           )}
-          <details class="claim-more">
-            <summary>The notes, and what is still to check</summary>
-            {e.notes && <p><span class="k">Notes</span> {e.notes}</p>}
-            {e.verify.length > 0 && <p><span class="k">Not yet verified</span> {e.verify.join(' ')}</p>}
-            <p class="dim">This entry's <a href={recordUrl(e.file)} rel="noopener">record</a> is in the public repository.</p>
-          </details>
-          <p class="one-person">{ONE_PERSON_LINE}</p>
+          {(e.notes || e.verify.length > 0) && (
+            <details class="claim-more">
+              <summary>The notes, and what is still to check</summary>
+              {e.notes && <p><span class="k">Notes</span> {e.notes}</p>}
+              {e.verify.length > 0 && <p><span class="k">Not yet verified</span> {e.verify.join(' ')}</p>}
+            </details>
+          )}
         </li>
       ))}
     </ol>
     <p class="dim" style="font-size: 14px; margin-top: 24px;">
-      The record itself is one file per person, <a href="https://github.com/jfredson/outrunning-ageing/tree/main/data/experiments" rel="noopener">in the public repository</a>. An entry missing, or a claim misread: <a href="/disagree/">say so</a>.
+      An entry missing, or a claim misread: <a href="/disagree/">say so</a>.
     </p>
   </section>
 </Base>
