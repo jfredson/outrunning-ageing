@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 when the estimate for wide use of the amyloid antibody was weighed again.
+
+id = "eisai-2026-germany-price"
+date = "2026-12-08"
+added_on = 2026-12-20
+authors = ["Eisai Co., Ltd.", "Biogen Inc."]
+title = "Agreement Reached on Reimbursement Conditions for LEQEMBI (lecanemab) under Public Health Insurance in Germany"
+venue = "Company release (2026-12-08)"
+link = "https://www.eisai.com/news/2026/news202668.html"
+finding = """
+The makers say they have agreed a price for the amyloid antibody lecanemab with the national association of Germany's statutory health insurers, after the drug's regular benefit assessment, so it is paid for in Germany's public system for eligible people with early Alzheimer's disease. The price applies from 2026-03-01 and is confidential. The drug was launched in Germany in 2025-09. The release gives no count of people treated.
+"""
+leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Read on the maker's own page on 2026-12-20, after the weekly readings of 2026-12-13 and 2026-12-20 pointed to it.
+"""
