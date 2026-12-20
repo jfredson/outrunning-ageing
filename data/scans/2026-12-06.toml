@@ -240,6 +240,8 @@ publications = [
   "salvador-2016",
 ]
 for_john = "Correction: the entry says the 2016 danazol report is the first measured lengthening of telomeres in people by a drug, but a randomized, double-blind, placebo-controlled trial of the supplement TA-65 (Salvador and colleagues, Rejuvenation Research, volume 19, pages 478 to 484, first listed online on 2016-03-30 by Europe PMC and on 2016-12-01 by Crossref) reported that 117 people aged 53 to 87 on the lower dose gained about 530 base pairs of telomere length in a year while the placebo group lost about 290 (the higher dose did not differ significantly from placebo). Whether a supplement counts as a drug, and whether its earlier online date changes the date the stage was reached, is for the record to decide; a 2023 placebo-controlled pilot of danazol in women with low egg reserves (Córdova-Oriz and colleagues, Women's Health Reports) found no change in blood telomere length after three months, which weighs against the entry's drug. Both were read through Europe PMC's full records and Crossref, not on the publishers' pages; nothing dated in the window bears on the test."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the 2016 trial of the supplement TA-65 does not count, because it is a supplement and not a drug and its change is small and from one trial, so the stage keeps the danazol report and its date; the entry's notes now say so (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 leaf = "a-gene-is-edited-inside-a-persons-body"
@@ -506,6 +508,8 @@ publications = [
   "meng-2026",
 ]
 for_john = "Bears on the estimate, toward earlier: a preprint of 2026-12-03 drawn from the medical records of two United States health systems reports that, among people with Alzheimer's disease given any approved drug for it at the Massachusetts system, the share given one of the new antibodies went from 0.4 percent in 2023 to 20.7 percent in 2025, and that prescribing rose after the United States' public insurer agreed to pay. The record's wide-use years have been waiting on a published count of people treated, and this is the nearest thing yet, though it is not peer-reviewed, covers two health systems in one country, and measures a share of people already on treatment rather than of everyone eligible; two papers of the same week on brain swelling and bleeding in ordinary practice, in 468 and 153 people, keep the monitoring bar where it was. I opened the abstracts of all four papers and the drug maker's news page; nothing here rests on a search result alone, and no web search of this record's own could be run."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the wide-use years stay as they are, because none of these signs counts the share of eligible people treated; a dated note in the estimate's reasoning now weighs the United States prescribing preprint, Germany's price agreement and the Brazilian count (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 leaf = "drug-boosts-the-cells-recycling-of-worn-parts"
@@ -738,6 +742,8 @@ publications = [
   "witham-2025",
 ]
 for_john = "Correction, still open from the weekly reading of 2026-11-29: the entry still does not mention the trial in England (Witham and colleagues, The Lancet Healthy Longevity, 2025-03-24), already in the publications log, in which four months of metformin did not improve walking speed in 72 frail people aged 65 and over and was poorly tolerated. It points against the treatment but does not measure time to a first disease, so no stage or year would change. I opened the paper's record in the Europe PMC paper database again; nothing new was found this week."
+resolved_on = 2026-12-20
+resolved_by = "Applied 2026-12-20: the entry's notes now describe the trial in England of metformin in frail older people (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 leaf = "mitochondria-are-transplanted-into-a-person"

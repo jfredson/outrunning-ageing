@@ -86,9 +86,10 @@ yen against 41.1 billion a year earlier, a figure that included a one-off stockp
 point earlier, but none says how many people are treated, and a substantial share of eligible patients
 taking the drug is what wide use means here. Brain scans before and during treatment are still
 required. The years wait on a published count of people treated.]
+[Note 2026-12-20: I weighed three more signs of wider use and left the years as they are. A preprint of 2026-12-03, not yet checked by other scientists, found that at Mass General Brigham, one of two United States health systems it studied, these antibodies made up 20.7 percent of prescriptions for an approved Alzheimer's drug in 2025, against 0.4 percent in 2023. On 2026-12-08 the makers announced that Germany's public health insurers had agreed a price for lecanemab, backdated to 2026-03-01. And a preprint of 2026-12-07 counted 155 people given lecanemab or donanemab at private memory clinics in three Brazilian states. All three point earlier, but a share of people already on an Alzheimer's drug, a price agreement and 155 patients are early uptake, and none of them says what share of the people who could be treated are taking the drug, which is what wide use means here.]
 """
 
-sources = ["eisai-2026", "eisai-2026-pen-japan", "eisai-2026-china-starting-dose", "eisai-2026-canada-payment", "eisai-2026-half-year-sales"]
+sources = ["eisai-2026", "eisai-2026-pen-japan", "eisai-2026-china-starting-dose", "eisai-2026-canada-payment", "eisai-2026-half-year-sales", "meng-2026", "eisai-2026-germany-price", "haddad-santos-2026"]
 
 [[estimate.rung]]
 rung = "in-wide-use"
@@ -140,3 +141,18 @@ field = "estimate.sources"
 old = "(nothing; the estimate named no publications)"
 new = "eisai-2026, eisai-2026-pen-japan, eisai-2026-china-starting-dose, eisai-2026-canada-payment, eisai-2026-half-year-sales"
 why = "The estimate now names the makers' releases its reasoning rests on, so that each one is linked from the treatment's page. No year changed."
+
+[[revision]]
+date = 2026-12-20
+field = "estimate.why"
+old = "(nothing; a dated note added at the end of the reasoning; no year changed)"
+new = "[Note 2026-12-20: I weighed three more signs of wider use and left the years as they are. A preprint of 2026-12-03, not yet checked by other scientists, found that at Mass General Brigham, one of two United States health systems it studied, these antibodies made up 20.7 percent of prescriptions for an approved Alzheimer's drug in 2025, against 0.4 percent in 2023. On 2026-12-08 the makers announced that Germany's public health insurers had agreed a price for lecanemab, backdated to 2026-03-01. And a preprint of 2026-12-07 counted 155 people given lecanemab or donanemab at private memory clinics in three Brazilian states. All three point earlier, but a share of people already on an Alzheimer's drug, a price agreement and 155 patients are early uptake, and none of them says what share of the people who could be treated are taking the drug, which is what wide use means here.]"
+why = "The weekly readings of 2026-12-06, 2026-12-13 and 2026-12-20 found three signs of wider use that point toward earlier years: a United States prescribing preprint, Germany's price agreement and a Brazilian count of 155 people treated. A dated note weighs them and keeps the years, because none counts the share of eligible people treated. No year changed."
+publication = "eisai-2026-germany-price"
+
+[[revision]]
+date = 2026-12-20
+field = "estimate.sources"
+old = "eisai-2026, eisai-2026-pen-japan, eisai-2026-china-starting-dose, eisai-2026-canada-payment, eisai-2026-half-year-sales"
+new = "eisai-2026, eisai-2026-pen-japan, eisai-2026-china-starting-dose, eisai-2026-canada-payment, eisai-2026-half-year-sales, meng-2026, eisai-2026-germany-price, haddad-santos-2026"
+why = "The estimate now names the three publications its note of 2026-12-20 weighs, so that each is linked from the treatment's page. No year changed."
