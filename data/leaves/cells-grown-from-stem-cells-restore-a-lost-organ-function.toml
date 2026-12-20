@@ -131,7 +131,7 @@ date = 2026-10-17
 field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
-why = "An outside review of the year ranges ran on 2026-10-17 (by an AI model from another company, Google's Gemini 3.1 Pro in its preview version, given the treatments in four groups) and argued that this range assumed a filing for approval in 2026 that has not come; That was accepted the same day, and the clinic range moved to 2030, 2032, 2046 (see the revisions above). With every point of the review answered, this estimate moves from a first estimate, not yet reviewed, to a reviewed one, as the rules for the record and for outside reviews say."
+why = "An outside review of the year ranges ran on 2026-10-17 (by an AI model from another company, given the treatments in four groups) and argued that this range assumed a filing for approval in 2026 that has not come; That was accepted the same day, and the clinic range moved to 2030, 2032, 2046 (see the revisions above). With every point of the review answered, this estimate moves from a first estimate, not yet reviewed, to a reviewed one, as the rules for the record and for outside reviews say."
 
 [[revision]]
 date = 2026-11-27
