@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "century-therapeutics-2026"
+date = "2026-12-17"
+added_on = 2026-12-20
+authors = ["Century Therapeutics, Inc."]
+title = "Century Therapeutics Submits IND for CNTY-813, Moving its iPSC-Derived Islet Replacement Therapy for Type 1 Diabetes Towards the Clinic"
+venue = "Company release, filed with the United States Securities and Exchange Commission as exhibit 99.1 to a form 8-K (2026-12-17)"
+link = "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/tm2632085d1_ex99-1.htm"
+finding = """
+The company asked the United States regulator for leave to start a first trial in people of CNTY-813, insulin-making cells grown from donor stem cells and edited to escape the immune system, for type 1 diabetes, with first results expected in the second half of 2027. It is an application, with results so far only in mice.
+"""
+leaves = ["cells-grown-from-stem-cells-restore-a-lost-organ-function"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the copy filed with the Securities and Exchange Commission.
+"""

@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "wieczorek-2026"
+date = "2026-12-16"
+added_on = 2026-12-20
+authors = ["M. Wieczorek", "J. Ryan", "E. J. Orav", "W. C. Willett", "B. Dawson-Hughes", "A. B. Maier", "D. W. Belsky", "S. Horvath", "H. A. Bischoff-Ferrari", "Global Health Span Extension Consortium"]
+title = "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2x2x2 factorial randomised controlled trial"
+venue = "GeroScience (2026); published online 2026-12-16"
+link = "https://doi.org/10.1007/s11357-026-02701-1"
+finding = """
+In a planned secondary analysis of a trial of 2,115 people aged 70 and over in five European countries, a daily gram of omega-3 oil modestly raised a five-part measure of physical and mental capacity over three years against placebo (by 0.07), while vitamin D and home exercise did not. In 777 of them, higher capacity went with younger readings on two biological age clocks.
+"""
+leaves = ["a-treatment-slows-a-biological-age-clock-in-a-controlled-trial"]
+branches = ["measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database; the journal's page asks for a sign-in.
+"""

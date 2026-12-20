@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "novo-nordisk-2026-glemway"
+date = "2026-12-17"
+added_on = 2026-12-20
+authors = ["Novo Nordisk A/S"]
+title = "FDA approves Novo's Glemway (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss"
+venue = "Company announcement no. 74/2026, filed with the United States Securities and Exchange Commission on form 6-K (2026-12-17)"
+link = "https://www.sec.gov/Archives/edgar/data/353278/000117184326008170/f6k_121726.htm"
+finding = """
+The United States regulator approved Glemway, weekly semaglutide combined with cagrilintide, for weight loss, after a trial in which people lost 22.7 percent of their weight on average and about one in four lost 30 percent or more. It is the first weight-loss drug whose label includes better physical function. The label carries semaglutide's reduction of heart attacks and strokes, but the announcement says the combination's own effect on them has not been established; launch is set for early January 2027.
+"""
+leaves = ["a-weight-loss-drug-is-approved-to-prevent-heart-attacks-and-strokes"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the copy filed with the Securities and Exchange Commission; the approval is also on the regulator's list of new drugs for 2026, dated 2026-12-17.
+"""

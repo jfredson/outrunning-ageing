@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "mayo-clinic-2026"
+date = "2026-12-14"
+added_on = 2026-12-20
+authors = ["Mayo Clinic"]
+title = "A Phase II, Randomized, Double-blinded, Placebo-controlled Clinical Trial to Evaluate the Efficacy of BASIS (Nicotinamide Riboside and Pterostilbene) Treatment for Kidney Protection in Patients Treated by Complex Aortic Aneurysm Repair and Aortic Arch Reconstruction"
+venue = "ClinicalTrials.gov, NCT04342975; results first posted 2026-12-14"
+link = "https://clinicaltrials.gov/study/NCT04342975"
+finding = """
+In 52 people having major surgery on the aorta, sudden kidney injury within 30 days occurred in 4 of those given nicotinamide riboside with pterostilbene and 8 of those given a placebo, a difference the trial could not tell from chance (p = 0.242). The results are posted on the registry, not in a journal.
+"""
+leaves = ["an-nad-raising-supplement-improves-a-function-in-a-controlled-trial"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the registry's data interface.
+"""

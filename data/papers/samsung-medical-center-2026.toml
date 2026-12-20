@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "samsung-medical-center-2026"
+date = "2026-12-16"
+added_on = 2026-12-20
+authors = ["Samsung Medical Center"]
+title = "Low-dose Colchicine in High-Risk Patients With Percutaneous Coronary Intervention for Complex Coronary Artery Disease"
+venue = "ClinicalTrials.gov, NCT07998523; first posted 2026-12-16"
+link = "https://clinicaltrials.gov/study/NCT07998523"
+finding = """
+A trial of low-dose colchicine in an expected 6,300 people after stenting for complex coronary artery disease, measuring heart attacks, strokes and deaths together, not yet recruiting.
+"""
+leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
+branches = ["inflammation-and-signalling"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the registry's data interface.
+"""

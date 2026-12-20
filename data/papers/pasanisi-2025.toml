@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "pasanisi-2025"
+date = "2025-02-01"
+added_on = 2026-12-20
+authors = ["P. Pasanisi", "A. Oliverio", "I. Baldassari", "E. Bruno", "E. Venturelli", "M. Bellegotti", "G. Gargano", "D. Morelli", "A. Bognanni", "M. Rigoni", "P. Muti", "F. Berrino"]
+title = "Metformin Treatment With or Without Mediterranean Diet for the Prevention of Age-Related Diseases in People With Metabolic Syndrome: The MeMeMe Randomized Trial"
+venue = "Diabetes Care 48(2), 265-272 (2025)"
+link = "https://doi.org/10.2337/dc24-1597"
+finding = """
+1,442 people with metabolic syndrome were given metformin or a placebo, with or without a Mediterranean diet, for about three years. Major new diseases (type 2 diabetes, heart disease and cancer together) were about half as common on metformin, 6.7 and 6.9 against 13.3 and 11.3 cases per 100 person-years, but the authors say the difference was fully explained by fewer cases of type 2 diabetes.
+"""
+leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database; the journal's own page was not opened. Authors are given with initials as the database lists them.
+"""

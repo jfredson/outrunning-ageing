@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "kontos-2026"
+date = "2026-12-17"
+added_on = 2026-12-20
+authors = ["M. C. Kontos", "J. J. Badimon", "T. DeWald", "J. C. Jentzer", "A. J. Lansky", "H. D. White"]
+title = "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology"
+venue = "Journal of the American College of Cardiology (2026); published online 2026-12-17"
+link = "https://doi.org/10.1016/j.jacc.2026.11.127"
+finding = """
+The American College of Cardiology's consensus advice on the drugs used during and after a heart attack, which reviews newer and add-on treatments alongside the standard ones. Its summary does not say what it advises on colchicine.
+"""
+leaves = ["an-anti-inflammatory-drug-is-approved-to-prevent-heart-attacks"]
+branches = ["inflammation-and-signalling"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database; the journal's page refused.
+"""

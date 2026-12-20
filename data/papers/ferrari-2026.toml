@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "ferrari-2026"
+date = "2026-12-15"
+added_on = 2026-12-20
+authors = ["A. Ferrari", "J. N. Martinkova", "H. Karcher", "L. C. Aldrete", "M. Barbato", "R. Marongiu", "A. Santuccione Chadha"]
+title = "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease"
+venue = "Journal of Alzheimer's Disease (2026), published online 2026-12-15"
+link = "https://doi.org/10.1177/13872877261515139"
+finding = """
+Pooling the late-stage trials of the antibodies that clear amyloid, the benefit was smaller in women than in men on every measure, and significantly so on a memory-and-thinking scale and a daily-living scale. The authors call it the first such pooling of the trials' figures by sex.
+"""
+leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database; the journal's own page was not opened. Authors are given with initials as the database lists them.
+"""

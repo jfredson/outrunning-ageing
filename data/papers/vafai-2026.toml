@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "vafai-2026"
+date = "2026-05-25"
+added_on = 2026-12-20
+authors = ["S. B. Vafai", "J. Täubel", "T. Ashdown", "R. S. Patel", "S. Diamondali", "J. Cegla", "H. Soran", "B. Bashir", "A. Abitbol", "D. Gaudet", "A. Lauzière", "L. R. Brunham", "and 19 more, the last S. Kathiresan"]
+title = "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia"
+venue = "The New England Journal of Medicine 395(7), 648-659 (2026); published online 2026-05-25"
+link = "https://doi.org/10.1056/NEJMoa2601283"
+finding = """
+In a first trial in people, 35 adults with inherited high cholesterol or early heart disease were each given one infusion of VERVE-102, a gene editor that switches off the PCSK9 gene in the liver, at one of six doses. Blood PCSK9 fell by 51 to 88 percent and LDL cholesterol by up to 62 percent, depending on dose, with no dose-limiting side effects; mild infusion reactions and short-lived rises in a liver enzyme were seen.
+"""
+leaves = ["a-gene-is-edited-inside-a-persons-body"]
+branches = ["damaged-dna"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20, from the abstract and the full author list in the Europe PMC paper database and Crossref; the journal's own page asks for a sign-in. Found through a commentary of 2026-12-16 in Signal Transduction and Targeted Therapy. Authors are given with initials as the database lists them.
+"""

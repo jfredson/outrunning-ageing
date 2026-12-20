@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "abe-2026"
+date = "2026-12-17"
+added_on = 2026-12-20
+authors = ["Y. Abe", "T. Sadahiro", "R. Fujita", "Y. Yamada", "T. Akiyama", "K. Nakano", "S. Honda", "H. Hashimoto", "T. C. Umei", "M. Nakamura", "T. Maeda", "H. Okada", "and 12 more, the last M. Ieda"]
+title = "Heart generation via blastocyst complementation in Mesp1/2-deficient rodents"
+venue = "Stem Cell Reports, 103177 (2026); published online 2026-12-17"
+link = "https://doi.org/10.1016/j.stemcr.2026.103177"
+finding = """
+Mice lacking the two genes needed to build a heart grew working hearts made almost wholly from added mouse stem cells and lived into adulthood. When rat stem cells were added to such mouse embryos, hearts formed but the embryos died by about day 11.5.
+"""
+leaves = ["a-human-organ-is-grown-inside-an-animal"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database and the society's release on EurekAlert; the journal's own page was not opened.
+"""

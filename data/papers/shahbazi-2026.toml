@@ -1,0 +1,18 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "shahbazi-2026"
+date = "2026-12-15"
+added_on = 2026-12-20
+authors = ["F. Shahbazi", "S. Afshari", "F. Heidari", "Y. Mohammadi", "R. Shafiei"]
+title = "Potential Gains in Life Expectancy From the Hypothetical Elimination of Cardiovascular Diseases, Cancers, and Road Traffic Injuries: A Global Demographic Analysis Based on Cause-Deleted Life Tables, 1990-2020"
+venue = "Health Science Reports 9(12), e73667 (2026)"
+link = "https://doi.org/10.1002/hsr2.73667"
+finding = """
+From world death figures, ending all deaths from heart and blood-vessel disease would have raised life expectancy at birth in 2020 by 6.40 years, ending cancer deaths by 2.66 years and ending road deaths by 0.40 years.
+"""
+branches = ["worn-out-cells", "damaged-dna", "cell-settings", "broken-proteins", "energy-and-fuel", "replacing-parts", "inflammation-and-signalling", "measuring-age"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 for Leonard Hayflick's claim of 2000, from the abstract in the Europe PMC paper database; the journal's page refused.
+"""

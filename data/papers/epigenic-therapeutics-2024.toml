@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "epigenic-therapeutics-2024"
+date = "2024-10-28"
+added_on = 2026-12-20
+authors = ["Epigenic Therapeutics, Inc."]
+title = "Study of EPI-003 in Select Nucleos(t)Ide Analogue-Treated, Chronic Hepatitis B Patients"
+venue = "ClinicalTrials.gov, NCT06661148; first posted 2024-10-28, last updated 2026-12-15"
+link = "https://clinicaltrials.gov/study/NCT06661148"
+finding = """
+A first trial in people of EPI-003, a treatment that rewrites the chemical marks on the hepatitis B virus's DNA in liver cells to silence it, in 36 people already on standard antiviral pills. The registry gives the start as 2024-12-31 and the trial as recruiting in Australia, Hong Kong and New Zealand, with no results posted.
+"""
+leaves = ["a-cells-settings-are-rewritten-at-one-gene-in-a-person"]
+branches = ["cell-settings"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20, from the registry's data interface. A second, smaller entry by the same company in China (NCT06745973) still reads not yet recruiting.
+"""

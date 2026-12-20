@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "aspen-neuroscience-2026-phase-3"
+date = "2026-12-17"
+added_on = 2026-12-20
+authors = ["Aspen Neuroscience"]
+title = "A Phase 3, Natural History and Biopsy Collection Study, Followed by a Blinded, Randomized, Sham-controlled, Treatment Phase for the Efficacy and Safety of Sasineprocel in Patients With Parkinson's Disease (INSPIRE-PD)"
+venue = "ClinicalTrials.gov, NCT08001721; first posted 2026-12-17"
+link = "https://clinicaltrials.gov/study/NCT08001721"
+finding = """
+A late-stage trial of nerve cells grown from each patient's own stem cells for Parkinson's disease, planned for 160 people: a first part follows them and takes a skin sample to grow their cells, and a second compares implanted cells with a sham operation, blinded and randomized, on daily time free of troublesome symptoms at 18 months. The registry gives the first part's start as 2026-11-03.
+"""
+leaves = ["cells-grown-from-stem-cells-restore-a-lost-organ-function"]
+branches = ["replacing-parts"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the registry's data interface.
+"""

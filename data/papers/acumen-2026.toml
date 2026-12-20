@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "acumen-2026"
+date = "2026-12-18"
+added_on = 2026-12-20
+authors = ["Acumen Pharmaceuticals, Inc."]
+title = "ALTITUDE-AD Phase 2 Topline Results, December 2026"
+venue = "Company presentation, filed with the United States Securities and Exchange Commission as exhibit 99.1 to a form 8-K (2026-12-18)"
+link = "https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/acumen_altitude-adxtlrx2.htm"
+finding = """
+In a trial of 542 people with early Alzheimer's disease given monthly infusions of the antibody sabirnetug or a placebo for 80 weeks, amyloid on brain scans fell by about 57 and 64 units on the two doses against a rise of 5 on placebo, about as much as lecanemab cleared in its own trial, yet decline was not slowed on the main measure or the key second one. Brain swelling showed on the scans of about one in ten treated people. The company suggests its patients were too mildly affected for a difference to show.
+"""
+leaves = ["antibody-clears-amyloid-from-the-brain-and-slows-decline"]
+branches = ["broken-proteins"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the copy filed with the Securities and Exchange Commission. The headline miss was announced on 2026-10-30.
+"""

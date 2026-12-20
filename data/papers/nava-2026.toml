@@ -1,0 +1,19 @@
+# Publications log. Added 2026-12-20 under the weekly reading of 2026-12-20.
+
+id = "nava-2026"
+date = "2026-07-30"
+added_on = 2026-12-20
+authors = ["M. L. D. Nava", "V. Viola", "M. Aguilar", "M. S. Bryant", "V. Nambi", "R. Armamento-Villareal", "C. Qualls", "D. T. Villareal"]
+title = "Metformin added to lifestyle intervention for physical function in older adults with obesity (DEMFOS trial): a randomised controlled trial"
+venue = "The Lancet Healthy Longevity 7(7), 100883 (2026); published online 2026-07-30"
+link = "https://doi.org/10.1016/j.lanhl.2026.100883"
+finding = """
+In 114 obese, frail people aged 65 to 85 without diabetes in Houston, adding metformin to intensive diet and exercise did not improve physical performance after six months compared with diet and exercise with a placebo.
+"""
+leaves = ["metformin-delays-age-related-disease-in-people-without-diabetes"]
+branches = ["energy-and-fuel"]
+moved_range = false
+settled_stage = false
+notes = """
+Logged by the weekly reading of 2026-12-20 from the abstract in the Europe PMC paper database and the registry entry (NCT04221750, updated 2026-12-15); the journal's own page was not opened. Authors are given with initials as the database lists them.
+"""
