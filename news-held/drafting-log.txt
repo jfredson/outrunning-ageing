@@ -1,2 +1,3 @@
 One line per run of the held news drafting job: the date, how many drafts it added, and from what.
 2026-12-20: 1 draft added by hand while building the held news queue, from story 8 of the sweep of 2026-12-20
+2026-12-20: 7 drafts added, from stories 1 and 9 (one post), 2, 3, 4, 5, 6 and 11 of the sweep of 2026-12-20; story 7 left to the flag sitting, as it sits behind an open correction; story 10 skipped, as its report could not be opened and checked; story 12 skipped, as a company's staffing news about a treatment for a childhood disease, not ageing
