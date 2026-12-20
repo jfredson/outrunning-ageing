@@ -146,6 +146,8 @@ sources = [
   "https://api.crossref.org/works/10.1089/rej.2015.1793",
 ]
 for_john = "Correction, still open from the weekly readings of 2026-12-06 and 2026-12-13: the entry says the 2016 danazol report is the first measured lengthening of telomeres in people by a drug, but a randomized, placebo-controlled trial of the supplement TA-65 (Salvador and colleagues, Rejuvenation Research, first published online on 2016-03-30, already in the publications log) reported that people on the lower dose gained telomere length in a year while the placebo group lost it. Whether a supplement counts as a drug, and whether that changes the date the stage was reached, is still undecided. Nothing dated between 2026-12-13 and 2026-12-20 adds to it. The paper's record was opened at the earlier readings and not again."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the 2016 trial of the supplement TA-65 does not count, because it is a supplement and not a drug and its change is small and from one trial, so the stage keeps the danazol report and its date; the entry's notes now say so (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 leaf = "a-gene-is-edited-inside-a-persons-body"
@@ -314,6 +316,8 @@ sources = [
   "https://www.einpresswire.com/article/958534081/triple-helix-science-reports-first-yamanaka-factor-gene-therapy-delivered-into-the-human-brain",
 ]
 for_john = "Correction, still open from the weekly readings of 2026-12-06 and 2026-12-13: the entry dates its first human stage to 2026-06-09, the company's announcement of the first dose, but National Geographic's feature by D.T. Max, published 2026-08-06, says the first injection into a person, a man with glaucoma in Glendale, California, was 'this past April'; Axios on 2026-06-18 is reported to say the first person was treated the week before, which fits June, but that page refused and was seen in a search result only. The two accounts should be weighed before the date changes; it would not change the stage. Also still open: a company's claim that five people were given cell-resetting genes through the lining of the nose, outside any registered trial, is wider than the entry carries. Nothing dated between 2026-12-13 and 2026-12-20 adds to it. The registry entry and the company's news page were opened again at this reading; the magazine's page was opened at the reading of 2026-12-13."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20 for the date of the first dose: the stage keeps the company's announcement of 2026-06-09 until the company or the trial registry dates the dose, and the entry's notes now carry the magazine's April 2026 (changelog, 2026-12-20, decisions on six open questions from the weekly readings). The claim about five people given these genes through the nose is a separate question and stays open from the weekly reading of 2026-12-06."
 
 [[item]]
 leaf = "a-persons-biological-age-reading-falls-after-treatment"
@@ -397,6 +401,8 @@ publications = [
   "ferrari-2026",
 ]
 for_john = "Bears on the estimate, toward earlier, still open from the weekly readings of 2026-12-06 and 2026-12-13: those readings found signs of wider use of the approved antibodies, a preprint showing them reaching a fifth of people on any Alzheimer's drug at one United States health system in 2025, a price agreed with Germany's public health insurers for lecanemab (2026-12-08) and a preprint counting 155 people treated at private clinics in Brazil (2026-12-07). None gives a share of all eligible people treated, which the wide-use years wait on, and nothing dated between 2026-12-13 and 2026-12-20 does either. This reading logged two results that cut the other way without bearing on wide use: the full report of Acumen's antibody sabirnetug, which cleared amyloid as far as lecanemab yet did not slow decline (filed 2026-12-18, opened on the filings site), and a pooled analysis finding the approved antibodies' benefit smaller in women (2026-12-15, abstract read in the Europe PMC paper database)."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the wide-use years stay as they are, because none of these signs counts the share of eligible people treated; a dated note in the estimate's reasoning now weighs the United States prescribing preprint, Germany's price agreement and the Brazilian count (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 leaf = "drug-boosts-the-cells-recycling-of-worn-parts"
@@ -1600,6 +1606,8 @@ sources = [
   "https://www.lifebiosciences.com/news/",
 ]
 for_john = "Correction, still open from the weekly reading of 2026-12-13: the entry says no source gives the day of the first dose and dates the delivery by the company's announcement of 2026-06-09, but National Geographic's feature by D.T. Max, published 2026-08-06, says the first injection into a person was 'this past April'. The verdict, delivered, does not change, since April and June 2026 both fall inside the forecast, but the notes could carry the month; against it, Axios on 2026-06-18 is reported to say the first person was treated the week before, a page seen in a search result only, so the two accounts should be weighed before anything changes. Nothing dated between 2026-12-13 and 2026-12-20 adds to it. The registry entry and the company's news page were opened again at this reading; the magazine's page was opened at the reading of 2026-12-13."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the record keeps the company's announcement of 2026-06-09, as the treatment's own entry does, and its notes now carry the magazine's April 2026; the verdict, delivered, is unchanged (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 claim = "sinclair-2019-lifespan"
@@ -1721,6 +1729,8 @@ sources = [
   "https://www.lifebiosciences.com/news/",
 ]
 for_john = "Correction, still open from the weekly reading of 2026-12-13: the verdict counts the miss from the company's announcement of the first dose on 2026-06-09, about ten months past the outside of the prediction, but National Geographic's feature of 2026-08-06 by D.T. Max says the first injection into a person was 'this past April', which would make the miss about eight months; the verdict, missed, stands either way, and Axios on 2026-06-18, seen in a search result only, is reported to fit June. Nothing dated between 2026-12-13 and 2026-12-20 adds to it. The magazine's page was opened at the reading of 2026-12-13 and not again."
+resolved_on = 2026-12-20
+resolved_by = "Decided 2026-12-20: the record keeps the company's announcement of 2026-06-09, as the treatment's own entry does, and its notes now say the miss would be about eight months if the magazine's April 2026 is right; the verdict, missed, is unchanged (changelog, 2026-12-20, decisions on six open questions from the weekly readings)."
 
 [[item]]
 claim = "sinclair-2024-dog-supplement"

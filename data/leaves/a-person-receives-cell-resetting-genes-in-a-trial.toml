@@ -44,6 +44,7 @@ No earlier stage is recorded because this entry's test has no animal rung of its
 trial. The animal work on the same genes is carried by the companion entry, whose record for its stage is the 2016 Cell paper
 (https://doi.org/10.1016/j.cell.2016.11.052) and which describes the 2020 mouse eye work (https://doi.org/10.1038/s41586-020-2975-4);
 it is not repeated here (checked 2026-10-17).
+Added 2026-12-20, from the weekly readings of 2026-12-13 and 2026-12-20: National Geographic's feature by D.T. Max, published 2026-08-06 (https://www.nationalgeographic.com/health/article/end-of-aging-cellular-reprogramming-longevity), says the first injection into a person, a man with advanced glaucoma in Glendale, California, was given "this past April", that is April 2026, and that it was the first time the treatment was used in a person. The stage keeps the company's announcement of 2026-06-09 as its date, because this entry's test asks for a dated notice from the sponsor or the trial registry, and a magazine's month is not that kind of record. The date will move if the company or the registry gives the day of the first dose. The stage does not change either way.
 """
 
 [estimate]
@@ -76,3 +77,10 @@ field = "estimate.status"
 old = "first-pass"
 new = "reviewed"
 why = "An outside review of the ranges of years ran on 2026-10-17 (by Google's Gemini 3.1 Pro, an AI model, in its preview version, sent the records in four parts) and left this range as it is, with a line saying why. Every point the outside review of 2026-10-17 raised has been answered, so the estimate moves from a first estimate, not yet reviewed, to reviewed, as the rules for the records and for the review say; no year changed."
+
+[[revision]]
+date = 2026-12-20
+field = "notes"
+old = "(nothing; text added at the end of the notes)"
+new = "Added 2026-12-20, from the weekly readings of 2026-12-13 and 2026-12-20: National Geographic's feature by D.T. Max, published 2026-08-06 (https://www.nationalgeographic.com/health/article/end-of-aging-cellular-reprogramming-longevity), says the first injection into a person, a man with advanced glaucoma in Glendale, California, was given \"this past April\", that is April 2026, and that it was the first time the treatment was used in a person. The stage keeps the company's announcement of 2026-06-09 as its date, because this entry's test asks for a dated notice from the sponsor or the trial registry, and a magazine's month is not that kind of record. The date will move if the company or the registry gives the day of the first dose. The stage does not change either way."
+why = "The weekly readings of 2026-12-13 and 2026-12-20 asked whether a magazine's report of a first dose in April 2026 should move the date of the first human stage. It does not: the date stays with the company's announcement of 2026-06-09 until the company or the trial registry dates the dose, and the magazine's month is recorded in the notes. No stage or year changed."

@@ -46,6 +46,7 @@ earlier statement that it had enrolled no one by mid-2026 rested on 2026 web art
 each other and was dropped on 2026-10-17 for want of a primary source; the design paper is
 Barzilai and colleagues, Cell Metabolism, 2016 (https://doi.org/10.1016/j.cmet.2016.05.011).
 Added 2026-11-27: two placebo-controlled trials of metformin in people without diabetes have finished, and the record did not name them until now. Neither measured the time to a first disease, so neither meets nor fails the test, and they do not point the same way. The Oklahoma Medical Research Foundation's trial in 166 people free of chronic disease posted its results on 2026-07-02 (https://clinicaltrials.gov/study/NCT04264897): metformin had no significant effect on either main measure, the body's response to insulin or the working of the muscle's power plants. The San Antonio trial gave metformin or a placebo for two years to 145 people of about 72 whose blood sugar was raised but short of diabetes (Musi, Espinoza and colleagues, a preprint of 2026-07-28 not yet checked by other scientists, https://doi.org/10.64898/2026.07.27.26359055). On its first frailty score metformin showed no benefit once the weight loss it causes was set aside; on a second score, which counts 95 health problems, frailty grew slightly more slowly, and two clocks read from the marks on DNA in blood ran slightly slower. The years are unchanged.
+Added 2026-12-20, from the weekly readings of 2026-11-29 to 2026-12-20: another finished placebo-controlled trial, in England (Witham and colleagues, The Lancet Healthy Longevity, 2025-03-24, https://doi.org/10.1016/j.lanhl.2025.100695), gave metformin or a placebo three times a day for four months to 72 people aged 65 and over (average age 80) with weak muscles and slow walking. Walking speed at four months was the same in both groups, and metformin was poorly tolerated: 12 of the 35 people who took it were admitted to hospital, against 3 of the 36 on placebo. It did not measure the time to a first disease, so it neither meets nor fails the test. The years are unchanged.
 """
 
 [estimate]
@@ -56,7 +57,9 @@ If the trial started in 2027 it would read out around 2034, and an approval woul
 result were positive; the likely year assumes a two-year further delay and a positive result,
 which the animal evidence and the evidence from medical records make less than certain. The earliest is the trial starting
 next year and reading out positive on schedule; the latest allows for it never running and the
-rung being reached, if at all, by a successor drug late in the century."""
+rung being reached, if at all, by a successor drug late in the century.
+[Note 2026-12-20: I weighed a preprint of 2026-12-10 by Fotros, Sakhdari and Shin, not yet checked by other scientists (https://doi.org/10.21203/rs.3.rs-11517952/v1), and left the years as they are. In United States survey data on people with diabetes, the halving of the death rate seen with metformin shrank to a hazard ratio of 0.89, with a range that includes no effect, once metformin users were fairly compared with people taking an older diabetes pill, and their younger measured biological age largely went away. Studies of records like this are much of the case for metformin as a drug against ageing, so it points toward later years. The years wait until it has been checked by other scientists and until the large trial designed to measure this reports.]
+"""
 
 [[estimate.rung]]
 rung = "first-human"
@@ -106,3 +109,19 @@ old = "(nothing; text added at the end of the notes)"
 new = "Added 2026-11-27: two placebo-controlled trials of metformin in people without diabetes have finished, and the record did not name them until now. Neither measured the time to a first disease, so neither meets nor fails the test, and they do not point the same way. The Oklahoma Medical Research Foundation's trial in 166 people free of chronic disease posted its results on 2026-07-02 (https://clinicaltrials.gov/study/NCT04264897): metformin had no significant effect on either main measure, the body's response to insulin or the working of the muscle's power plants. The San Antonio trial gave metformin or a placebo for two years to 145 people of about 72 whose blood sugar was raised but short of diabetes (Musi, Espinoza and colleagues, a preprint of 2026-07-28 not yet checked by other scientists, https://doi.org/10.64898/2026.07.27.26359055). On its first frailty score metformin showed no benefit once the weight loss it causes was set aside; on a second score, which counts 95 health problems, frailty grew slightly more slowly, and two clocks read from the marks on DNA in blood ran slightly slower. The years are unchanged."
 why = "An older question from the weekly readings, checked against its sources on 2026-11-27: two finished placebo-controlled trials of metformin in people without diabetes were missing from the notes. No stage or year changed."
 publication = "musi-2026"
+
+[[revision]]
+date = 2026-12-20
+field = "estimate.why"
+old = "(nothing; a dated note added at the end of the reasoning; no year changed)"
+new = "[Note 2026-12-20: I weighed a preprint of 2026-12-10 by Fotros, Sakhdari and Shin, not yet checked by other scientists (https://doi.org/10.21203/rs.3.rs-11517952/v1), and left the years as they are. In United States survey data on people with diabetes, the halving of the death rate seen with metformin shrank to a hazard ratio of 0.89, with a range that includes no effect, once metformin users were fairly compared with people taking an older diabetes pill, and their younger measured biological age largely went away. Studies of records like this are much of the case for metformin as a drug against ageing, so it points toward later years. The years wait until it has been checked by other scientists and until the large trial designed to measure this reports.]"
+why = "The weekly reading of 2026-12-13 found a preprint that weighs against metformin's apparent benefit in studies of records, which points toward later years. A dated note weighs it and keeps the years until it is peer reviewed and the large trial reports. No year changed."
+publication = "fotros-2026"
+
+[[revision]]
+date = 2026-12-20
+field = "notes"
+old = "(nothing; text added at the end of the notes)"
+new = "Added 2026-12-20, from the weekly readings of 2026-11-29 to 2026-12-20: another finished placebo-controlled trial, in England (Witham and colleagues, The Lancet Healthy Longevity, 2025-03-24, https://doi.org/10.1016/j.lanhl.2025.100695), gave metformin or a placebo three times a day for four months to 72 people aged 65 and over (average age 80) with weak muscles and slow walking. Walking speed at four months was the same in both groups, and metformin was poorly tolerated: 12 of the 35 people who took it were admitted to hospital, against 3 of the 36 on placebo. It did not measure the time to a first disease, so it neither meets nor fails the test. The years are unchanged."
+why = "An older question from the weekly readings of 2026-11-29, 2026-12-06, 2026-12-13 and 2026-12-20: the trial in England of metformin in frail older people was missing from the notes. No stage or year changed."
+publication = "witham-2025"
