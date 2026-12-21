@@ -2,6 +2,10 @@
 
 Every change to the records or the site, dated year-month-day, newest first. Plain language; a reader outside the project should be able to follow it.
 
+## 2026-12-21
+
+- **The About page says why the question matters: how far a person can go depends partly on how long they have.** Wording only; no record or figure changes.
+
 ## 2026-12-20
 
 - The method notes name no tools (John, 2026-12-20: "Yes, on all three", for this site, The Upgrade Tree and The Belt Equation). The About page and the weekly reading page say "an AI assistant" where they named the assistant, and the dated reasons on 43 treatments for the outside review of the ranges of 2026-10-17 say "an AI model from another company" where they also named that model and its version. The disclosure itself is unchanged, and no range, rung, test or date moved.
