@@ -2,6 +2,10 @@
 
 Every change to the records or the site, dated year-month-day, newest first. Plain language; a reader outside the project should be able to follow it.
 
+## 2026-12-22
+
+- **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No record or figure changes.
+
 ## 2026-12-21
 
 - **The About page says why the question matters: how far a person can go depends partly on how long they have.** Wording only; no record or figure changes.
