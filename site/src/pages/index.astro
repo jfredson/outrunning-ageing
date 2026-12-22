@@ -14,6 +14,7 @@
 // typed in. The strip and the branch cards are copied from The Belt Equation and The Upgrade Tree
 // (tracker pattern, section 7).
 import Base from '../layouts/Base.astro';
+import Follow from '../components/Follow.astro';
 import Spread from '../components/Spread.astro';
 import { records, longDate, plural, spreadWords, yearWords, REPO } from '../lib/records';
 import { datedPosts, opener, postPath, KIND_LABEL } from '../lib/news';
@@ -83,6 +84,7 @@ const loneMover = reading && reading.movers.length === 1 ? reading.movers[0] : n
       <a class="btn" href="/branches/">What has to happen</a>
       <a class="btn ghost" href="#who">Who is asking</a>
     </p>
+      <div class="first-signup"><Follow /></div>
       <p class="fits-line">One of several projects by John Andrew Fredrickson on one question: which minds exist in the universe today, how far can they go, and how should we act as new ones appear? This one asks when, if ever, medicine will start adding years faster than ageing takes them away. <a href="/about/#fits">See how the projects fit together.</a></p>
   </section>
 
