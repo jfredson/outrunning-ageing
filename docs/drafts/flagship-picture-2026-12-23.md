@@ -1,8 +1,8 @@
 # One picture of the field at the end of 2026: concept note
 
-Written 2026-12-22 for a draft dated 2026-12-23. Proposed, not ruled. Nothing here is published, and no headline number, stage or prediction was changed.
+Written 2026-12-22 for a draft dated 2026-12-23. John said to go forward with the picture on 2026-12-22. The news post that carries it goes live when its pull request is merged. No headline number, stage or prediction was changed.
 
-- Picture: `docs/drafts/flagship-picture-2026-12-23.png` (2160 by 2700)
+- Picture: `site/public/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png` (2160 by 2700)
 - Script: `scripts/flagship-picture.mjs` (run `npm ci` in `site/` once, then `node scripts/flagship-picture.mjs`)
 
 ## My pick: the race against ageing
@@ -46,9 +46,9 @@ Yes, a modest amount. Tapping a runner could open that treatment's page, which t
 
 Every lane, stage, count and 2026 date comes from `data/branches.toml` and `data/leaves/`. The script stops if a treatment has no short name, or if its 2026 list differs from the records. The weekly reading of 2026-12-20 read all 45 records.
 
-The 2026 list, from each record's own source, which I did not reopen:
+The 2026 list, each source opened on 2026-12-22:
 
-- Heart-muscle sheets: [the Japanese regulator's review report](https://www.pmda.go.jp/files/000281693.pdf)
+- Heart-muscle sheets: [Cuorips, the maker](https://www.cuorips.co.jp/news-en/20260306)
 - Slowing an age clock: [the multivitamin paper in Nature Medicine](https://doi.org/10.1038/s41591-026-04239-3)
 - Plasma exchange: [Ace Alzheimer Center Barcelona](https://www.acebarcelona.org/en/plasma-exchange-alzheimers-asfa-2026)
 - Cell-resetting genes: [Life Biosciences](https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/)
@@ -65,5 +65,6 @@ The 2027 list, each opened on 2026-12-22:
 - **The age clock did not visibly "move up" in 2026.** Its record was re-dated to the March 2026 paper after an earlier study was ruled out. The picture therefore says "Got this far in 2026", not "moved up".
 - **Some short names say less than the record.** "Lab-grown insulin cells" stands for any cells grown from stem cells that restore a lost function, "Lab-grown bladder" for any lab-grown organ, and "Wegovy" for the whole class of weight-loss drugs.
 - **Some placements will surprise people.** Metformin sits under animals because the test is delaying age-related disease in people without diabetes. The footer explains this in general terms only.
+- **The first dose of the cell-resetting genes may have been earlier.** The company announced it on June 9th, and National Geographic later reported an injection in April. The picture says "reported in June".
 - **The 193-trial tallies** above come from the site's post of 2026-12-10. I did not reopen the paper.
-- **The Belt Equation's first map used real positions.** Here the distances between stages mean nothing, and the picture does not say so.
+- **The Belt Equation's first map used real positions.** Here the distances between stages mean nothing. The post's caption says so; the picture itself does not.

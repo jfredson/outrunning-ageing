@@ -589,6 +589,9 @@ a.dim:hover { color: var(--accent); }
 .post table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 14.5px; border-top: 3px double var(--line-strong); border-bottom: 3px double var(--line-strong); margin: 18px 0 22px; }
 .post td, .post th { text-align: left; padding: 8px 10px 8px 0; vertical-align: top; border-bottom: 1px solid var(--line); }
 .post th { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.post figure { margin: 22px 0; }
+.post figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.post figcaption { font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
 .post .stand-in { border: 1px dashed var(--line-strong); padding: 8px 12px; font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 0 0 18px; }
 /* "Recent news" beside a post (2026-11-14, as on The Belt Equation): the home page's news panel,
    between double rules like the sheets, in a column to the right; under the post below 900px. */
