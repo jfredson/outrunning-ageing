@@ -1,6 +1,6 @@
 ---
 title: "The race against ageing at the end of 2026: 45 treatments and tools, and none in wide use yet"
-date: 2026-12-23
+date: 2026-12-22
 kind: story
 summary: One picture of every treatment and tool I follow on Outrunning Ageing, drawn as runners on a track and placed by how far each has got, from an idea to wide use. Seven are in use with patients, and four reached the stage they are at this year.
 records: [heart-muscle-grown-from-stem-cells-is-grafted-onto-a-failing-heart, a-treatment-slows-a-biological-age-clock-in-a-controlled-trial, replacing-a-persons-plasma-slows-an-age-related-disease, a-person-receives-cell-resetting-genes-in-a-trial]
@@ -24,7 +24,7 @@ sources:
   - label: Novo Nordisk, on its remaining trials of ziltivekimab, 2026
     url: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916587
 photos:
-  - file: 2026-12-23-the-race-against-ageing-at-the-end-of-2026.png
+  - file: 2026-12-22-the-race-against-ageing-at-the-end-of-2026.png
     source: https://outrunningageing.com/branches/
     credit: "Outrunning Ageing"
     licence: "Creative Commons Attribution 4.0 International, as for the rest of this site's data"
@@ -35,7 +35,7 @@ photos:
 As 2026 ends, none of the [45 treatments and tools I follow](/branches/) is in wide use against ageing. This picture shows how far each one has got. Seven of the lanes are kinds of damage that build up in the body with age, and the eighth is for the tools that measure ageing.
 
 <figure>
-<a href="/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png"><img src="/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png" alt="A running track seen from above, with eight lanes and 45 runners. Each runner is a treatment or tool, placed at one of five stages: 5 are an idea only, 15 have been shown in animals, 18 have been tried in people, 7 are in use with patients, and none is in wide use, so the strip past the finish line is empty. Four that reached their stage in 2026 are marked. The lists and the table below give the same information in words." width="2160" height="2700"></a>
+<a href="/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.png"><img src="/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.png" alt="A running track seen from above, with eight lanes and 45 runners. Each runner is a treatment or tool, placed at one of five stages: 5 are an idea only, 15 have been shown in animals, 18 have been tried in people, 7 are in use with patients, and none is in wide use, so the strip past the finish line is empty. Four that reached their stage in 2026 are marked. The lists and the table below give the same information in words." width="2160" height="2700"></a>
 <figcaption>The 45 treatments and tools at the end of 2026. Select the picture to see it full size. The distances between stages have no scale. Picture: Outrunning Ageing, from <a href="https://outrunningageing.com/branches/">its own records</a>. Free to share under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 license</a>.</figcaption>
 </figure>
 

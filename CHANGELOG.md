@@ -2,12 +2,9 @@
 
 Every change to the records or the site, dated year-month-day, newest first. Plain language; a reader outside the project should be able to follow it.
 
-## 2026-12-23
-
-- **A news post shows all 45 treatments and tools in one picture**, as runners on a track, placed by how far each has got. `scripts/flagship-picture.mjs` draws it from the records. No stage, year or count changed.
-
 ## 2026-12-22
 
+- **A news post shows all 45 treatments and tools in one picture**, as runners on a track, placed by how far each has got. `scripts/flagship-picture.mjs` draws it from the records. No stage, year or count changed.
 - **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No record or figure changes.
 
 ## 2026-12-21

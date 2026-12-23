@@ -1,6 +1,6 @@
 // Draws the year-end picture "The race against ageing": every treatment on the site as a runner on
 // an eight-lane track, one lane for each kind of ageing damage, placed at the stage its record gives.
-//   node scripts/flagship-picture.mjs        writes site/public/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png (2160 by 2700)
+//   node scripts/flagship-picture.mjs        writes site/public/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.png (2160 by 2700)
 //   node scripts/flagship-picture.mjs --table        prints the same information as the news post's table, and draws nothing
 // Read from the records: the lanes and their order (data/branches.toml), each treatment's lane, stage and the
 // date it reached that stage (data/leaves/), and every count. Written here by hand: the short names, and the
@@ -163,6 +163,6 @@ ${panel(40, 'Got this far in 2026', MOVED.map(([id, d]) => [NAMES[id], d]))}${pa
 ${['A place on the track shows how far a treatment has got, not how well it works. Each is placed by the test I set for it, for the use', 'named, so a drug that people already take can sit under animals. None moves back when a later trial fails.', 'Stages checked December 20th, 2026. Dates in 2027 are plans.'].map((t, k) => T(40, 1297 + k * 17.5, t, { size: 15, fill: C.muted })).join('')}
 </svg>`;
 if (problems.length) { console.error(problems.join('\n')); if (!process.argv.includes('--force')) process.exit(1); }
-const out = fileURLToPath(new URL('site/public/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png', root));
+const out = fileURLToPath(new URL('site/public/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.png', root));
 await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(out);
 console.log('wrote', out);

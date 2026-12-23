@@ -1,8 +1,8 @@
 # One picture of the field at the end of 2026: concept note
 
-Written 2026-12-22 for a draft dated 2026-12-23. John said to go forward with the picture on 2026-12-22. The news post that carries it goes live when its pull request is merged. No headline number, stage or prediction was changed.
+Written 2026-12-22 for a draft first dated 2026-12-23. John said to go forward with the picture on 2026-12-22. The news post that carries it goes live when its pull request is merged. No headline number, stage or prediction was changed.
 
-- Picture: `site/public/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.png` (2160 by 2700)
+- Picture: `site/public/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.png` (2160 by 2700)
 - Script: `scripts/flagship-picture.mjs` (run `npm ci` in `site/` once, then `node scripts/flagship-picture.mjs`)
 
 ## My pick: the race against ageing

@@ -1,6 +1,6 @@
-# News post of 2026-12-23: the race against ageing, in one picture
+# News post of 2026-12-22: the race against ageing, in one picture
 
-The post: `site/src/content/news/2026-12-23-the-race-against-ageing-at-the-end-of-2026.md`, kind `story`.
+The post: `site/src/content/news/2026-12-22-the-race-against-ageing-at-the-end-of-2026.md`, kind `story`.
 John said to go forward with the picture on 2026-12-22. The post goes live when he merges its pull request.
 No record, stage or number changes. How the picture was chosen: `docs/drafts/flagship-picture-2026-12-23.md`.
 
